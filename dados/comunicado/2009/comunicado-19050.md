@@ -1,0 +1,18 @@
+---
+id: "comunicado-19050"
+tipo: "Comunicado"
+numero: "19050"
+titulo: "COMUNICADO N. 019050"
+data_publicacao: "2009-11-06"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banif Banco de Investimento (Brasil)S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19050"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 019050
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de direção no Banif Banco de Investimento (Brasil)S.A.
+
+COMUNICADO N. 019050 -------------------- Divulga Declaração de Propósito de pretendente a cargo de direção no Banif Banco de Investimento (Brasil)S.A. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal DCI - Diário Comércio Indústria & Serviços, nos dias 4 e 5 de novembro de 2009, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO Gert Wunderlich, brasileiro, casado, engenheiro, portador da Cédula de Identidade RG n.º 6.523.270 SSP/SP e inscrito no CPF/MF sob o n.º 125.362.188-80, DECLARA sua intenção de exercer o cargo de Diretor no Banif Banco de Investimento (Brasil) S.A. e que preenche as condições estabelecidas no art. 2º da Resolução 3.041, de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL - Departamento de Organização do Sistema Financeiro - Deorf Av. Paulista, nº 1804 - 5º andar - São Paulo/SP São Paulo, 30 de outubro de 2009. Gert Wunderlich.- Brasília, 6 de novembro de 2009. Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

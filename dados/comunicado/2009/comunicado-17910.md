@@ -1,0 +1,18 @@
+---
+id: "comunicado-17910"
+tipo: "Comunicado"
+numero: "17910"
+titulo: "COMUNICADO N. 017910"
+data_publicacao: "2009-01-12"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Concórdia S.A. Corretora de Valores Mobiliários, Câmbio e Commodities."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17910"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 017910
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de administração na Concórdia S.A. Corretora de Valores Mobiliários, Câmbio e Commodities.
+
+COMUNICADO N. 017910 -------------------- Divulga Declaração de Propósito de pretendente a cargo de administração na Concórdia S.A. Corretora de Valores Mobiliários, Câmbio e Commodities. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal Diário Comércio Indústria & Serviços - DCI, nos dias 9, 10, 11 e 12 de janeiro de 2009, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO RICARDO CYRILLO AMORIM, portador da Cédula de Identidade RG no 17.128.649, e inscrito no CPF sob o no 132.485.308-55. DECLARA sua intenção de exercer cargo de administração na CONCORDIA S/A CORRETORA DE VALORES MOBILIÁRIOS, CÂMBIO E COMMODITIES, inscrita no CNPJ sob o no 52.904.364/0001-08, com sede na Rua Líbero Badaró, no 425 - 23o andar, na Capital do Estado de São Paulo, e que preenche as condições estabelecidas no art. 2o da Resolução 3.041, de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL - Departamento de Organização do Sistema Financeiro - DEORF, Avenida Paulista, no 1804 - 5o andar - São Paulo - SP. São Paulo, 29 de dezembro de 2008 aa. Ricardo Cyrillo Amorim.- Brasília, 12 de janeiro de 2009. Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

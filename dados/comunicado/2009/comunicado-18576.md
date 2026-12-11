@@ -1,0 +1,18 @@
+---
+id: "comunicado-18576"
+tipo: "Comunicado"
+numero: "18576"
+titulo: "COMUNICADO N. 018576"
+data_publicacao: "2009-06-16"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco BBM S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18576"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 018576
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de administração no Banco BBM S.A.
+
+COMUNICADO N. 018576 -------------------- Divulga Declaração de Propósito de pretendente a cargo de administração no Banco BBM S.A. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada nos jornais A Tarde, de Salvador (BA), e O Globo, do Rio de Janeiro (RJ), nos dias 9 e 10 de junho de 2009, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO Miguel Mariani Flaksman, brasileiro, casado, advogado, portador da carteira de identidade nº 10.898.460-0, expedida pelo IFP/RJ e inscrito no CPF/MF sob o nº 075.623.437-99, DECLARA a intenção de exercer cargo de conselheiro de administração no BANCO BBM S.A., instituição financeira inscrita no CNPJ/MF sob o nº 15.114.366/0001- 69, com sede na Cidade de Salvador, Estado da Bahia e principais filiais na Cidade e Estado de São Paulo e na Cidade e Estado do Rio de Janeiro, bem como que preenchem as condições estabelecidas no art. 2º da Resolução 3.041, de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL - Delegacia Regional do Rio de Janeiro - Departamento de Organização do Sistema Financeiro - DEORF Av. Presidente Vargas nº 730/19º andar - Centro - Rio de Janeiro/RJ CEP.: 20.071-001 Rio de Janeiro, 08 de junho de 2009.- Brasília, 16 de junho de 2009. Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

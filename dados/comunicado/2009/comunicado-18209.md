@@ -1,0 +1,18 @@
+---
+id: "comunicado-18209"
+tipo: "Comunicado"
+numero: "18209"
+titulo: "COMUNICADO N. 018209"
+data_publicacao: "2009-03-23"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão Maringá - SICREDI Maringá."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18209"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 018209
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão Maringá - SICREDI Maringá.
+
+COMUNICADO N. 018209 -------------------- Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão Maringá - SICREDI Maringá. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal O Diário do Norte do Paraná, nos dias 18 e 19 de março de 2009, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.201, de 20 de agosto de 2003: "DECLARAÇÃO DE PROPÓSITO Osvaldo Ferrarini, RG nº. 625.312- SSP-PR, CPF/MF nº. 024.768.279-91 DECLARA sua intenção de exercer cargos de administração na Cooperativa de Crédito de Livre Admissão Maringá - SICREDI Maringá e que preenche as condições estabelecidas no art. 2º da Resolução 3.041, de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de 15 (quinze) dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. Banco Central do Brasil - Rua 7 de Setembro, 586 - Centro - Caixa Postal: 919 90010-190 - Porto Alegre - RS. Departamento de Organização do Sistema Financeiro - Deorf. Porto Alegre - RS.- Brasília, 23 de março 2009. Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

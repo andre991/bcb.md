@@ -1,0 +1,15 @@
+---
+id: "comunicado-18716"
+tipo: "Comunicado"
+numero: "18716"
+titulo: "COMUNICADO N. 018716"
+data_publicacao: "2009-07-20"
+orgao: "Banco Central do Brasil"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18716"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 018716
+
+COMUNICADO N. 018716 -------------------- Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 17 de julho de 2009. De acordo com o que determina a Resolução n. 3.354, de 31.03.06, comunicamos que a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao período de 17.07.2009 a 17.08.2009 são, respectivamente: 0,6749% (seis mil, setecentos e quarenta e nove décimos de milésimo por cento), 1,0066 (um inteiro e sessenta e seis décimos de milésimo) e 0,0148% (cento e quarenta e oito décimos de milésimo por cento). Brasília, 20 de julho de 2009. Departamento Econômico Altamir Lopes Chefe

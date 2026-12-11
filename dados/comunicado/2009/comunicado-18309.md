@@ -1,0 +1,15 @@
+---
+id: "comunicado-18309"
+tipo: "Comunicado"
+numero: "18309"
+titulo: "COMUNICADO N. 018309"
+data_publicacao: "2009-04-08"
+orgao: "Banco Central do Brasil"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18309"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 018309
+
+COMUNICADO N. 018309 -------------------- Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 07 de abril de 2009. De acordo com o que determina a Resolução n. 3.354, de 31.03.06, comunicamos que a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao período de 07.04.2009 a 07.05.2009 são, respectivamente: 0,7740% (sete mil, setecentos e quarenta décimos de milésimo por cento), 1,0075 (um inteiro e setenta e cinco décimos de milésimo) e 0,0238% (duzentos e trinta e oito décimos de milésimo por cento). Brasília, 08 de abril de 2009. Departamento Econômico Altamir Lopes Chefe
