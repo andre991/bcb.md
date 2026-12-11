@@ -1,0 +1,18 @@
+---
+id: "comunicado-9310"
+tipo: "Comunicado"
+numero: "9310"
+titulo: "COMUNICADO N. 009310"
+data_publicacao: "2002-03-11"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 08 de marco de 2002."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9310"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 009310
+
+> **Ementa:** Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 08 de marco de 2002.
+
+COMUNICADO N. 009310 -------------------- Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 08 de marco de 2002. De acordo com o que determina a Resolucao n. 2.809, de 21.12.00, comunicamos que a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao periodo de 08.03.2002 a 08.04.2002 sao, respectivamente: 1,3272% (um inteiro e tres mil, duzentos e setenta e dois decimos de milesimo por cento), 1,0114 (um inteiro e cento e catorze decimos de milesimo) e 0,1851% (um mil, oitocentos e cinquenta e um decimos de milesimo por cento). Brasilia, 11 de marco de 2002. Departamento Economico Altamir Lopes Chefe

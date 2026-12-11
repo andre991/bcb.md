@@ -1,0 +1,18 @@
+---
+id: "comunicado-9663"
+tipo: "Comunicado"
+numero: "9663"
+titulo: "COMUNICADO N. 009663"
+data_publicacao: "2002-06-25"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9663"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 009663
+
+> **Ementa:** Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio.
+
+COMUNICADO N. 009663 -------------------- Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio. O Banco Central do Brasil com base no disposto na Circular Número 3.083, de 30 de janeiro de 2002 e na Carta Circular número 2.996, de 30 de Janeiro de 2002, comunica que realizará leilão de venda conjugado com leilão de compra de moeda estrangeira, através do Departamento de Operações das Reservas Internacionais - DEPIN. 2. O leilão será realizado por meio telefônico no dia 25 de junho de 2002, exclusivamente através de instituições credenciadas pelo Banco Central do Brasil ("dealers"), e terá a seguinte característica: - As operações de venda somente serão aceitas se conjugadas com operações de compra pelo Banco Central do Brasil, no mesmo montante; - Horário de acolhimento das propostas do leilão : - DE 12:00 ÀS 12:30 HORAS - Montante máximo total do leilão : - USD 100 MILHÕES; - Montante máximo permitido por instituição : 20% (vinte por cento) do montante máximo total; - A taxa de câmbio a ser utilizada para a venda de dólares por parte do Banco Central será aquela divulgada no boletim das 11:30 HORAS DO DIA DO LEILÃO; - Número de propostas: uma por instituição, devendo a taxa de câmbio de compra do Banco Central ser apresentada com, no máximo, seis casas decimais; - Diferencial de corte: serão aceitas as propostas cuja diferença nominal entre as taxas de venda e de compra, a favor do Banco Central, seja menor ou igual aquela divulgada no resultado do leilão; - Data da liquidação das operações de venda do Banco Central : 27 de junho de 2002; - Data da liquidação das operações de compra do Banco Central: 26 de agosto de 2002 (60 dias corridos a partir do dia 27 de junho) 3. O RESULTADO DO LEILÃO SERÁ DIVULGADO A PARTIR DAS 13:00 horas do dia 25 de junho de 2002, por meio de Comunicado no Sistema de informações do Banco Central - SISBACEN, e as operações vencedoras deverão ser registradas na transação PCAM380, opção 1 mercado livre, do mesmo sistema. Brasília (DF), 25 de junho de 2002 Departamento de Operações das Reservas Internacionais DASO MARANHÃO COIMBRA Chefe de Unidade.

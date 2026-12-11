@@ -1,0 +1,18 @@
+---
+id: "comunicado-10424"
+tipo: "Comunicado"
+numero: "10424"
+titulo: "COMUNICADO N. 010424"
+data_publicacao: "2002-11-20"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a meta para a Taxa SELIC, a partir de 21 de novembro de 2002."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10424"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 010424
+
+> **Ementa:** Divulga a meta para a Taxa SELIC, a partir de 21 de novembro de 2002.
+
+COMUNICADO N. 010424 -------------------- Divulga a meta para a Taxa SELIC, a partir de 21 de novembro de 2002. Em reunião realizada nesta data, o Comitê de Política Monetária (COPOM), tendo em vista análise da conjuntura econômica, abrangendo nível de atividade, avaliação prospectiva das tendências da inflação, evolução dos agregados monetários, finanças públicas, balanço de pagamentos, estado de liquidez monetária e as operações do Banco Central, avaliou as diretrizes da política monetária em consonância com os dados observados. Dessa forma, conforme estabelece o Regulamento anexo à Circular n. 3.161, de 6 de novembro de 2002, o COPOM definiu que, a partir de 21 de novembro de 2002, a meta para a Taxa SELIC será de vinte e dois por cento ao ano. Conforme estabelece o Comunicado n. 8.911, de 03 de outubro de 2001, o Comitê de Política Monetária (COPOM) voltará a se reunir, ordinariamente, no dia 17 de dezembro de 2002, para as apresentações técnicas, e no dia seguinte, para deliberar sobre as diretrizes de política monetária. Brasília, 20 de novembro de 2002. Luiz Fernando Figueiredo Diretor
