@@ -1,0 +1,26 @@
+---
+id: "comunicado-22397"
+tipo: "Comunicado"
+numero: "22397"
+titulo: "Comunicado Nº 22.397"
+data_publicacao: "2012-05-04"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga intenção de cancelar autorização para funcionamento de cooperativa de crédito, em consonância com o disposto nos incisos I e III e parágrafo único do artigo 40 da Resolução nº 3.859, de 27 de maio de 2010."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22397"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado Nº 22.397
+
+> **Ementa:** Divulga intenção de cancelar autorização para funcionamento de cooperativa de crédito, em consonância com o disposto nos incisos I e III e parágrafo único do artigo 40 da Resolução nº 3.859, de 27 de maio de 2010.
+
+O Banco Central do Brasil, com base no disposto nos incisos I e III e parágrafo único do artigo 40 da Resolução nº 3.859, de 27 de maio de 2010, divulga sua intenção de cancelar a autorização para funcionamento da Cooperativa de Economia e Crédito Mútuo dos Empregados da Companhia Açucareira Usina Cupim Ltda., CNPJ 28.980.936/0001-45, com sede em Campos dos Goytacazes/RJ. 2. Eventuais objeções à adoção da medida deverão ser apresentadas no endereço abaixo, no prazo de trinta dias, contados da data da publicação deste, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória. Departamento de Organização do Sistema Financeiro – Deorf. Gerência-Técnica no Rio de Janeiro Avenida Presidente Vargas, 730 – 19º andar CEP 20071-900 – Rio de Janeiro/RJ Telefones:(21)2189-5020, 2189-5012
+
+Brasília, 4 de maio de 2012.
+
+Departamento de Organização do Sistema Financeiro
+
+Adalberto Gomes da Rocha
+
+Chefe

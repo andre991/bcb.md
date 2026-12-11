@@ -1,0 +1,20 @@
+---
+id: "comunicado-23312"
+tipo: "Comunicado"
+numero: "23312"
+titulo: "Comunicado Nº 23.312"
+data_publicacao: "2012-12-27"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de instituições financeiras, administradoras de consórcio e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23312"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado Nº 23.312
+
+> **Ementa:** Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de instituições financeiras, administradoras de consórcio e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil.
+
+Conforme previsto na Resolução nº 4.122, de 2 de agosto de 2012, e na Circular nº 3.433, de 3 de fevereiro de 2009, divulgamos o nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de instituições financeiras, administradoras de consórcio e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil: Número do processo: 1201569115. Data do despacho: 26.12.2012. Instituição: Banco Rabobank International Brasil S.A. Tipo e data do ato de eleição: AGE de 13.11.2012. Órgão estatutário: Diretoria. Nome do eleito: Gustavo Costa e Silva Cunha.
+
+Adalberto Gomes da Rocha Chefe do Departamento de Organização do Sistema Financeiro

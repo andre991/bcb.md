@@ -1,0 +1,32 @@
+---
+id: "comunicado-22257"
+tipo: "Comunicado"
+numero: "22257"
+titulo: "Comunicado Nº 22.257"
+data_publicacao: "2012-04-05"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Arapongas - SICOOB ARAPONGAS"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22257"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado Nº 22.257
+
+> **Ementa:** Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Arapongas - SICOOB ARAPONGAS
+
+Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal Tribuna do Norte, nos dias 30 e 31 de março de 2012, em atendimento ao disposto na Resolução nº 3.041, de 28 de novembro de 2002, e na Circular nº 3.502, de 26 de julho de 2010:
+
+"DECLARAÇÃO DE PROPÓSITO
+
+VALDECIR JOSE BERGAMO - cédula de identidade nº 3.386.197-4 e SSPPR e CPF nº 458.885.829-72 CLAUDECIR FURLAN - cédula de identidade nº 3.667.875-5 SSPPR e CPF nº 578.969.259-15 DECLARAM sua intenção de exercer cargos de administração na COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ARAPONGAS – SICOOB ARAPONGAS e que preenchem as condições estabelecidas no art. 2º da Resolução 3.041, de 28 de novembro de 2002. ESCLARECEM que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. Banco Central do Brasil - DEORF/GTCUR Av. Cândido de Abreu, 344 CENTRO CÍVICO CEP 80530-000 CURITIBA -PR
+
+Arapongas, 30 de março de 2012”
+
+Brasília, 5 de abril de 2012.
+
+Departamento de Organização do Sistema Financeiro
+
+Adalberto Gomes da Rocha
+
+Chefe

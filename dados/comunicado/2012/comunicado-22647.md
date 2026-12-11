@@ -1,0 +1,30 @@
+---
+id: "comunicado-22647"
+tipo: "Comunicado"
+numero: "22647"
+titulo: "Comunicado Nº 22.647"
+data_publicacao: "2012-06-22"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de Tokyo-Mitsubishi UFJ Brasil S/A"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22647"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado Nº 22.647
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de Tokyo-Mitsubishi UFJ Brasil S/A
+
+Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal DCI – Diário Comércio Indústria & Serviços, Caderno A3 – Política Econômica, nos dias 21 e 22 de junho de 2012, em atendimento ao disposto na Resolução nº 3.041, de 28 de novembro de 2002, e na Circular nº 3.172, de 30 de dezembro de 2002:
+
+"DECLARAÇÃO DE PROPÓSITO
+
+CLAUDIO LUIZ VINHAS DE ARAUJO KONARZEWSKI, portador da Cédula de Identidade CREA/RS nº 8541-D e inscrito no CPF/MF sob o nº 120.790.490-20. DECLARA sua intenção de exercer o cargo de DIRETOR VICE-PRESIDENTE no BANCO DE TOKYO-MITSUBISHI UFJ BRASIL S/A e que preenche as condições estabelecidas no art. 2º da Resolução 3.041, de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL - Departamento de Organização do Sistema Financeiro – Deorf Gerência Técnica em São Paulo, Avenida Paulista, 1.804, 5º andar, 01310-922 – São Paulo/SP”
+
+Brasília, 22 de junho de 2012.
+
+Departamento de Organização do Sistema Financeiro
+
+Adalberto Gomes da Rocha
+
+Chefe

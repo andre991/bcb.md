@@ -1,0 +1,30 @@
+---
+id: "resolucao-4158"
+tipo: "Resolução"
+numero: "4158"
+titulo: "Resolução Nº 4.158"
+data_publicacao: "2012-11-22"
+orgao: "Banco Central do Brasil"
+ementa: "Altera o art. 9º-S da Resolução nº 2.827, de 30 de março de 2001, aumentando o valor global para contratação de operações de crédito destinadas a financiamentos de contrapartida das obras do Programa de Aceleração do Crescimento (PAC), do Programa Minha Casa Minha Vida (PMCMV) e dos projetos de mobilidade urbana diretamente associados à Copa de 2014."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4158"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 4.158
+
+> **Ementa:** Altera o art. 9º-S da Resolução nº 2.827, de 30 de março de 2001, aumentando o valor global para contratação de operações de crédito destinadas a financiamentos de contrapartida das obras do Programa de Aceleração do Crescimento (PAC), do Programa Minha Casa Minha Vida (PMCMV) e dos projetos de mobilidade urbana diretamente associados à Copa de 2014.
+
+> **Situação:** revogada
+
+O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público que o Conselho Monetário Nacional, em sessão realizada em 22 de novembro de 2012, com fundamento no art. 4º, incisos VI e VIII, da Lei nº 4.595, de 1964,
+
+R E S O L V E U :
+
+Art. 1º O **caput** do art. 9º-S da Resolução nº 2.827, de 30 de março de 2001, passa a vigorar com a seguinte redação:
+
+“Art. 9º-S Fica autorizada a contratação de novas operações de crédito no valor global de até R$5.000.000.000,00 (cinco bilhões de reais), destinadas a financiamentos de contrapartida das obras do Programa de Aceleração do Crescimento (PAC), do Programa Minha Casa Minha Vida (PMCMV) e dos projetos de mobilidade urbana diretamente associados à Copa de 2014, por meio de linha de financiamento da Caixa Econômica Federal (Caixa) e do Banco do Brasil com recursos transferidos pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) com as seguintes condições:” (NR)
+
+Art. 2º Esta Resolução entra em vigor na data de sua publicação.
+
+Alexandre Antonio Tombini Presidente do Banco Central do Brasil

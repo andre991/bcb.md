@@ -1,0 +1,26 @@
+---
+id: "comunicado-22619"
+tipo: "Comunicado"
+numero: "22619"
+titulo: "Comunicado Nº 22.619"
+data_publicacao: "2012-06-14"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga intenção de cancelar autorização para formar e administrar grupos de consórcio, concedida à empresa Orgacon S/C Ltda., em consonância com o disposto no inciso I e § 1º do artigo 19 da Circular nº 3.433, de 3 de fevereiro de 2009."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22619"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado Nº 22.619
+
+> **Ementa:** Divulga intenção de cancelar autorização para formar e administrar grupos de consórcio, concedida à empresa Orgacon S/C Ltda., em consonância com o disposto no inciso I e § 1º do artigo 19 da Circular nº 3.433, de 3 de fevereiro de 2009.
+
+O Banco Central do Brasil, com base no disposto no inciso I e § 1º do artigo 19 da Circular nº 3.433, de 3 de fevereiro de 2009, divulga sua intenção de cancelar a autorização para formar e administrar grupos de consórcio da Orgacon S/C Ltda., CNPJ 50.335.306/0001-77, com sede em Porto Feliz (SP). 2. Eventuais objeções à adoção da medida deverão ser apresentadas no endereço abaixo, no prazo de trinta dias, contados da data da publicação deste, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória. Departamento de Organização do Sistema Financeiro – Deorf Gerência-Técnica em São Paulo – Deorf/GTSP1 Av. Paulista, 1804 – 5º andar 01310-922 – São Paulo (SP) (011) 3491-6115/6415
+
+Brasília, 14 de junho de 2012.
+
+Departamento de Organização do Sistema Financeiro
+
+Adalberto Gomes da Rocha
+
+Chefe
