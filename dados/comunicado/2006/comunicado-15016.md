@@ -1,0 +1,18 @@
+---
+id: "comunicado-15016"
+tipo: "Comunicado"
+numero: "15016"
+titulo: "COMUNICADO N. 015016"
+data_publicacao: "2006-11-01"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga oferta de venda de títulos com compromisso de revenda assumido pelas instituições credenciadas a operar com o Demab."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15016"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 015016
+
+> **Ementa:** Divulga oferta de venda de títulos com compromisso de revenda assumido pelas instituições credenciadas a operar com o Demab.
+
+COMUNICADO N. 015016 -------------------- Divulga oferta de venda de títulos com compromisso de revenda assumido pelas instituições credenciadas a operar com o Demab. O Banco Central do Brasil, tendo em vista o disposto no artigo 10, inciso XII, da Lei 4.595, de 31/12/1964, torna público que acolherá, das 11h45 às 12h00 de 03/11/2006, propostas das instituições credenciadas a operar com o Departamento de Operações do Mercado Aberto (Demab) para a realização de operação compromissada de venda de títulos públicos com compromisso de revenda assumido pelo comprador, admitindo-se a livre movimentação dos títulos, com as seguintes características: I - títulos: Notas do Tesouro Nacional Série B (NTN-B) com vencimento em 15/05/2009, 15/08/2010, 15/05/2011, 15/05/2015, 15/08/2024, 15/05/2035 e 15/05/2045; II - quantidade de títulos desta oferta: 1.000.000; III - preços unitários de venda: os utilizados pelo Banco Central do Brasil em suas operações compromissadas, divulgados pelo Demab para a data da liquidação da venda; IV - divulgação do resultado: 03/11/2006, a partir das 12h00; V - liquidação da venda: 03/11/2006; e VI - liquidação da revenda: 02/02/2007. 2. Na formulação das propostas, limitadas a duas por instituição, deverão ser informadas a quantidade de títulos e a taxa de juros, expressa sob a forma anual, com duas casas decimais, considerando- se 252 dias úteis. 3. As propostas deverão ser encaminhadas ao módulo Leilão Informal Eletrônico de Moeda e de Títulos (Leinf) do Sistema Especial de Liquidação e de Custodia (Selic). 4. O resultado será apurado pelo critério de taxa única, acatando- se todas as propostas com taxa igual ou inferior à taxa máxima aceita pelo Banco Central do Brasil, a qual será aplicada a todas as propostas vencedoras. 5. A instituição com proposta aceita deverá informar ao Demab, até as 12h30 de 03/11/2006, os vencimentos e as respectivas quantidades dos títulos objeto de sua compra. 6. O preço unitário da revenda será calculado conforme a seguinte fórmula: m/252 (n-m)/252 PUrevenda = [PUvenda x (1 + Tj/100) - CJ] x (1 + Tj/100) Onde: PUrevenda = preço unitário de revenda, arredondado na oitava casa decimal; PUvenda = preço unitário de venda, conforme definido no primeiro parágrafo, inciso III; Tj = taxa de juros definida no quarto parágrafo; m = número de dias úteis compreendidos entre a data de liquidação da venda e a data do pagamento do cupom de juros (*); CJ = cupom de juros unitário pago pelo título durante a vigência da operação (*); n = número de dias úteis compreendidos entre a data de liquidação da venda e a data de liquidação da revenda. (*) Não havendo pagamento de cupom de juros durante o período de vigência da operação, CJ e m terão valor zero. 7. As operações cujo título pague cupom de juros até a data do compromisso devem ser registradas no Selic sob o código 1047, as demais, sob o código 1044. Rio de Janeiro, 1º de novembro de 2006. Departamento de Operações do Mercado Aberto Ivan Luís Gonçalves de Oliveira Lima Chefe

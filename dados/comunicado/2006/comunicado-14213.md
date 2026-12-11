@@ -1,0 +1,18 @@
+---
+id: "comunicado-14213"
+tipo: "Comunicado"
+numero: "14213"
+titulo: "COMUNICADO N. 014213"
+data_publicacao: "2006-02-23"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 22 de fevereiro de 2006."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14213"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 014213
+
+> **Ementa:** Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 22 de fevereiro de 2006.
+
+COMUNICADO N. 014213 -------------------- Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 22 de fevereiro de 2006. De acordo com o que determina a Resolução n. 2.809, de 21.12.00, comunicamos que a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao período de 22.02.2006 a 22.03.2006 são, respectivamente: 1,0616% (um inteiro e seiscentos e dezesseis décimos de milésimo por cento), 1,0101 (um inteiro e cento e um décimos de milésimo) e 0,0511% (quinhentos e onze décimos de milésimo por cento). Brasília, 23 de fevereiro de 2006. Departamento Econômico Altamir Lopes Chefe

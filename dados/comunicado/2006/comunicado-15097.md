@@ -1,0 +1,18 @@
+---
+id: "comunicado-15097"
+tipo: "Comunicado"
+numero: "15097"
+titulo: "COMUNICADO N. 015097"
+data_publicacao: "2006-11-28"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Uno- E Brasil Banco de Investimento S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15097"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 015097
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de direção no Uno- E Brasil Banco de Investimento S.A.
+
+COMUNICADO N. 015097 -------------------- Divulga Declaração de Propósito de pretendente a cargo de direção no Uno- E Brasil Banco de Investimento S.A. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal Valor Econômico, nos dias de 7 e 8 de novembro de 2006, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO REYNALDO PASSANEZI FILHO, portador da cédula de identidade RG nº 13.282.438 SSP/SP e inscrito no CPF/MF sob nº 056.264.178-50, DECLARA sua intenção de exercer cargo de administração no UNO-E BRASIL BANCO DE INVESTIMENTO S.A., CNPJ nº 45.283.173/0001-00, e que preenche as condições estabelecidas no art. 2º da Resolução nº 3.041, de 28 de novembro de 2002. Esclarece que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observando que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL - DEORF - Departamento de Organização do Sistema Financeiro - Gerência Técnica I em São Paulo - Av. Paulista, 1804, 5º andar, São Paulo-SP. São Paulo-SP, 26 de outubro de 2006. Reynaldo Passanezi Filho." Brasília, 28 de novembro de 2006. Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

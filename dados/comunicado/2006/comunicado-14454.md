@@ -1,0 +1,18 @@
+---
+id: "comunicado-14454"
+tipo: "Comunicado"
+numero: "14454"
+titulo: "COMUNICADO N. 014454"
+data_publicacao: "2006-05-02"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Intermedium Crédito Financiamento Investimento S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14454"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 014454
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente ao cargo de direção na Intermedium Crédito Financiamento Investimento S.A.
+
+COMUNICADO N. 014454 -------------------- Divulga Declaração de Propósito de pretendente ao cargo de direção na Intermedium Crédito Financiamento Investimento S.A. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal O Tempo, nos dias 28 e 29 de abril de 2006, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO EVANDRO ALVIM ALMEIDA, portador da cédula de identidade nº MG- 13.633.329 expedida pelo SSPMG, CPF 399.363.687-20: DECLARA sua intenção de exercer cargo na direção da Intermedium Crédito Financiamento Investimento SA e que preenche as condições estabelecidas no art. 2º da resolução 3.041, de 28 de novembro de 2.002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observando que o declarante pode na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro - Deorf Avenida Alvares Cabral, nº 1605 CEP: 30170-001 Belo Horizonte - MG" Brasília, 2 de maio de 2006 Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

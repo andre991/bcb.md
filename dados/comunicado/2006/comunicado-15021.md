@@ -1,0 +1,18 @@
+---
+id: "comunicado-15021"
+tipo: "Comunicado"
+numero: "15021"
+titulo: "COMUNICADO N. 015021"
+data_publicacao: "2006-11-03"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 01 de novembro de 2006."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15021"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 015021
+
+> **Ementa:** Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 01 de novembro de 2006.
+
+COMUNICADO N. 015021 -------------------- Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 01 de novembro de 2006. De acordo com o que determina a Resolução n. 3.354, de 31.03.06, comunicamos que a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao período de 01.11.2006 a 01.12.2006 são, respectivamente: 0,9893% (nove mil, oitocentos e noventa e três décimos de milésimo por cento), 1,0086 (um inteiro e oitenta e seis décimos de milésimo) e 0,1282% (um mil, duzentos e oitenta e dois décimos de milésimo por cento). Brasília, 03 de novembro de 2006. Departamento Econômico Altamir Lopes Chefe

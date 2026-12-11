@@ -1,0 +1,18 @@
+---
+id: "comunicado-14306"
+tipo: "Comunicado"
+numero: "14306"
+titulo: "COMUNICADO N. 014306"
+data_publicacao: "2006-03-22"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Time Distribuidora de Títulos e Valores Mobiliários Ltda."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14306"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 014306
+
+> **Ementa:** Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Time Distribuidora de Títulos e Valores Mobiliários Ltda.
+
+COMUNICADO N. 014306 -------------------- Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Time Distribuidora de Títulos e Valores Mobiliários Ltda. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal Monitor Mercantil, nos dias 16 e 17 de março de 2006, em atendimento ao disposto na Resolução 3.040, de 28 de novembro de 2002 e na Circular 3.179, de 26 de fevereiro de 2003: "DECLARAÇÃO DE PROPÓSITO TIME DTVM LTDA - CNPJ 58 232 208/0001-16 I - Declara sua intenção de alterar o contrato social, modificando seu objeto social, deixando de atuar como instituição integrante do Sistema Financeiro Nacional, não realizando, em decorrência, operações típicas de instituição sujeita à autorização do Banco Central do Brasil. II - ESCLARECE que , nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de trinta dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados , acompanhado da documentação comprobatória , observado que o declarante pode na forma da legislação em vigor, ter direito a vistas do processo respectivo. Banco Central do Brasil Departamento de Organização do Sistema Financeiro - DEORF Av. Presidente Vargas nº 730/19º andar - CEP 20 071-900 Rio de Janeiro -RJ Processo nº 0501313188." Brasília, 22 de março de 2006 Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe
