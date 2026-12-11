@@ -1,0 +1,24 @@
+---
+id: "ato-de-diretor-593"
+tipo: "Ato de Diretor"
+numero: "593"
+titulo: "Ato de Diretor N° 593"
+data_publicacao: "2016-05-20"
+orgao: "Banco Central do Brasil"
+ementa: "Prorroga o prazo para conclusão dos trabalhos."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=593"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Ato de Diretor N° 593
+
+> **Ementa:** Prorroga o prazo para conclusão dos trabalhos.
+
+O Diretor de Organização do Sistema Financeiro e Controle de Operações do Crédito Rural do Banco Central do Brasil, no uso das atribuições que lhe confere o art. 17, inciso IV, do Regimento Interno, com base no art. 41, § 2º, da Lei nº 6.024, de 13 de março de 1974, e nos arts. 4º e 7º do Regulamento Anexo à Portaria nº 82.265, de 9 de setembro de 2014,
+
+R E S O L V E :
+
+Fica prorrogado por 60 (sessenta) dias, a contar de 23 de maio de 2016, o prazo para conclusão do inquérito instaurado na Catedral Corretora de Câmbio e Títulos Mobiliários Ltda. - Em liquidação extrajudicial (CNPJ 15.230.501/0001-31), com sede em Salvador (BA).
+
+Sidnei Corrêa Marques

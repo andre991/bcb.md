@@ -1,0 +1,18 @@
+---
+id: "comunicado-29612"
+tipo: "Comunicado"
+numero: "29612"
+titulo: "Comunicado N° 29.612"
+data_publicacao: "2016-06-20"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de responsabilidade do Banco de Tokyo-Mitsubishi UFJ Brasil S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29612"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 29.612
+
+> **Ementa:** Divulga Declaração de Propósito de responsabilidade do Banco de Tokyo-Mitsubishi UFJ Brasil S.A.
+
+Divulgamos, abaixo, inteiro teor da Declaração de Propósito publicada no jornal Valor EconÔmico, nos dias 16 e 17 de junho de 2016. **"**DECLARAÇÃO DE PROPÓSITO RYOICHI KONISHI, portador do RNE nº V390356-8 e CPF/MF nº 231.109.628-10, DECLARA, nos termos do art. 6º do Regulamento Anexo II à Resolução nº 4.122, de 2 de agosto de 2012, sua intenção de exercer cargo de administração (DIRETOR EXECUTIVO) no BANCO DE TOKYO-MITSUBISHI UFJ BRASIL S/A. ESCLARECE que eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da divulgação, por aquela Autarquia, de comunicado público acerca desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL. Departamento de Organização do Sistema Financeiro – Deorf – Gerência Técnica em São Paulo, Avenida Paulista, 1.804, 5º andar, 01310-922 – São Paulo/SP.**" _  _**Adalberto Gomes da Rocha Chefe do Departamento de Organização do Sistema Financeiro.

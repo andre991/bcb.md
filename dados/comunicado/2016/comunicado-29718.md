@@ -1,0 +1,22 @@
+---
+id: "comunicado-29718"
+tipo: "Comunicado"
+numero: "29718"
+titulo: "Comunicado N° 29.718"
+data_publicacao: "2016-07-18"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 15 de julho de 2016"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29718"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 29.718
+
+> **Ementa:** Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 15 de julho de 2016
+
+De acordo com o que determina a Resolução n. 3.354, de 31.3.2006, comunicamos que a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao período de 15.07.2016 a 15.08.2016 são, respectivamente: 1,0203% (um inteiro e duzentos e três décimos de milésimo por cento), 1,0083 (um inteiro e oitenta e três décimos de milésimo) e 0,1887% (um mil, oitocentos e oitenta e sete décimos de milésimo por cento).
+
+Tulio José Lenti Maciel
+
+Chefe do Departamento Econômico

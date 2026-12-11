@@ -1,0 +1,18 @@
+---
+id: "comunicado-29488"
+tipo: "Comunicado"
+numero: "29488"
+titulo: "Comunicado N° 29.488"
+data_publicacao: "2016-05-12"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de responsabilidade da Banrisul S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29488"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 29.488
+
+> **Ementa:** Divulga Declaração de Propósito de responsabilidade da Banrisul S.A.
+
+Divulgamos, abaixo, inteiro teor da Declaração de Propósito publicada nos jornais: Correio do Povo, Jornal do Comércio e Zero Hora, nos dias 9 e 10 de maio de 2016: **"**DECLARAÇÃO DE PROPÓSITO Paulo Ricardo Fernandes Gomes, CPF nº 250.754.620-49 e Antonio Avila da Silva, CPF nº 050.276.407-49, DECLARAM, nos termos do art. 6º, do Regulamento Anexo II à Resolução nº 4.122, de 2 de agosto de 2012, sua intenção de exercer cargos de Administração na Banrisul S.A. Corretora de Valores Mobiliários e Câmbio. ESCLARECEM que eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da divulgação, por aquela Autarquia, de comunicado público acerca desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro (Deorf) Gerência-Técnica em Porto Alegre (GTPAL) Rua Sete de Setembro, 586 – 12º andar – 90010-190 Porto Alegre – RS FAX: (51) 3215-7241.**" _  _**Adalberto Gomes da Rocha Chefe do Departamento de Organização do Sistema Financeiro.

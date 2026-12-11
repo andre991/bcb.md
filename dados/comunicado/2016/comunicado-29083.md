@@ -1,0 +1,22 @@
+---
+id: "comunicado-29083"
+tipo: "Comunicado"
+numero: "29083"
+titulo: "Comunicado N° 29.083"
+data_publicacao: "2016-02-05"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 04 de fevereiro de 2016"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29083"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 29.083
+
+> **Ementa:** Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 04 de fevereiro de 2016
+
+De acordo com o que determina a Resolução n. 3.354, de 31.03.2006, comunicamos que a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao período de 04.02.2016 a 04.03.2016 são, respectivamente: 0,9512% (nove mil, quinhentos e doze décimos de milésimo por cento), 1,0084 (um inteiro e oitenta e quatro décimos de milésimo) e 0,1103% (um mil, cento e três décimos de milésimo por cento).
+
+Fernando Alberto G Sampaio C Rocha
+
+Chefe do Departamento Econômico, em exercício

@@ -1,0 +1,20 @@
+---
+id: "comunicado-30242"
+tipo: "Comunicado"
+numero: "30242"
+titulo: "Comunicado N° 30.242"
+data_publicacao: "2016-12-14"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30242"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 30.242
+
+> **Ementa:** Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.
+
+Divulgamos o nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de instituições financeiras, administradoras de consórcio e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil: **Processo:** 1601622062. **Data do despacho:** 13.12.2016. **Instituição:** BRB - Crédito, Financiamento e Investimento S.A. (CNPJ 33.136.888). **Ato societário:** Assembleia Geral Extraordinária de 1º.9.2016. **Órgão estatutário:** Diretoria Colegiada. **Nome:** Nilban de Melo Junior (CPF 238.632.691-87).
+
+Adalberto Gomes da Rocha Chefe do Departamento de Organização do Sistema Financeiro
