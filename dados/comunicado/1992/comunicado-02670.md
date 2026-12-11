@@ -1,0 +1,18 @@
+---
+id: "comunicado-2670"
+tipo: "Comunicado"
+numero: "2670"
+titulo: "COMUNICADO N. 002670"
+data_publicacao: "1992-01-08"
+orgao: "Banco Central do Brasil"
+ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS CONFORME ABAIXO INDICADO."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2670"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 002670
+
+> **Ementa:** DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS CONFORME ABAIXO INDICADO.
+
+COMUNICADO N. 002670 -------------------- DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS CONFORME ABAIXO INDICADO. TENDO EM VISTA O DISPOSTO NO ART. 12 DA LEI N. 8.177, DE 01.03.91, COMUNICAMOS OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SEREM APLICADOS NO DIA: --------------------------------------------------------------------- | PESSOAS FISICAS E | DATA DE ANIVERSARIO | ENTIDADES SEM FINS | PESSOAS JURIDICAS | LUCRATIVOS | -----------------------|---------------------|----------------------- 10.01.92 | 1,272024 | 2,031173 _|_|_ BRASILIA (DF), 08 DE JANEIRO DE 1992 GUSTAVO JORGE LABOISSIERE LOYOLA DIRETOR

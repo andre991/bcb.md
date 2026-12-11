@@ -1,0 +1,18 @@
+---
+id: "comunicado-2999"
+tipo: "Comunicado"
+numero: "2999"
+titulo: "COMUNICADO N. 002999"
+data_publicacao: "1992-09-08"
+orgao: "Banco Central do Brasil"
+ementa: "FIXA A TRD PARA O DIA 09 DE SETEMBRO DE 1992."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2999"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 002999
+
+> **Ementa:** FIXA A TRD PARA O DIA 09 DE SETEMBRO DE 1992.
+
+COMUNICADO N. 002999 -------------------- FIXA A TRD PARA O DIA 09 DE SETEMBRO DE 1992. COM BASE NO QUE DISPOE O ART. 1., PARAGRAFO 1., DA LEI N. 8.177, DE 01.03.91, COMUNICAMOS QUE A TAXA REFERENCIAL DIA- RIA - TRD PARA O DIA 09 DE SETEMBRO DE 1992 E 1,074988% (UMVIR- GULA ZERO SETE QUATRO NOVE OITO OITO POR CENTO) AO DIA. BRASILIA (DF), 08 DE SETEMBRO DE 1992 GUSTAVO JORGE LABOISSIERE LOYOLA PEDRO LUIZ BODIN DE MORAES DIRETOR DIRETOR
