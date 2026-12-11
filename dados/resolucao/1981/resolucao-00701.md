@@ -1,0 +1,20 @@
+---
+id: "resolucao-701"
+tipo: "Resolução"
+numero: "701"
+titulo: "Resolução Nº 701"
+data_publicacao: "1981-08-26"
+orgao: "Banco Central do Brasil"
+ementa: "FUNDO DE PARTICIPACAO DO PIS/PASEP - REMUNERACAO DOS AGENTES NO PERIODO DE 01/07/81 ATE 30/06/82."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=701"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 701
+
+> **Ementa:** FUNDO DE PARTICIPACAO DO PIS/PASEP - REMUNERACAO DOS AGENTES NO PERIODO DE 01/07/81 ATE 30/06/82.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000701 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei nº 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista o disposto no art. 2º da Lei Complementar nº 19, de 25.06.74, regulamentada pelo Decreto nº 74.333, de 30.07.74, R E S O L V E U: Manter nos níveis atuais, para o período de 1º.07.81 até 30.06.82, as comissões e taxas de aplicação relativas à execução dos Programas de Integração Social - PIS e de Formação do Patrimônio do Servidor Público - PASEP, estabelecidas pelos itens III, IV, V, VI e VII da Resolução nº 298, de 30.07.74, modificados pela Resolução nº 343, de 1º.10.75. Brasília-DF, 26 de agosto de 1981 Carlos Geraldo Langoni Presidente

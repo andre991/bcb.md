@@ -1,0 +1,20 @@
+---
+id: "carta-circular-691"
+tipo: "Carta Circular"
+numero: "691"
+titulo: "Carta Circular Nº 691"
+data_publicacao: "1981-12-11"
+orgao: "Banco Central do Brasil"
+ementa: "INCLUSAO DO ITEM 22.1 NO REGULAMENTO DIVULGADO PELA CIRC BCB 651/1981."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=691"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Carta Circular Nº 691
+
+> **Ementa:** INCLUSAO DO ITEM 22.1 NO REGULAMENTO DIVULGADO PELA CIRC BCB 651/1981.
+
+> **Situação:** revogada
+
+_Texto não disponível na fonte._

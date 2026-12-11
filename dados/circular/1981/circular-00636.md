@@ -1,0 +1,20 @@
+---
+id: "circular-636"
+tipo: "Circular"
+numero: "636"
+titulo: "Circular Nº 636"
+data_publicacao: "1981-05-28"
+orgao: "Banco Central do Brasil"
+ementa: "ASSISTENCIA FINANCEIRA ESPECIAL AOS AGROPECUARISTAS PREJUDICADOS POR ESTIAGENS NA REGIAO NORDESTE -EXTENSAO DA MEDIDA A MUNICIPIOS DOS ESTADOS - PRORROGACAO DO PRAZO PARA 30/06/81 DA QUITACAO DOS JUROS."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=636"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Circular Nº 636
+
+> **Ementa:** ASSISTENCIA FINANCEIRA ESPECIAL AOS AGROPECUARISTAS PREJUDICADOS POR ESTIAGENS NA REGIAO NORDESTE -EXTENSAO DA MEDIDA A MUNICIPIOS DOS ESTADOS - PRORROGACAO DO PRAZO PARA 30/06/81 DA QUITACAO DOS JUROS.
+
+> **Situação:** revogada
+
+CIRCULAR N. 000636 ------------------ Às Instituições Financeiras do Sistema Nacional de Crédito Rural Comunicamos que a assistência financeira prevista na Circular nº 626, de 03.04.81, fica estendida aos municípios abaixo: ESTADO DO MARANHÃO Afonso Cunha, Aldeias Altas, Alto Parnaíba, Anapurus, Araioses, Balsas, Barão de Grajaú, Benedito Leite, Buriti, Buriti Bravo, Cantanhede, Carutapera, Caxias, Chapadinha, Codó, Colinas, Coroatá, Duque Bacelar, Fortaleza dos Nogueiras, Fortuna, Gonçalves Dias, Governador Eugênio Barros, Graça Aranha, Grajaú, Imperatriz, Lago da Pedra, Loreto, Mata Roma, Matinha, Matões, Mirador, Nina Rodrigues, Nova Iorque, Palmeirândia, Paraibano, Parnarama, Passagem Franca, Pastos Bons, Pinheiro, Pirapemas, Presidente Vargas, Riachão, Sambaíba, Santa Luzia, Santo Antônio dos Lopes, São Benedito do Rio Prêto, São Bernardo, São Domingos do Maranhão, São Félix de Balsas, São Francisco do Maranhão, São João dos Patos, São Luis, São Luís Gonzaga do Maranhão, São Raimundo das Mangabeiras, Sucupira do Norte, Tasso Fragoso, Timbiras, Timon, Tuntum, Turiaçu, Urbano Santos, Viana. ESTADO DE MINAS GERAIS Águas Vermelhas, Bocaiúva, Botumirim, Brasília de Minas, Buritizeiro, Capitão Enéas, Claro dos Poções, Coração de Jesus, Cristália, Engenheiro Navarro, Espinosa, Francisco Dumont, Francisco Sá, Grão Mogol, Ibiaí, Itacambira, Itacarambi, Janaúba, Januária, Jequitaí, Juramento, Lagoa dos Patos, Lassance, Manga, Mato Verde, Mirabela, Montalvânia, Monte Azul, Montes Claros, Pirapora, Porteirinha, Riacho dos Machados, Rio Pardo de Minas, Rubelita, Salinas, São Francisco, São João da Ponte, São João do Paraíso, Taiobeiras, Ubaí, Várzea da Palma, Varzelândia. 2. Nos casos de propriedades situadas nos municípios constantes desta Circular ou da Circular nº 632, de 07.05.81, as quitações abrangerão os juros e acessórios incidentes até a data de sua efetivação, que deverá ocorrer até 30.06.81. Brasília-DF, 28 de maio de 1981 José Kléber Leite de Castro Diretor
