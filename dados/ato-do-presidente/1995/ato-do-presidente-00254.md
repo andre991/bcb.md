@@ -1,0 +1,18 @@
+---
+id: "ato-do-presidente-254"
+tipo: "Ato do Presidente"
+numero: "254"
+titulo: "ATO-PRESI N. 000254"
+data_publicacao: "1995-04-06"
+orgao: "Banco Central do Brasil"
+ementa: "I - dispensar a Sr. LIDUINA MARIA SILVA FARIA das funcoes de liquidante da GUAJARA - ADMINISTRADORA DE CONSORCIO S/C LTDA. - Em Liquidacao Extrajudicial, com sede em Fortaleza (CE);"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=254"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# ATO-PRESI N. 000254
+
+> **Ementa:** I - dispensar a Sr. LIDUINA MARIA SILVA FARIA das funcoes de liquidante da GUAJARA - ADMINISTRADORA DE CONSORCIO S/C LTDA. - Em Liquidacao Extrajudicial, com sede em Fortaleza (CE);
+
+ATO-PRESI N. 000254 ------------------- O Presidente do BANCO CENTRAL DO BRASIL, no uso de suas atribuicoes, com base no art. 16, da Lei n. 6.024, de 13.03.74, R E S O L V E: I - dispensar a Sr. LIDUINA MARIA SILVA FARIA das funcoes de liquidante da GUAJARA - ADMINISTRADORA DE CONSORCIO S/C LTDA. - Em Liquidacao Extrajudicial, com sede em Fortaleza (CE); II - nomear, em substituicao, o Sr. ELIESER FORTE MAGALHAES FILHO , carteira de identidade RG n. 328.428 - SSP/CE e CPF n. 032.689.853-00. Brasilia (DF), 06 de abril de 1995. Persio Arida Presidente
