@@ -1,0 +1,18 @@
+---
+id: "comunicado-16129"
+tipo: "Comunicado"
+numero: "16129"
+titulo: "COMUNICADO N. 016129"
+data_publicacao: "2007-09-26"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Ibi S.A.- Banco Múltiplo"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16129"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 016129
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Ibi S.A.- Banco Múltiplo
+
+COMUNICADO N. 016129 -------------------- Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Ibi S.A.- Banco Múltiplo Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal DCI - Diário Comércio, Indústria e Serviços, nos dias 14 e 15 a 17 de setembro de 2007, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO Antonio Carlos Soares Junior, portador da Cédula de Identidade nº 9.436.053 SSP/SP e do CPF nº 093.016.138-67, DECLARA sua intenção de exercer cargo de administração no Banco Ibi S.A. - Banco Múltiplo e que preenche as condições estabelecidas no art. 2º da Resolução nº 3.041, de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro Gerência Técnica em São Paulo Avenida Paulista 1804 - 5º andar Caixa Postal 1964 01310-922 - São Paulo - SP São Paulo (SP), 13 de setembro de 2007." Brasília, 26 de setembro de 2007. Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

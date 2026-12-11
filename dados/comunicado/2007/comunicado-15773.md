@@ -1,0 +1,18 @@
+---
+id: "comunicado-15773"
+tipo: "Comunicado"
+numero: "15773"
+titulo: "COMUNICADO N. 015773"
+data_publicacao: "2007-06-12"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de diretor executivo Banco Standard de Investimentos S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15773"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 015773
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de diretor executivo Banco Standard de Investimentos S.A.
+
+COMUNICADO N. 015773 -------------------- Divulga Declaração de Propósito de pretendente a cargo de diretor executivo Banco Standard de Investimentos S.A. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no Jornal da Tarde, nos dias 5 e 6 de junho de 2007, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO Cláudio Roberto Cusin, portador do documento de identidade RG nº. 10.590.403 e inscrito no CPF/MF sob o nº. 051.156.318-30. DECLARA sua intenção de exercer o cargo de Diretor Executivo no Banco Standard de Investimentos S.A. e que preenche as condições estabelecidas no artigo 2º da Resolução nº 3.041 de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Avenida Paulista 1804 - 5º andar - Bela Vista DEORF - Departamento de Organização do Sistema Financeiro São Paulo, 04 de junho de 2007. CLAUDIO ROBERTO CUSIN- Brasília, 12 de junho de 2007 Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

@@ -1,0 +1,18 @@
+---
+id: "comunicado-15989"
+tipo: "Comunicado"
+numero: "15989"
+titulo: "COMUNICADO N. 015989"
+data_publicacao: "2007-08-13"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 10 de agosto de 2007."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15989"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 015989
+
+> **Ementa:** Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 10 de agosto de 2007.
+
+COMUNICADO N. 015989 -------------------- Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 10 de agosto de 2007. De acordo com o que determina a Resolução n. 3.354, de 31.03.06, comunicamos que a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao período de 10.08.2007 a 10.09.2007 são, respectivamente: 0,8117% (oito mil, cento e dezessete décimos de milésimo por cento), 1,0076 (um inteiro e setenta e seis décimos de milésimo) e 0,0513% (quinhentos e treze décimos de milésimo por cento). Brasília, 13 de agosto de 2007. Departamento Econômico Altamir Lopes Chefe

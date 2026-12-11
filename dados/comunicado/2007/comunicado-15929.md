@@ -1,0 +1,18 @@
+---
+id: "comunicado-15929"
+tipo: "Comunicado"
+numero: "15929"
+titulo: "COMUNICADO N. 015929"
+data_publicacao: "2007-07-26"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento do BankBoston N.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15929"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 015929
+
+> **Ementa:** Divulga Declaração de Propósito de cancelamento da autorização para funcionamento do BankBoston N.A.
+
+COMUNICADO N. 015929 -------------------- Divulga Declaração de Propósito de cancelamento da autorização para funcionamento do BankBoston N.A. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal DCI - Comércio Indústria e Serviços, nos dias 24 e 25 de julho de 2007, em atendimento ao disposto na Resolução 3.040, de 28 de novembro de 2002 e na Circular 3.179, de 26 de fevereiro de 2003: "DECLARAÇÃO DE PROPÓSITO Cancelamento da Autorização para Funcionamento O BANKBOSTON, N.A., inscrito no CNPJ/MF sob o nº 33.140.666/0001-02, I - DECLARA sua intenção de se transformar em subsidiária brasileira do Bank of America, NA, alterando a sua denominação para BankBoston Administração S.A., modificando o seu objeto social, deixando de atuar como instituição integrante do Sistema Financeiro Nacional (SFN), não realizando, em decorrência, operações típicas de instituição sujeita à autorização do Banco Central do Brasil; e II - ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de trinta dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro (Deorf) Gerência Técnica em São Paulo I (GTSP1) Avenida Paulista, 1804 - 5º andar 01310-922 - São Paulo - SP Protocolo nº 0701379463" Brasília, 26 de julho de 2007. Departamento de Organização do Sistema Financeiro Adalberto Gomes da Rocha Chefe, substituto

@@ -1,0 +1,18 @@
+---
+id: "comunicado-16253"
+tipo: "Comunicado"
+numero: "16253"
+titulo: "COMUNICADO N. 016253"
+data_publicacao: "2007-11-08"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado do Pará S/A"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16253"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 016253
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado do Pará S/A
+
+COMUNICADO N. 016253 -------------------- Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado do Pará S/A Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal Diário do Pará, nos dias 5 e 6 de novembro de 2007, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO JOSÉ JÚLIO FERREIRA LIMA (Carteira de Identidade nº 3534798 - SSP/PA / CPF/MF Nº 189.687.082-15) Devidamente indicado, DECLARA sua intenção de exercer cargo de administração no BANCO DO ESTADO DO PARÁ S/A. (CNPJ 04.913.711/0001- 08) e que preenche as condições estabelecidas no art. 2º, da Resolução 3.041, de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de 15 (quinze) dias, contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhadas da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vista do processo respectivo. BANCO CENTRAL DO BRASIL - Departamento de Organização do Sistema Financeiro - DEORF - Gerência Técnica Regional em RECIFE - GTREC - Rua da Aurora, 1259 - Santo Amaro - CEP: 50.040-090 - Recife/PE. Belém(PA), 01 de novembro de 2007 JOSÉ JÚLIO FERREIRA LIMA" Brasília, 8 de novembro de 2007. Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

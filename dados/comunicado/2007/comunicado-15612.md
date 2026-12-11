@@ -1,0 +1,18 @@
+---
+id: "comunicado-15612"
+tipo: "Comunicado"
+numero: "15612"
+titulo: "COMUNICADO N. 015612"
+data_publicacao: "2007-04-20"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Estado de Santa Catarina S.A. - BADESC"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15612"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 015612
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Estado de Santa Catarina S.A. - BADESC
+
+COMUNICADO N. 015612 -------------------- Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Estado de Santa Catarina S.A. - BADESC Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no Jornal Diário Catarinense, nos dias 19 e 20 de abril de 2007, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO JOÃO OMAR MACAGNAM, Carteira de Identidade nº 290.112-9 SSP-SC, CPF: 021.849.409-25 DECLARA sua intenção de exercer cargo de administração na Agência de Fomento do Estado de Santa Catarina S.A. - BADESC, para o qual preenche as condições estabelecidas no art. 2º da Resolução nº 3041, de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Delegacia Regional em Porto Alegre Depto de Organização do Sistema Financeiro - DEORF Gerência Técnica em Porto Alegre - RS Rua Sete de Setembro, 586 90010-190 - PORTO ALEGRE - RS- Brasília, 20 de abril de 2006 Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe
