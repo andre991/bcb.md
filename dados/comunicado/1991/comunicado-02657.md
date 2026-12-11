@@ -1,0 +1,18 @@
+---
+id: "comunicado-2657"
+tipo: "Comunicado"
+numero: "2657"
+titulo: "COMUNICADO N. 002657"
+data_publicacao: "1991-12-30"
+orgao: "Banco Central do Brasil"
+ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NOS DIAS ABAIXO RELACIO- NADOS."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2657"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 002657
+
+> **Ementa:** DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NOS DIAS ABAIXO RELACIO- NADOS.
+
+COMUNICADO N. 002657 -------------------- DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NOS DIAS ABAIXO RELACIO- NADOS. TENDO EM VISTA O DISPOSTO NO ART. 3. DO DECRETO N. 94.548, DE 02.07.87, E NOS ARTS. 12 E 15 DA LEI N. 8.177, DE 01.03.91, COMUNICAMOS OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPO- SITOS DE POUPANCA A SEREM APLICADOS NOS DIAS: ---------------------------------------------------------------- | PESSOAS FISICAS E | DATA DE ANIVERSARIO | ENTIDADES SEM FINS | PESSOAS JURIDICAS | LUCRATIVOS | ---------------------------------------------------------------- 03.01.92 | 1,282157 | 1,999705 04.01.92 | 1,280116 | 2,006684 05.01.92 | 1,264372 | 1,991929 06.01.92 | 1,248820 | 1,991929 07.01.92 | 1,247048 | 2,013688 ----------------------------------------------------------------- BRASILIA (DF), 30 DE DEZEMBRO DE 1991 GUSTAVO JORGE LABOISSIERE LOYOLA DIRETOR

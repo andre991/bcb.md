@@ -1,0 +1,20 @@
+---
+id: "carta-circular-2231"
+tipo: "Carta Circular"
+numero: "2231"
+titulo: "Carta Circular Nº 2.231"
+data_publicacao: "1991-11-12"
+orgao: "Banco Central do Brasil"
+ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. REVOGA O NORMATIVO QUE MENCIONA."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2231"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Carta Circular Nº 2.231
+
+> **Ementa:** PROGRAMA FEDERAL DE DESREGULAMENTACAO. REVOGA O NORMATIVO QUE MENCIONA.
+
+> **Situação:** revogada
+
+CARTA-CIRCULAR N. 002231 ------------------------ PROGRAMA FEDERAL DE DESREGULAMENTACAO. REVOGA O NORMATIVO QUE MENCIONA. LEVAMOS AO CONHECIMENTO DOS INTERESSADOS QUE: I - FICA REVOGADO O COMUNICADO DECAM N. 1.203, DE 19.10.89; II - CONTINUA OBRIGATORIA A ENTREGA A BANCO AUTO- RIZADO A OPERAR EM CAMBIO DA VIA V DA GUIA OU DECLARACAO DE EXPORTA- CAO. III - ESTA CARTA-CIRCULAR ENTRA EM VIGOR NA DATA DE SUA PUBLICACAO. BRASILIA (DF), 12 DE NOVEMBRO DE 1991 DEPARTAMENTO DE CAMBIO GILBERTO DE ALMEIDA NOBRE CHEFE
