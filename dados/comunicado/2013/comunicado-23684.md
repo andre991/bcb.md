@@ -1,0 +1,22 @@
+---
+id: "comunicado-23684"
+tipo: "Comunicado"
+numero: "23684"
+titulo: "Comunicado Nº 23.684"
+data_publicacao: "2013-04-01"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Banestes Distribuidora de Títulos e Valores Mobiliários S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23684"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado Nº 23.684
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de administração na Banestes Distribuidora de Títulos e Valores Mobiliários S.A.
+
+Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal A Gazeta, nos dias 27 e 28 de março 2013, em atendimento ao disposto na Resolução nº 4.122, de 2 de agosto de 2012, e na Circular nº 3.611, de 31 de outubro de 2012:
+
+"DECLARAÇÃO DE PROPÓSITO Vitor Lopes Duarte, carteira de identidade n.º 1.930.691, SSP/ES, CPF n.º 099.650.437-01, DECLARA sua intenção de exercer cargo de administração na Banestes Distribuidora de Títulos e Valores Mobiliários S.A., CNPJ n.º 28.156.057/0001-01, e que preenche as condições estabelecidas no art. 2º do Regulamento Anexo II à Resolução n<sup>o</sup> 4.122, de 2 de agosto de 2012. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da divulgação, por aquela Autarquia, de comunicado público acerca desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL - Departamento de Organização do Sistema Financeiro - DEORF Av. Presidente Vargas, 730 CEP 20071-001 – Rio de Janeiro – RJ”
+
+Adalberto Gomes da Rocha Chefe do Departamento de Organização do Sistema Financeiro

@@ -1,0 +1,24 @@
+---
+id: "comunicado-23688"
+tipo: "Comunicado"
+numero: "23688"
+titulo: "Comunicado Nº 23.688"
+data_publicacao: "2013-04-02"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Centro Leste do Paraná - Sicoob Centro Leste."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23688"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado Nº 23.688
+
+> **Ementa:** Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Centro Leste do Paraná - Sicoob Centro Leste.
+
+Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no Jornal Diário dos Campos, nos dias 27 e 28 de março de 2013, em atendimento ao disposto na Resolução nº 4.122, de 2 de agosto de 2012, e na Circular nº 3.611, de 31 de outubro de 2012:
+
+"DECLARAÇÃO DE PROPÓSITO FABIO CRISTIANO ALVES cédula de identidade nº 4.996.748-9 SSP/PR, CPF nº 806.909.209-20 LUIZ CARLOS MARTINS - cédula de identidade nº 4.600.250-4 SSP/PR, CPF nº 588.379.909-44 DECLARAM sua intenção de exercer cargos de administração na COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO CENTRO LESTE DO PARANÁ SICOOB CENTRO LESTE e que preenchem as condições estabelecidas no art. 2º do Regulamento Anexo II à Resolução nº 4.122, de 2 de agosto de 2012. ESCLARECEM que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da divulgação, por aquela Autarquia, de comunicado público acerca desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. Banco Central do Brasil - DEORF/GTCUR Av. Cândido de Abreu, 344 – Centro Cívico Curitiba – PR CEP 80530-914 Telêmaco Borba, 21 de março de 2013”
+
+Adalberto Gomes da Rocha
+
+Chefe do Departamento de Organização do Sistema Financeiro

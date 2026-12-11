@@ -1,0 +1,24 @@
+---
+id: "comunicado-24373"
+tipo: "Comunicado"
+numero: "24373"
+titulo: "Comunicado Nº 24.373"
+data_publicacao: "2013-08-23"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24373"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado Nº 24.373
+
+> **Ementa:** Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio
+
+**Resultado do Leilão de Câmbio 8/2013**
+
+O Departamento de Operações das Reservas Internacionais (DEPIN), do Banco Central do Brasil, comunica que a taxa de corte do leilão **8/2013** foi de **2,465100**.
+
+Brasília-DF, 23/08/2013
+
+MARCIO BARREIRA DE AYROSA MOREIRA Chefe de Unidade
