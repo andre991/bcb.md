@@ -1,0 +1,20 @@
+---
+id: "circular-2754"
+tipo: "Circular"
+numero: "2754"
+titulo: "Circular Nº 2.754"
+data_publicacao: "1997-05-07"
+orgao: "Banco Central do Brasil"
+ementa: "Dispõe sobre a cobrança de prestações em atraso de contratos de consórcio."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2754"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Circular Nº 2.754
+
+> **Ementa:** Dispõe sobre a cobrança de prestações em atraso de contratos de consórcio.
+
+> **Situação:** revogada
+
+CIRCULAR N. 002754 ------------------ Dispõe sobre a cobrança de prestações em atraso de contratos de consórcio. A Diretoria Colegiada do Banco Central do Brasil, em sessão realizada em 07.05.97 com base no art. 33 da Lei nº 8.177, de 1º.03.91, e em face do contido na Lei nº 9.298, de 1º.08.96, D E C I D I U: Art. 1º Estabelecer que o pagamento de obrigações resultantes de contratos de adesão a grupos de consórcio constituídos a partir da data de publicação desta Circular está sujeito a juros de até 1% a.m. (um por cento ao mês) e multa moratória não superior a 2% (dois por cento) do valor atualizado das prestações em atraso. Art. 2º A aplicação do disposto no artigo anterior aos grupos de consórcio constituídos anteriormente à data de publica- ção desta Circular poderá ocorrer por decisão de assembléia geral. Art. 3º Esta Circular entra em vigor na data de sua publicação. Brasília, 7 de maio de 1997 Alkimar Ribeiro Moura Diretor
