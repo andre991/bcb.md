@@ -1,0 +1,20 @@
+---
+id: "carta-circular-2039"
+tipo: "Carta Circular"
+numero: "2039"
+titulo: "Carta Circular Nº 2.039"
+data_publicacao: "1989-12-07"
+orgao: "Banco Central do Brasil"
+ementa: "Substitui a carta/proposta e demonstrativo para as instiruições financeiras, com carteira imobiliária ou autorizadas a operar com cardeneta de poupança rural, solicitarem recursos ao BCB da linha especial de assistência financeira de liquidez."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2039"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Carta Circular Nº 2.039
+
+> **Ementa:** Substitui a carta/proposta e demonstrativo para as instiruições financeiras, com carteira imobiliária ou autorizadas a operar com cardeneta de poupança rural, solicitarem recursos ao BCB da linha especial de assistência financeira de liquidez.
+
+> **Situação:** revogada
+
+_Texto não disponível na fonte._

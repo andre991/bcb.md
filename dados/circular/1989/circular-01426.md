@@ -1,0 +1,20 @@
+---
+id: "circular-1426"
+tipo: "Circular"
+numero: "1426"
+titulo: "Circular Nº 1.426"
+data_publicacao: "1989-01-18"
+orgao: "Banco Central do Brasil"
+ementa: "Dispõe que os encargos financeiros para a concessão de linha especial de financiamento a bancos de investimento e a sociedades de crédito, de que trata a Resolução nº 1.247/1987, serão correspondentes à remuneração das LFT, ocorridas no período de vigência do empréstimo, acrescidos de 3% ao ano."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1426"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Circular Nº 1.426
+
+> **Ementa:** Dispõe que os encargos financeiros para a concessão de linha especial de financiamento a bancos de investimento e a sociedades de crédito, de que trata a Resolução nº 1.247/1987, serão correspondentes à remuneração das LFT, ocorridas no período de vigência do empréstimo, acrescidos de 3% ao ano.
+
+> **Situação:** revogada
+
+CIRCULAR N. 001426 ------------------ Às Sociedades de Crédito, Financiamento e Investimento Comunicamos que a Diretoria do Banco Central do Brasil, com base nas disposições contidas na Resolução n. 1.247, de 14.01.87, decidiu que os encargos financeiros para as operações da espécie serão correspondentes à remuneração das Letras Financeiras do Tesouro LFT, ocorrida no período de vigência do empréstimo, acrescidos de 3% a.a. (três por cento ao ano). Brasília-DF, 18 de janeiro de 1989 Wadico Waldir Bucchi Keyler Carvalho Rocha Diretor Diretor

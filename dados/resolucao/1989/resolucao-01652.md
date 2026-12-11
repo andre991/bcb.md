@@ -1,0 +1,20 @@
+---
+id: "resolucao-1652"
+tipo: "Resolução"
+numero: "1652"
+titulo: "Resolução Nº 1.652"
+data_publicacao: "1989-10-25"
+orgao: "Banco Central do Brasil"
+ementa: "REPASSES AO SETOR PUBLICO - ROLAGEM DE COMPROMISSOS RELACIONADOS COM OPERACOES DE CREDITO CONTRATADAS AO AMPARO DA RESOLUCAO 63, DE 21/08/67, POR ENTIDADES DO SETOR PUBLICO, MEDIANTE A UTILIZACAO DOS RECURSOS CAPTADOS SOB A MODALIDADE DA LEI 4131, DE 03/09/62 - RELENDING - ALTERACAO DAS RESOLUCOES 1134, DE 15/05/86, 1540 E 1541, AMBAS DE 30/11/88. PRONUNCIAMENTO DO MINISTRO DA FAZENDA, REGISTRADO EM ATA."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1652"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 1.652
+
+> **Ementa:** REPASSES AO SETOR PUBLICO - ROLAGEM DE COMPROMISSOS RELACIONADOS COM OPERACOES DE CREDITO CONTRATADAS AO AMPARO DA RESOLUCAO 63, DE 21/08/67, POR ENTIDADES DO SETOR PUBLICO, MEDIANTE A UTILIZACAO DOS RECURSOS CAPTADOS SOB A MODALIDADE DA LEI 4131, DE 03/09/62 - RELENDING - ALTERACAO DAS RESOLUCOES 1134, DE 15/05/86, 1540 E 1541, AMBAS DE 30/11/88. PRONUNCIAMENTO DO MINISTRO DA FAZENDA, REGISTRADO EM ATA.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 001652 ------------------- O BANCO CENTRAL DO BRASIL, na forma do artigo 9. da Lei n. 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista o disposto nos artigos 4., incisos V e XXXI, e 57 da mencionada Lei, R E S O L V E U: I - Alterar o item II da Resolução n. 1.134, de 15.05.86, que passa a vigorar com a seguinte redação: "Estabelecer que os depósitos decorrentes de recursos contratados em condições diversas daquelas estabelecidas no item I, pelas empresas estatais de que trata o artigo 2. do Decreto n. 84.128, de 29.10.79, pelos Estados, Distrito Federal, Territórios, Municípios, suas entidades da administração indireta e fundações por eles mantidas, só poderão ser liberados para efeito de amortização de principal ou de pagamento de encargos de empréstimos e financiamentos externos registrados no Banco Central, bem como para liquidação de compromissos decorrentes da contratação de repasses ao amparo da Resolução n. 63, de 21.08.67, observados os cronogramas constantes de aviso de prioridade da Secretaria de Planejamento e Coordenação da Presidência da República (SEPLAN).". II - O Banco Central poderá adotar as medidas julgadas necessárias à execução desta Resolução. III - Esta Resolução entrará em vigor na data de sua publicação. Brasília-DF, 25 de outubro de 1989 Wadico Waldir Bucchi Presidente

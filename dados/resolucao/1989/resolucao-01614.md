@@ -1,0 +1,20 @@
+---
+id: "resolucao-1614"
+tipo: "Resolução"
+numero: "1614"
+titulo: "Resolução Nº 1.614"
+data_publicacao: "1989-06-29"
+orgao: "Banco Central do Brasil"
+ementa: "CREDITO RURAL - PROPOE A PRORROGACAO DO PRAZO DE VENCIMENTO DOS FINANCIAMENTOS DE CUSTEIO DA SOJA ATE A DATA-LIMITE DE 15/09/89 - SAFRA 1988 1989."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1614"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 1.614
+
+> **Ementa:** CREDITO RURAL - PROPOE A PRORROGACAO DO PRAZO DE VENCIMENTO DOS FINANCIAMENTOS DE CUSTEIO DA SOJA ATE A DATA-LIMITE DE 15/09/89 - SAFRA 1988 1989.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 001614 ------------------- O BANCO CENTRAL DO BRASIL, na forma do artigo 9. da Lei n. 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada em 28.06.89, tendo em vista as disposições dos artigos 4. e 14 da Lei n. 4.829, de 05.11.65, R E S O L V E U: I - Determinar que as instituições financeiras concedam prazo de espera até 15 de setembro próximo, para liquidação dos financiamentos de custeio de soja da safra 1988/89, sem prejuízo de subsequente prorrogação em cada caso, se necessário, na forma do MCR 2-7-9. II - Delegar competência ao Banco Central para expedir as normas que se tornem necessárias à execução desta Resolução. III - Estabelecer que esta Resolução entrará em vigor na data de sua publicação. Brasília-DF, 29 de junho de 1989 Wadico Waldir Bucchi Presidente Interino
