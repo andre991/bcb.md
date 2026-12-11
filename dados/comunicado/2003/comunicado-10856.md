@@ -1,0 +1,18 @@
+---
+id: "comunicado-10856"
+tipo: "Comunicado"
+numero: "10856"
+titulo: "COMUNICADO N. 010856"
+data_publicacao: "2003-03-20"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Consórcio Nacional Tradição S/C Ltda."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10856"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 010856
+
+> **Ementa:** Divulga Declaração de Propósito de pretendentes a cargos de direção no Consórcio Nacional Tradição S/C Ltda.
+
+COMUNICADO N. 010856 -------------------- Divulga Declaração de Propósito de pretendentes a cargos de direção no Consórcio Nacional Tradição S/C Ltda. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal Folha de São Paulo, nos dias 10 e 12 de março de 2003, em atendimento ao disposto na Circular 3070, de 7 de dezembro de 2001: "DECLARAÇÃO DE PROPÓSITO LAÉRCIO GENORASSO, inscrito no CPF sob n.º 478.247.199-87: DECLARA sua intenção de exercer cargos na direção no Consórcio Nacional Tradição S/C Ltda., inscrita no CNPJ sob o n.º 59.956.185/0001-55 e que preenche as condições estabelecidas no art. 12 o Regulamento anexo à Circular 3.070, de 07 de dezembro de 2001, do Banco Central do Brasil. Esclarece que nos termos da regulamentação em vigor, eventual objeção à presente declaração deve ser encaminhada diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de até quinze dias contados da data da publicação desta, por intermédio de documento em que o autor esteja devidamente identificado, acompanhado da documentação comprobatória, esclarecido que os declarantes podem ter direito à vista do processo respectivo, na forma da legislação vigente. Banco Central do Brasil DEORF/GTSP1 Av. Paulista, 1804 - 5º andar São Paulo - SP, CEP - 01310-922 Protocolo nº. 9900950563" Brasília, 20 de março de 2003 Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

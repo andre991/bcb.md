@@ -1,0 +1,18 @@
+---
+id: "ato-de-diretor-252"
+tipo: "Ato de Diretor"
+numero: "252"
+titulo: "ATO-DE-DIRETOR N. 000252"
+data_publicacao: "2003-06-12"
+orgao: "Banco Central do Brasil"
+ementa: "I - nomear, para proceder a INQUÉRITO na empresa Banco Royal de Investimento S/A - Em liquidação extrajudicial - (CNPJ 21.594.726/0001-70), com sede em São Paulo (SP), COMISSÃO composta por Ronaldo Fonseca de Paiva (matrícula 8.764.054-6), na função de Presidente, José Cláudio Cândido de Amorim (matrícula 5.399.331-4), na função de Relator, e Arthur Cox Villela (matrícula 1.362.840-2), como Secretário, todos funcionários do Banco Central do Brasil;"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=252"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# ATO-DE-DIRETOR N. 000252
+
+> **Ementa:** I - nomear, para proceder a INQUÉRITO na empresa Banco Royal de Investimento S/A - Em liquidação extrajudicial - (CNPJ 21.594.726/0001-70), com sede em São Paulo (SP), COMISSÃO composta por Ronaldo Fonseca de Paiva (matrícula 8.764.054-6), na função de Presidente, José Cláudio Cândido de Amorim (matrícula 5.399.331-4), na função de Relator, e Arthur Cox Villela (matrícula 1.362.840-2), como Secretário, todos funcionários do Banco Central do Brasil;
+
+ATO-DE-DIRETOR N. 000252 ------------------------ O Diretor de Liquidações e Desestatização do BANCO CENTRAL DO BRASIL, no uso das atribuições que lhe confere o inciso II da Portaria 271, de 21 de agosto de 1996, com base no art. 41 da Lei 6.024, de 13 de março de 1974, R E S O L V E: I - nomear, para proceder a INQUÉRITO na empresa Banco Royal de Investimento S/A - Em liquidação extrajudicial - (CNPJ 21.594.726/0001-70), com sede em São Paulo (SP), COMISSÃO composta por Ronaldo Fonseca de Paiva (matrícula 8.764.054-6), na função de Presidente, José Cláudio Cândido de Amorim (matrícula 5.399.331-4), na função de Relator, e Arthur Cox Villela (matrícula 1.362.840-2), como Secretário, todos funcionários do Banco Central do Brasil; II - fixar em 120 (cento e vinte) dias o prazo para conclusão dos trabalhos, contados a partir da data da instalação da referida comissão. Brasília, 12 de junho de 2003. Antonio Gustavo Matos do Vale Diretor

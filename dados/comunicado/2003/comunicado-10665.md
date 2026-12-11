@@ -1,0 +1,18 @@
+---
+id: "comunicado-10665"
+tipo: "Comunicado"
+numero: "10665"
+titulo: "COMUNICADO N. 010665"
+data_publicacao: "2003-01-24"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banestes S.A. Banco do Estado do Espírito Santo"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10665"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 010665
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de direção no Banestes S.A. Banco do Estado do Espírito Santo
+
+COMUNICADO N. 010665 -------------------- Divulga Declaração de Propósito de pretendente a cargo de direção no Banestes S.A. Banco do Estado do Espírito Santo Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal A Tribuna, nos dias 23 e 24 de janeiro de 2003, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO JOSÉ ANTONIO COLODETE, Carteira de Identidade n. 146.253, SSP/ES e CPF n. 201.911.897-15, DECLARA sua intenção de exercer cargo de administração no BANESTES S.A. - Banco do Estado do Espírito Santo e que preenche as condições estabelecidas no art. 2 da Resolução 3.041, de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL DEORF - Departamento de Organização do Sistema Financeiro Gerência Técnica no Rio de Janeiro Av. Presidente Vargas, 730 20071-001 - RIO DE JANEIRO - RJ" Brasília, 24 de janeiro de 2003 Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

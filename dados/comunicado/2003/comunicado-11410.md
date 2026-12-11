@@ -1,0 +1,18 @@
+---
+id: "comunicado-11410"
+tipo: "Comunicado"
+numero: "11410"
+titulo: "COMUNICADO N. 011410"
+data_publicacao: "2003-09-11"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Passo Fundo - Sicredi Passo Fundo, em transformação para cooperativa de livre admissão de associados"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11410"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 011410
+
+> **Ementa:** Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Passo Fundo - Sicredi Passo Fundo, em transformação para cooperativa de livre admissão de associados
+
+COMUNICADO N. 011410 -------------------- Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Passo Fundo - Sicredi Passo Fundo, em transformação para cooperativa de livre admissão de associados Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no Jornal O Nacional, no dia 9 de setembro e Jornal Diário da Manhã no dia 10 de setembro de 2003, em atendimento ao disposto na Resolução 3.106, de 25 de junho de 2003 e Circular 3.201, de 20 de agosto de 2003: "DECLARAÇÃO DE PROPÓSITO Os abaixo subscritos, na condição de administradores da Cooperativa de Crédito Rural de Passo Fundo - SICREDI PASSO FUNDO, por intermédio do presente instrumento, I - DECLARAM 1. Que a Assembléia Geral Extraordinária de 04 de setembro de 2003 deliberou alterar o estatuto social, com vistas à transformação da instituição em cooperativa de crédito de livre admissão de associados, nos termos da regulamentação em vigor editada pelo Banco Central do Brasil, com as características abaixo especificadas: Nova denominação social: COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS PLANALTO MÉDIO DO RIO GRANDE DO SUL. Local da sede: Rua General Neto, 150 na cidade de Passo Fundo-RS Área de atuação: Pontão, Ernestina, Coxilha, Mato Castelhano e Passo Fundo. 2. Que não possuem quaisquer restrições cadastrais e desfrutam de reputação ilibada e, ainda, que não foram nem estão sendo responsabilizados em ação judicial ou processo administrativo junto ao poder público. 3. Que preenchem as condições estabelecidas no art. 2º. da Resolução 3.041, de 28 de novembro de 2002, para o exercício de cargos de administração. II - ESCLARECEM que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de 15 (quinze) dias, contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Rua Sete de Setembro, nº. 586, 12º. andar, centro Porto Alegre - RS, CEP 90010-190 Passo Fundo(RS), 05 de setembro de 2003 ARI ROSSO ALEXANDRE PALMA PALAGIO Presidente Vice-Presidente CPF 124.107.130-68 CPF 306.841.450-49 IDALINO DAL BELLO ANTONIO DANIEL BUSCH Conselheiro de Administração Conselheiro de Administração CPF 189.093.880-72 CPF 426.949.650-91 ADRIANO DUTRA VALDINO MORAIS Conselheiro de Administração Conselheiro de Administração CPF 684.564.920-00 CPF 261.032.140-68 DELCIO BRUZAMARELLO VITAL GUARESCHI Conselheiro de Administração Conselheiro de Administração CPF 306.991.420-91 CPF 040.653.440-34" Brasília, 11 de setembro de 2003. Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

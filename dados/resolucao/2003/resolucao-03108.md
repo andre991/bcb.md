@@ -1,0 +1,20 @@
+---
+id: "resolucao-3108"
+tipo: "Resolução"
+numero: "3108"
+titulo: "Resolução Nº 3.108"
+data_publicacao: "2003-06-25"
+orgao: "Banco Central do Brasil"
+ementa: "Fixa as metas para a inflação e seus respectivos intervalos de tolerância para os anos 2004 e 2005."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3108"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 3.108
+
+> **Ementa:** Fixa as metas para a inflação e seus respectivos intervalos de tolerância para os anos 2004 e 2005.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 003108 ------------------- Fixa as metas para a inflação e seus respectivos intervalos de tolerância para os anos 2004 e 2005. O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei n. 4.595, de 31 de dezembro de 1964, torna público que o Conselho Monetário Nacional, em sessão realizada em 24 de junho de 2003, tendo em vista o disposto no Decreto n. 3.088, de 21 de junho de 1999, e no Decreto n. 4.761, de 23 de junho de 2003, R E S O L V E U: Art. 1º Fixar as seguintes metas para a inflação, juntamente com os seus intervalos de tolerância, de acordo com o art. 1º do Decreto n. 4.761, de 23 de junho de 2003, e o inciso II do § 2º do art. 1º do Decreto n. 3.088, de 21 de junho de 1999: I - para o ano 2004: 5,5%, com intervalo de tolerância de menos 2,5 pontos percentuais e de mais 2,5 pontos percentuais; e II - para o ano 2005: 4,5%, com intervalo de tolerância de menos 2,5 pontos percentuais e de mais 2,5 pontos percentuais. Art. 2º Determinar ao Banco Central do Brasil a efetivação das necessárias modificações em regulamentos e normas, visando a execução do contido nesta Resolução. Art. 3º Esta Resolução entra em vigor na data de sua publicação. Brasília, 25 de junho de 2003. Henrique de Campos Meirelles Presidente

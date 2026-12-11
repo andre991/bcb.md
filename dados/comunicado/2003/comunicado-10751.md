@@ -1,0 +1,18 @@
+---
+id: "comunicado-10751"
+tipo: "Comunicado"
+numero: "10751"
+titulo: "COMUNICADO N. 010751"
+data_publicacao: "2003-02-20"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administracao em administradora de consorcio."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10751"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 010751
+
+> **Ementa:** Divulga nome aprovado de pessoa nomeada para cargo de administracao em administradora de consorcio.
+
+COMUNICADO N. 010751 -------------------- Divulga nome aprovado de pessoa nomeada para cargo de administracao em administradora de consorcio. Conforme previsto na Circular n. 3070, de 7.12.2001, divulgamos nome aprovado de pessoa nomeada para cargo de administracao em administradora de consorcio: Numero do processo: 0301183263 Data do despacho: 31.1.2003 Instituicao: Confia Empreendimentos S/C Ltda. Tipo e data do ato de nomeacao: AC de 15.1.2003 Orgao estatutario: Administracao Nome do nomeado: Cristiani Camargo Pagliato. Brasilia, 20 de fevereiro de 2003 DEPARTAMENTO DE ORGANIZACAO DO SISTEMA FINANCEIRO Luiz Edson Feltrim Chefe

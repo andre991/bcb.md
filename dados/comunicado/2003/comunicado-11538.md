@@ -1,0 +1,18 @@
+---
+id: "comunicado-11538"
+tipo: "Comunicado"
+numero: "11538"
+titulo: "COMUNICADO N. 011538"
+data_publicacao: "2003-10-22"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco de Tokyo-Mitsubishi Brasil S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11538"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 011538
+
+> **Ementa:** Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco de Tokyo-Mitsubishi Brasil S.A.
+
+COMUNICADO N. 011538 -------------------- Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco de Tokyo-Mitsubishi Brasil S.A. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal Gazeta Mercantil, nos dias 16 e 17 de outubro de 2003, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO AKIRA TAKEUCHI, portador do passaporte japonês TZ0132630, DECLARA sua intenção de exercer o cargo de Diretor Vice-Presidente do BANCO DE TOKYO-MITSUBISHI BRASIL S/A e Conselheiro da PREVIDA SOCIEDADE DE PREVIDÊNCIA PRIVADA e que preenche as condições estabelecidas no artigo 2º da Resolução nº 3041, de 28 de Novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração deverão ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da publicação desta, por meio de documento em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante poderá, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL - DEORF - Departamento de Organização do Sistema Financeiro - Delegacia Regional de São Paulo - Av. Paulista nº 1804 - São Paulo - SP." Brasília, 22 de outubro de 2003. Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

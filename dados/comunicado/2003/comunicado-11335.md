@@ -1,0 +1,18 @@
+---
+id: "comunicado-11335"
+tipo: "Comunicado"
+numero: "11335"
+titulo: "COMUNICADO N. 011335"
+data_publicacao: "2003-08-22"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Merrill Lynch de Investimentos S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11335"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 011335
+
+> **Ementa:** Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Merrill Lynch de Investimentos S.A.
+
+COMUNICADO N. 011335 -------------------- Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Merrill Lynch de Investimentos S.A. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no Jornal Valor Econômico, nos dias 19 e 20 de agosto de 2003, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO Robert Kozmann Junior, portador da Cédula de Identidade RG nº 19.935.285-9 - SSP/SP e inscrito no CPF sob o nº 139.108.748-86, DECLARA sua intenção de exercer cargo de direção no Banco Merrill Lynch de Investimentos S.A., e que preenche as condições estabelecidas no art. 2º da Resolução nº 3.041, de 28 de novembro de 2002, do Conselho Monetário Nacional. Esclarece que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração deverão ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante poderá, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Delegacia Regional de São Paulo DEORF - Departamento de Organização do Sistema Financeiro Av. Paulista, 1.804 CEP:01310-922 São Paulo - SP" Brasília, 22 de agosto de 2003. Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

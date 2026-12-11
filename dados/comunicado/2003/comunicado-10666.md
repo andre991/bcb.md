@@ -1,0 +1,18 @@
+---
+id: "comunicado-10666"
+tipo: "Comunicado"
+numero: "10666"
+titulo: "COMUNICADO N. 010666"
+data_publicacao: "2003-01-24"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banestes S.A.- Banco do Estado do Espírito Santo, Banestes Leasing S.A. - Arrendamento Mercantil e Banestes Distribuidora de Títulos e Valores Mobiliários S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10666"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 010666
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de direção no Banestes S.A.- Banco do Estado do Espírito Santo, Banestes Leasing S.A. - Arrendamento Mercantil e Banestes Distribuidora de Títulos e Valores Mobiliários S.A.
+
+COMUNICADO N. 010666 -------------------- Divulga Declaração de Propósito de pretendente a cargo de direção no Banestes S.A.- Banco do Estado do Espírito Santo, Banestes Leasing S.A. - Arrendamento Mercantil e Banestes Distribuidora de Títulos e Valores Mobiliários S.A. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal A Tribuna, nos dias 23 e 24 de janeiro de 2003, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO JOÃO FELÍCIO SCÁRDUA, Carteira de Identidade n. 119.090, SSP/DF e CPF 002.028.431-49, DECLARA sua intenção de exercer cargos de administra no BANESTES S.A. - Banco do Estado do Espírito Santo, BANESTES Leas S.A. - Arrendamento Mercantil e BANESTES Distribuidora de Títulos Valores Mobiliários S.A. e que preenche as condições estabelecidas art. 2 da Resolução 3.041, de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeç à presente declaração devem ser comunicadas diretamente ao Banco Cent do Brasil, no endereço abaixo, no prazo de quinze dias contados da d da publicação desta, por meio formal em que os autores este devidamente identificados, acompanhado da documentação comprobatór observado que o declarante pode, na forma da legislação em vigor, direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL DEORF - Departamento de Organização do Sistema Financeiro Gerência Técnica no Rio de Janeiro Av. Presidente Vargas, 730 20071-001 - RIO DE JANEIRO - RJ" Brasília, 24 de janeiro de 2003 Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

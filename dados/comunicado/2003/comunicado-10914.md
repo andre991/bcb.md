@@ -1,0 +1,18 @@
+---
+id: "comunicado-10914"
+tipo: "Comunicado"
+numero: "10914"
+titulo: "COMUNICADO N. 010914"
+data_publicacao: "2003-04-08"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Panamericano Arrendamento Mercantil S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10914"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 010914
+
+> **Ementa:** Divulga Declaração de Propósito de pretendentes a cargos de direção no Panamericano Arrendamento Mercantil S.A.
+
+COMUNICADO N. 010914 -------------------- Divulga Declaração de Propósito de pretendentes a cargos de direção no Panamericano Arrendamento Mercantil S.A. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal DCI, nos dias 3 e 4 de abril de 2003, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO JOSÉ LUIZ ANTIÓRIO, portador da cédula de identidade RG. nº 2.957.4 SSP-SP e do CPF(MF) nº 236.581.778-53. DECLARA sua intenção de exercer cargo de administração na empr PANAMERICANO ARRENDAMENTO MERCANTIL S/A, e que preenche as condiç estabelecidas no artigo 2. da Resolução nº 3.041, de 28 de novembro 2002. ESCLARECE QUE, nos termos da regulamentação em vigor, eventuais objeç à presente declaração deverão ser comunicadas diretamente ao Ba Central do Brasil, no endereço abaixo, no prazo de quinze dias conta da data da publicação desta, por meio formal em que os autores este devidamente identificados, acompanhado da documentação comprobatór observado que o declarante pode, na forma da legislação em vigor, direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL - DEORF - Departamento de Organização do Sist Financeiro / GTSP2. Avenida Paulista nº 1.804 - 5º andar - 01310-922 Caixa Postal 1.408 - São Paulo/SP." Brasília, 8 de abril de 2003. Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe
