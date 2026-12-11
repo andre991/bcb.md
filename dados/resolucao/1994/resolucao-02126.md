@@ -1,0 +1,20 @@
+---
+id: "resolucao-2126"
+tipo: "Resolução"
+numero: "2126"
+titulo: "Resolução Nº 2.126"
+data_publicacao: "1994-12-21"
+orgao: "Banco Central do Brasil"
+ementa: "Introduz alteração na Resolução nº 1.898, de 29.01.92."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2126"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 2.126
+
+> **Ementa:** Introduz alteração na Resolução nº 1.898, de 29.01.92.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 002126 ------------------- Introduz alteração na Resolução nº 1.898, de 29.01.92. O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei nº 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIO- NAL, em sessão realizada em 21.12.94, tendo em vista as disposições do art. 4º, incisos VI e IX, da referida Lei, dos arts. 4º e 15, in- ciso I, letra "l", da Lei nº 4.829, de 05.11.65, e dos arts. 81, in- ciso III, e 87, parágrafo 1º, da Lei nº 8.171, de 17.01.91, R E S O L V E U: Art. 1º Alterar a alínea "d", inciso III, do art. 1º da Resolução nº 1.898, de 29.01.92, que passa a vigorar com a seguin- te redação: "Art. 1º ..................................................... III - ........................................................ d - empréstimos em geral, inclusive das carteiras comercial e industrial; .......................................................;". Art. 2º Esta Resolução entra em vigor na data de sua publicação. Brasília, 21 de dezembro de 1994 Pedro Sampaio Malan Presidente

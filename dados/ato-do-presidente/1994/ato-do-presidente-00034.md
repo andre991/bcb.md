@@ -1,0 +1,18 @@
+---
+id: "ato-do-presidente-34"
+tipo: "Ato do Presidente"
+numero: "34"
+titulo: "ATO-PRESI N. 000034"
+data_publicacao: "1994-06-21"
+orgao: "Banco Central do Brasil"
+ementa: "I - dispensar o Sr. HELIO GERALDO DE SOUZA das funcoes de liquidante da ECONOMIA CREDITO IMOBILIARIO S/A - ECONOMISA - Em Liquidacao Extrajudicial, com sede na cidade de Belo Horizonte (MG);"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=34"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# ATO-PRESI N. 000034
+
+> **Ementa:** I - dispensar o Sr. HELIO GERALDO DE SOUZA das funcoes de liquidante da ECONOMIA CREDITO IMOBILIARIO S/A - ECONOMISA - Em Liquidacao Extrajudicial, com sede na cidade de Belo Horizonte (MG);
+
+ATO-PRESI N. 000034 ------------------- O Presidente do BANCO CENTRAL DO BRASIL, no uso de suas atribuicoes, com base no art. 16, da Lei n. 6.024, de 13.03.74, R E S O L V E: I - dispensar o Sr. HELIO GERALDO DE SOUZA das funcoes de liquidante da ECONOMIA CREDITO IMOBILIARIO S/A - ECONOMISA - Em Liquidacao Extrajudicial, com sede na cidade de Belo Horizonte (MG); II - nomear, em substituicao, o Sr. JOSE FABIANO VI- LELA, carteira de identidade n. 403.099 - SSP/DF e CPF n. 007.465.336-91. Brasilia (DF), 20 de junho de 1994. Pedro Sampaio Malan Presidente

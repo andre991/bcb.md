@@ -1,0 +1,18 @@
+---
+id: "comunicado-4067"
+tipo: "Comunicado"
+numero: "4067"
+titulo: "COMUNICADO N. 004067"
+data_publicacao: "1994-07-28"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga taxa de juros para calculo dos encargos financeiros das operacoes ao amparo da Linha de Credito de Liquidez - Circular n. 2.455, de 27.07.94."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4067"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 004067
+
+> **Ementa:** Divulga taxa de juros para calculo dos encargos financeiros das operacoes ao amparo da Linha de Credito de Liquidez - Circular n. 2.455, de 27.07.94.
+
+COMUNICADO N. 004067 -------------------- Divulga taxa de juros para calculo dos encargos financeiros das operacoes ao amparo da Linha de Credito de Liquidez - Circular n. 2.455, de 27.07.94. Tendo em vista o disposto no inciso VI do art. 2. da Circular n. 2.455, de 27.07.94, comunicamos que as operacoes realiza- das ao amparo da Linha de Credito de Liquidez estao sujeitas a taxa media ajustada de todas as operacoes de financiamento registradas no Sistema Especial de Liquidacao e de Custodia (SELIC), acrescida de juros de 6% (seis por cento) a.a., no periodo de 28.07.94 a 03.08.94, inclusive. Brasilia, 28 de julho de 1994 DEPARTAMENTO DE OPERACOES BANCARIAS Luis Gustavo da Matta Machado CHEFE

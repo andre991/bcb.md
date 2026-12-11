@@ -1,0 +1,18 @@
+---
+id: "comunicado-3862"
+tipo: "Comunicado"
+numero: "3862"
+titulo: "COMUNICADO N. 003862"
+data_publicacao: "1994-04-29"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a paridade entre o Cruzeiro Real e a Unidade Real de Valor (URV) relativa ao dia 02 de maio de 1994."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3862"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 003862
+
+> **Ementa:** Divulga a paridade entre o Cruzeiro Real e a Unidade Real de Valor (URV) relativa ao dia 02 de maio de 1994.
+
+COMUNICADO N. 003862 -------------------- Divulga a paridade entre o Cruzeiro Real e a Unidade Real de Valor (URV) relativa ao dia 02 de maio de 1994. Com base no que determinam o art. 4. da Medida Provi- soria n. 482, de 28.04.94, e os paragrafos 2. e 4. do art. 1. do De- creto n. 1.066, de 27.02.94, comunico que a Unidade Real de Valor (URV), no dia 02 de maio de 1994, corresponde a CR! 1.323,92 (mil trezentos e vinte e tres cruzeiros reais e noventa e dois centavos). 2. A paridade indicada acima aplica-se tambem aos dias 30 de abril e 1. de maio de 1994, na forma do paragrafo 4. do art. 1. do citado Decreto n. 1.066. Brasilia, 29 de abril de 1994 Edson Bastos Sabino Diretor de Fiscalizacao

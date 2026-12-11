@@ -1,0 +1,18 @@
+---
+id: "ato-do-presidente-120"
+tipo: "Ato do Presidente"
+numero: "120"
+titulo: "ATO-PRESI N. 000120"
+data_publicacao: "1994-11-14"
+orgao: "Banco Central do Brasil"
+ementa: "I - decretar a liquidacao extrajudicial do BANCO ADOLPHO OLIVEIRA & ASSOCIADOS S.A. (CGC n. 29.956.208/0001-60), com sede no Rio de Janeiro (RJ);"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=120"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# ATO-PRESI N. 000120
+
+> **Ementa:** I - decretar a liquidacao extrajudicial do BANCO ADOLPHO OLIVEIRA & ASSOCIADOS S.A. (CGC n. 29.956.208/0001-60), com sede no Rio de Janeiro (RJ);
+
+ATO-PRESI N. 000120 ------------------- O Presidente do BANCO CENTRAL DO BRASIL, no uso de suas atribuicoes, com base no art. 15, inciso I, alinea "a", da Lei n. 6.024, de 13.03.74, tendo em vista incapacidade financeira de honrar compromissos assumidos, com infringencia as normas referentes a conta Reserva Bancaria mantida no Banco Central do Brasil, R E S O L V E: I - decretar a liquidacao extrajudicial do BANCO ADOLPHO OLIVEIRA & ASSOCIADOS S.A. (CGC n. 29.956.208/0001-60), com sede no Rio de Janeiro (RJ); II - nomear liquidante, com amplos poderes de administracao, o Sr. ANTONIO ROBERTO NOBREGA TELLES DE MENEZES, carteira de identidade n. 1.956.789 - IFP/RJ e CPF n. 033.381.857-15; III - indicar como termo legal da liquidacao extrajudicial o dia 15 de setembro de 1994. Brasilia (DF), 14 de novembro de 1994. Pedro Sampaio Malan Presidente
