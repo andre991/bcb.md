@@ -1,0 +1,20 @@
+---
+id: "resolucao-457"
+tipo: "Resolução"
+numero: "457"
+titulo: "Resolução Nº 457"
+data_publicacao: "1977-12-21"
+orgao: "Banco Central do Brasil"
+ementa: "CONCEITO DE SOCIEDADE ANONIMA DE CAPITAL ABERTO - PROPOE QUE A PARTIR DE 01/01/78, SEJA CONSIDERADA COMO SOCIEDADE DE CAPITAL ABERTO A COMPANHIA ABERTA, OBSERVADOS OS TERMOS DA RESOLUCAO 436, DE 20/07/77 - UNIFORMIZACAO DOS CONCEITOS ATE QUE UMA LEI POSTERIOR VENHA A ELIMINAR, POR COMPLETO, AS DIFERENCAS DE TERMINOLOGIA - REVOGACAO DAS RESOLUCOES 106, DE 11/12/68 E 176, DE 09/03/71."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=457"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 457
+
+> **Ementa:** CONCEITO DE SOCIEDADE ANONIMA DE CAPITAL ABERTO - PROPOE QUE A PARTIR DE 01/01/78, SEJA CONSIDERADA COMO SOCIEDADE DE CAPITAL ABERTO A COMPANHIA ABERTA, OBSERVADOS OS TERMOS DA RESOLUCAO 436, DE 20/07/77 - UNIFORMIZACAO DOS CONCEITOS ATE QUE UMA LEI POSTERIOR VENHA A ELIMINAR, POR COMPLETO, AS DIFERENCAS DE TERMINOLOGIA - REVOGACAO DAS RESOLUCOES 106, DE 11/12/68 E 176, DE 09/03/71.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000457 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista o disposto no art. 59 da Lei nº 4.728, de 14 de julho de 1965, R E S O L V E U: I - Para todos os efeitos legais e regulamentares, serão consideradas como sociedades anônimas de capital aberto todas as companhias abertas. II - Até a regulamentação, pela Comissão de Valores Mobiliários - CVM, do art. 21 da Lei nº 6.385, de 7 de dezembro de 1976, continua a prevalecer a definição de companhia aberta contida no item I da Resolução nº 436, de 20 de julho de 1977. III - Esta Resolução entrará em vigor no dia 1º de janeiro de 1978, quando ficarão revogadas as Resoluções nºs 106 e 176, de 11 de dezembro de 1968 e 9 de março de 1971, respectivamente. Brasília-DF, 21 de dezembro de 1977 Paulo H. Pereira Lira Presidente
