@@ -17,7 +17,10 @@ BRUTO = {
 def test_converter_norma():
     caminho, md = converter_norma(BRUTO, "Resolução CMN", "5200")
     assert caminho == "resolucao-cmn/2026/resolucao-cmn-05200.md"
-    assert md.startswith("---\nid: \"resolucao-cmn-5200\"")
+    assert md.startswith('---\nid: "bcb:resolucao-cmn:5200"\nfonte: "bcb"\ncategoria: "norma"')
+    assert 'data: "2026-11-27"' in md
+    assert 'situacao: "vigente"' in md
+    assert 'resumo: "Dispõe sobre crédito rural."' in md
     assert 'data_publicacao: "2026-11-27"' in md
     assert "revogada: false" in md
     assert "# Resolução CMN nº 5.200" in md
@@ -81,3 +84,22 @@ def test_coletar_periodo_paralelo(tmp_path, monkeypatch):
     total, ok, erros = cli.coletar_periodo("2026-01-01", "2026-01-31", tmp_path, pausa=0)
     assert (total, ok, erros) == (8, 7, 1)
     assert len(list(tmp_path.rglob("*.md"))) == 7
+
+
+def test_normalizar_formato_antigo(tmp_path):
+    from bcb_md.__main__ import main
+    antigo = (
+        '---\nid: "ato-de-diretor-114"\ntipo: "Ato de Diretor"\nnumero: "114"\ntitulo: "ATO N. 114"\n'
+        'data_publicacao: "1999-01-12"\norgao: "Banco Central do Brasil"\nementa: "nomear \\"comissão\\""\n'
+        'revogada: true\ncancelada: false\nurl: "https://x"\nfonte: "Banco Central do Brasil - Busca de Normas"\n---\n# ATO\n\ntexto\n'
+    )
+    arq = tmp_path / "ato-de-diretor" / "1999" / "ato-de-diretor-00114.md"
+    arq.parent.mkdir(parents=True)
+    arq.write_text(antigo, encoding="utf-8")
+    assert main(["normalizar", "--saida", str(tmp_path)]) == 0
+    novo = arq.read_text(encoding="utf-8")
+    assert novo.startswith('---\nid: "bcb:ato-de-diretor:114"\nfonte: "bcb"\ncategoria: "norma"\ntipo: "Ato de Diretor"')
+    assert 'situacao: "revogada"' in novo and 'resumo: "nomear \\"comissão\\""' in novo
+    assert novo.endswith("---\n# ATO\n\ntexto\n")
+    main(["normalizar", "--saida", str(tmp_path)])
+    assert arq.read_text(encoding="utf-8") == novo  # idempotente

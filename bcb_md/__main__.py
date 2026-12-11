@@ -1,4 +1,4 @@
-"""Linha de comando: python -m bcb_md <coletar|sondar> ..."""
+"""Linha de comando: python -m bcb_md <coletar|sondar|historico|normalizar> ..."""
 import argparse
 import csv
 import datetime as dt
@@ -8,7 +8,9 @@ import time
 from pathlib import Path
 
 from . import bcb
-from .converter import converter_norma
+from .comum import ler_frontmatter
+from .converter import converter_norma, padronizar
+from .markdown import frontmatter
 
 
 def _converter_um(it, saida, pausa):
@@ -107,6 +109,23 @@ def sondar(args):
     return 0
 
 
+def normalizar(args):
+    """Reescreve o frontmatter dos arquivos já gravados no formato comum, sem baixar nada."""
+    mudados = total = 0
+    for arq in sorted(Path(args.saida).rglob("*.md")):
+        texto = arq.read_text(encoding="utf-8")
+        meta, corpo = ler_frontmatter(texto)
+        if not meta:
+            continue
+        total += 1
+        novo = frontmatter(padronizar(meta)) + corpo
+        if novo != texto:
+            arq.write_text(novo, encoding="utf-8")
+            mudados += 1
+    print(f"{total} arquivos, {mudados} atualizados")
+    return 0
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="bcb_md")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -123,8 +142,10 @@ def main(argv=None):
     h.add_argument("--estado", default="estado/historico.csv"); h.add_argument("--saida", default="dados")
     h.add_argument("--pausa", type=float, default=0.3); h.add_argument("--ano-minimo", type=int, default=1960)
     h.add_argument("--parar-apos", type=int, default=3, help="para depois de N anos seguidos sem normas")
+    n = sub.add_parser("normalizar", help="leva o frontmatter dos arquivos existentes ao formato comum")
+    n.add_argument("--saida", default="dados")
     a = p.parse_args(argv)
-    return {"coletar": coletar, "sondar": sondar, "historico": historico}[a.cmd](a)
+    return {"coletar": coletar, "sondar": sondar, "historico": historico, "normalizar": normalizar}[a.cmd](a)
 
 
 if __name__ == "__main__":
