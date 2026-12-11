@@ -1,0 +1,20 @@
+---
+id: "resolucao-474"
+tipo: "Resolução"
+numero: "474"
+titulo: "Resolução Nº 474"
+data_publicacao: "1978-04-25"
+orgao: "Banco Central do Brasil"
+ementa: "RECOLHIMENTO RESTITUIVEL DEVIDO PELO CONSUMIDOR DE OLEO COMBUSTIVEL - RESOLUCAO 413, DE 24/01/77 - CONSTITUICAO DE GARANTIA DE OPERACAO DE CREDITO COM RECIBOS DESSE RECOLHIMENTO - AUTORIZACAO AOS TITULARES DOS RECIBOS A UTILIZA-LOS COMO GARANTIA DE OPERACOES DE CREDITO POR ELES REALIZADAS COM INSTITUICOES FINANCEIRAS."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=474"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 474
+
+> **Ementa:** RECOLHIMENTO RESTITUIVEL DEVIDO PELO CONSUMIDOR DE OLEO COMBUSTIVEL - RESOLUCAO 413, DE 24/01/77 - CONSTITUICAO DE GARANTIA DE OPERACAO DE CREDITO COM RECIBOS DESSE RECOLHIMENTO - AUTORIZACAO AOS TITULARES DOS RECIBOS A UTILIZA-LOS COMO GARANTIA DE OPERACOES DE CREDITO POR ELES REALIZADAS COM INSTITUICOES FINANCEIRAS.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000474 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada em 24 de abril de 1978, tendo em vista as disposições do art. 4º, incisos VI e VIII, da referida Lei e do art. 3º do Decreto-lei nº 1.520, de 17 de janeiro de 1977, R E S O L V E U: I - Permanece vedada a negociação dos recibos emitidos pelo Banco do Brasil S.A. por ocasião da arrecadação do recolhimento restituível de que trata a Resolução nº 413, de 24 de janeiro de 1977, admitindo-se, exclusivamente, que esses recibos possam ser dados, por seus titulares, em garantia de operações de crédito por eles realizadas com instituições financeiras. II - Revogar o item VIII da Resolução nº 413, de 24 de janeiro de 1977. Brasília-DF, 25 de abril de 1978 Paulo H. Pereira Lira Presidente
