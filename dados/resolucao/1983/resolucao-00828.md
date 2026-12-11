@@ -1,0 +1,20 @@
+---
+id: "resolucao-828"
+tipo: "Resolução"
+numero: "828"
+titulo: "Resolução Nº 828"
+data_publicacao: "1983-06-09"
+orgao: "Banco Central do Brasil"
+ementa: "CREDITO RURAL E AGROINDUSTRIAL - FIXACAO DE PERCENTUAIS DE VARIACAO DAS ORTN RELATIVOS A JUROS E CORRECAO MONETARIA APLICAVEIS AOS PROCESSOS ESPECIAIS - FIXACAO DE JUROS DURANTE O SEGUNDO SEMESTRE DE 1983 PARA AQUELES FORMALIZADOS SOB A CONDICAO DE REAJUSTE PERIODICO DE TAXAS - REDUCAO DO SUBSIDIO. COMENTARIOS DO CONSELHEIRO NESTOR JOST CONTRA O AUMENTO QUANDO SE TRATAR DE FINANCIAMENTOS REALIZADOS COM RECURSOS PROPRIOS DOS BANCOS, VOTANDO A FAVOR DOS AUMENTOS DAS TAXAS, QUANDO OS RECURSOS PROVIESSEM DO ORCAMENTO MONETARIO, QUE IMPLICASSEM EM EXPANSAO DA BASE. FIZERAM AINDA COMENTARIOS OS CONSELHEIROS ERNESTO ALBRECHT, OCTAVIO GOUVEIA DE BULHOES, ANGELO CALMON DE SA, MARIO STADLER."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=828"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 828
+
+> **Ementa:** CREDITO RURAL E AGROINDUSTRIAL - FIXACAO DE PERCENTUAIS DE VARIACAO DAS ORTN RELATIVOS A JUROS E CORRECAO MONETARIA APLICAVEIS AOS PROCESSOS ESPECIAIS - FIXACAO DE JUROS DURANTE O SEGUNDO SEMESTRE DE 1983 PARA AQUELES FORMALIZADOS SOB A CONDICAO DE REAJUSTE PERIODICO DE TAXAS - REDUCAO DO SUBSIDIO. COMENTARIOS DO CONSELHEIRO NESTOR JOST CONTRA O AUMENTO QUANDO SE TRATAR DE FINANCIAMENTOS REALIZADOS COM RECURSOS PROPRIOS DOS BANCOS, VOTANDO A FAVOR DOS AUMENTOS DAS TAXAS, QUANDO OS RECURSOS PROVIESSEM DO ORCAMENTO MONETARIO, QUE IMPLICASSEM EM EXPANSAO DA BASE. FIZERAM AINDA COMENTARIOS OS CONSELHEIROS ERNESTO ALBRECHT, OCTAVIO GOUVEIA DE BULHOES, ANGELO CALMON DE SA, MARIO STADLER.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000828 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9. da Lei n. 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista as disposições do art. 4., incisos VI e XVII, da citada Lei e dos arts. 5. e 6. da Lei n. 4.829, de 05.11.65, R E S O L V E U: I - Os créditos rurais e agroindustriais já formalizados sob a condição de reajuste periódico de taxas, nos termos dos itens II e III da Resolução n. 782, de 16.12.82, ficarão sujeitos, respectivamente, a juros de 80% a.a. (oitenta por cento ao ano) e de 90% a.a. (noventa por cento ao ano), durante o segundo semestre de 1983. II - O Banco Central poderá adotar as medidas julgadas necessárias à execução desta Resolução. III - Esta Resolução entrará em vigor na data de sua publicação. Brasília-DF, 9 de junho de 1983 Carlos Geraldo Langoni Presidente

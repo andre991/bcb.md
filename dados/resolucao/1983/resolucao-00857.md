@@ -1,0 +1,20 @@
+---
+id: "resolucao-857"
+tipo: "Resolução"
+numero: "857"
+titulo: "Resolução Nº 857"
+data_publicacao: "1983-09-15"
+orgao: "Banco Central do Brasil"
+ementa: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE CERTOS PRODUTOS DE ACO LIGA FERRAMENTA EXCLUSIVAMENTE NAS EXPORTACOES PARA OS ESTADOS UNIDOS DA AMERICA, QUE SE EFETUEM AO AMPARO DE GUIAS DE EXPORTACAO EMITIDAS A PARTIR DE 16/09/83 - EXCLUSAO DE PRODUTOS CLASSIFICADOS E ESPECIFICADOS NAS POSICOES DA NBM - ALTERACAO PARA 19,83% DA ALIQUOTA INCIDENTE SOBRE BARRAS E FIOS MAQUINA DO GENERO ACO LIGA RAPIDO - ALTERACAO DA RESOLUCAO 819, DE 27/04/83 E REVOGACAO DA RESOLUCAO 847, DE 20/04/83."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=857"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 857
+
+> **Ementa:** IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE CERTOS PRODUTOS DE ACO LIGA FERRAMENTA EXCLUSIVAMENTE NAS EXPORTACOES PARA OS ESTADOS UNIDOS DA AMERICA, QUE SE EFETUEM AO AMPARO DE GUIAS DE EXPORTACAO EMITIDAS A PARTIR DE 16/09/83 - EXCLUSAO DE PRODUTOS CLASSIFICADOS E ESPECIFICADOS NAS POSICOES DA NBM - ALTERACAO PARA 19,83% DA ALIQUOTA INCIDENTE SOBRE BARRAS E FIOS MAQUINA DO GENERO ACO LIGA RAPIDO - ALTERACAO DA RESOLUCAO 819, DE 27/04/83 E REVOGACAO DA RESOLUCAO 847, DE 20/04/83.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000857 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9. da Lei n. 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada em 14.09.83, tendo em vista o disposto no art. 4., incisos V e XXXI, da mencionada Lei e no Decreto-lei n. 1.578, de 11.10.77, R E S O L V E U: I - Alterar a letra "f" do Anexo B da Resolução n. 819, de 27.04.83, modificada pela Resolução n. 856, desta data, que passa a vigorar com a seguinte redação: "f) barras laminadas ou extrusadas a quente ou forjadas, de aço-liga rápido, classificadas no item 73.15.08.03, da NBM; barras obtidas ou acabadas a frio, de aço-liga rápido, classificadas no item 73.15.08.03, da NBM; qualquer outra barra laminada ou extrusada a quente ou forjada, de aço ferramenta ligado, classificada no item 73.15.08.99, da NBM; qualquer outra barra obtida ou acabada a frio, de aço ferramenta ligado, classificada no item 73.15.08.99, da NBM; fio-máquina de aço-liga rápido, classificado no item 73.15.06.03, da NBM; qualquer outro fio-máquina, de aço ferramenta ligado, classificado no item 73.15.06.99, da NBM ............ 19,83%". II - O disposto no item I alcança as exportações dos produtos das espécies ali mencionadas que se realizem ao amparo de guias de exportação, ou documentos equivalentes, emitidos ou formalizados pela Carteira de Comércio Exterior do Banco do Brasil S.A. - CACEX no período de 16.09.83 a 30.04.85 inclusive, observadas, no demais, as disposições da Resolução n. 798, de 10.02.83, e normas complementares. Brasília-DF, 15 de setembro de 1983 Affonso Celso Pastore Presidente

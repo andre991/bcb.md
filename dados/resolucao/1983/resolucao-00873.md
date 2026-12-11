@@ -1,0 +1,20 @@
+---
+id: "resolucao-873"
+tipo: "Resolução"
+numero: "873"
+titulo: "Resolução Nº 873"
+data_publicacao: "1983-12-20"
+orgao: "Banco Central do Brasil"
+ementa: "DEPOSITOS COMPULSORIOS - MOVIMENTACAO DAS RESERVAS BANCARIAS - BANCOS COMERCIAIS - DETERMINA QUE, NO ENCERRAMENTO DO EXPEDIENTE DIARIO, O SALDO DAS RESERVAS BANCARIAS NAO PODERA SER INFERIOR A 80% DO VALOR DO EXIGIVEL DO RECOLHIMENTO COMPULSORIO INDICADO PARA O PERIODO - PROPOE A REDUCAO DE 30% PARA 20% DA POSSIBILIDADE DE SAQUE NAS RESERVAS BANCARIAS PELOS BANCOS COMERCIAIS."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=873"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 873
+
+> **Ementa:** DEPOSITOS COMPULSORIOS - MOVIMENTACAO DAS RESERVAS BANCARIAS - BANCOS COMERCIAIS - DETERMINA QUE, NO ENCERRAMENTO DO EXPEDIENTE DIARIO, O SALDO DAS RESERVAS BANCARIAS NAO PODERA SER INFERIOR A 80% DO VALOR DO EXIGIVEL DO RECOLHIMENTO COMPULSORIO INDICADO PARA O PERIODO - PROPOE A REDUCAO DE 30% PARA 20% DA POSSIBILIDADE DE SAQUE NAS RESERVAS BANCARIAS PELOS BANCOS COMERCIAIS.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000873 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9. da Lei n. 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista as disposições do art. 4., inciso XIV, da referida Lei, com a redação que lhe foi dada pelo Decreto-lei n. 1.959, de 14.09.82, R E S O L V E U: I - Determinar que, no encerramento do expediente diário, o saldo das reservas bancárias dos bancos comerciais não poderá ser inferior a 80% (oitenta por cento) do valor do exigível do recolhimento compulsório indicado para o período. II - O ajustamento ao percentual mencionado no item anterior deverá processar-se a partir dos seguintes períodos de movimentação: - GRUPO A: de 04.01.84 a 17.01.84; - GRUPO B: de 11.01.84 a 24.01.84. III - O Banco Central poderá adotar as medidas julgadas necessárias à execução desta Resolução. IV - Esta Resolução entrará em vigor na data de sua publicação. Brasília-DF, 20 de dezembro de 1983 Affonso Celso Pastore Presidente
