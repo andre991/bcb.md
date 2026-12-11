@@ -1,0 +1,18 @@
+---
+id: "ato-do-presidente-257"
+tipo: "Ato do Presidente"
+numero: "257"
+titulo: "ATO-PRESI N. 000257"
+data_publicacao: "1995-04-12"
+orgao: "Banco Central do Brasil"
+ementa: "I - decretar a liquidacao extrajudicial da AGRIMI- SA DISTRIBUIDORA - TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 20.155.420/0001-54), com sede em Belo Horizonte (MG);"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=257"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# ATO-PRESI N. 000257
+
+> **Ementa:** I - decretar a liquidacao extrajudicial da AGRIMI- SA DISTRIBUIDORA - TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 20.155.420/0001-54), com sede em Belo Horizonte (MG);
+
+ATO-PRESI N. 000257 ------------------- O Presidente do BANCO CENTRAL DO BRASIL, no uso de suas atribuicoes, com base nos arts. 1. e 51, da Lei n. 6.024, de 13.03.74, considerando haver decretado, nesta data, a liquidacao ex- trajudicial do Banco Agrimisa S.A. e a integracao de atividade e vinculo de interesse, R E S O L V E: I - decretar a liquidacao extrajudicial da AGRIMI- SA DISTRIBUIDORA - TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 20.155.420/0001-54), com sede em Belo Horizonte (MG); II - nomear liquidante, com amplos poderes de admi- nistracao, o Sr. VANDERLEI LOPES CORREA, carteira de identidade n. 3.086.166 - IFP/RJ e CPF n. 297.617.007-04; III - indicar como termo legal da liquidacao extraju- dicial o dia 11 de fevereiro de 1995. Brasilia (DF), 12 de abril de 1995 Persio Arida Presidente

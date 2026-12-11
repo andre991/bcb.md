@@ -1,0 +1,20 @@
+---
+id: "carta-circular-2048"
+tipo: "Carta Circular"
+numero: "2048"
+titulo: "Carta Circular Nº 2.048"
+data_publicacao: "1989-12-28"
+orgao: "Banco Central do Brasil"
+ementa: "Viagens internacionais - vendas de bilhetes ou de ordens de passagens no pais."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2048"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Carta Circular Nº 2.048
+
+> **Ementa:** Viagens internacionais - vendas de bilhetes ou de ordens de passagens no pais.
+
+> **Situação:** revogada
+
+_Texto não disponível na fonte._

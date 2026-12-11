@@ -1,0 +1,20 @@
+---
+id: "carta-circular-987"
+tipo: "Carta Circular"
+numero: "987"
+titulo: "Carta Circular Nº 987"
+data_publicacao: "1984-01-26"
+orgao: "Banco Central do Brasil"
+ementa: "DETERMINA QUE EM TODOS OS DOCUMENTOS DOS BANCOS COMERCIAIS E CAIXAS ECONOMICAS, EM QUE SE FACA NECESSARIA A IDENTIFICACAO DA DEPENDENCIA, DEVERAO CONSTAR OS RESPECTIVOS NUMEROS DE ORDEM E CONTROLE DO CGC."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=987"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Carta Circular Nº 987
+
+> **Ementa:** DETERMINA QUE EM TODOS OS DOCUMENTOS DOS BANCOS COMERCIAIS E CAIXAS ECONOMICAS, EM QUE SE FACA NECESSARIA A IDENTIFICACAO DA DEPENDENCIA, DEVERAO CONSTAR OS RESPECTIVOS NUMEROS DE ORDEM E CONTROLE DO CGC.
+
+> **Situação:** revogada
+
+_Texto não disponível na fonte._

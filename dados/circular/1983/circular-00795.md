@@ -1,0 +1,20 @@
+---
+id: "circular-795"
+tipo: "Circular"
+numero: "795"
+titulo: "Circular Nº 795"
+data_publicacao: "1983-07-11"
+orgao: "Banco Central do Brasil"
+ementa: "Instituição do Manual de Crédito Agroindustrial (MCA)."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=795"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Circular Nº 795
+
+> **Ementa:** Instituição do Manual de Crédito Agroindustrial (MCA).
+
+> **Situação:** revogada
+
+CIRCULAR N. 000795 ------------------ Às Instituições Financeiras Públicas e Privadas Fica instituído o Manual de Crédito Agroindustrial (MCA), que consolida e substitui as normas hoje consubstanciadas no título 28 do Manual de Normas e Instruções (MNI), relativas às linhas de crédito agroindustrial. 2. Em conseqüência ficam revogados os seguintes documentos: CIRCULARES CARTAS-CIRCULARES 490, de 02.01.80 476, de 06.08.80 531, de 13.05.80 478, de 08.08.80 535, de 22.05.80 493, de 04.09.80 593, de 24.12.80 504, de 15.10.80 655, de 18.11.81 605, de 02.06.81 661, de 07.12.81 655, de 09.09.81 736, de 04.10.82 663, de 02.10.81 740, de 29.10.82 674, de 09.11.81 790, de 28.06.83 687, de 09.12.81 748, de 22.04.82 CARTAS-CIRCULARES 763, de 09.06.82 413, de 20.02.80 774, de 29.06.82 427, de 27.03.80 775, de 06.07.82 444, de 02.06.80 778, de 15.07.82 461, de 03.07.80 783, de 22.07.82 466, de 22.07.80 807, de 24.09.82 467, de 22.07.80 469, de 28.07.80 Brasília-DF, 11 de julho de 1983 José Kléber Leite de Castro Diretor Obs: o anexo deste normativo encontra-se à disposição dos interessados na Sede do Banco Central do Brasil.

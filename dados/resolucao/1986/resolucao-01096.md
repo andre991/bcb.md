@@ -1,0 +1,20 @@
+---
+id: "resolucao-1096"
+tipo: "Resolução"
+numero: "1096"
+titulo: "Resolução Nº 1.096"
+data_publicacao: "1986-02-20"
+orgao: "Banco Central do Brasil"
+ementa: "OPERACOES DE CREDITO - FIXACAO DE LIMITES PARA EMPRESTIMOS A PESSOAS FISICAS - LIMITA EM 25% DO TOTAL DE EMPRESTIMOS AS APLICACOES EM CREDITO PESSOAL DOS BANCOS COMERCIAIS E CAIXAS ECONOMICAS - FIXA O PRAZO DE 120 DIAS PARA TODAS AS MODALIDADES DE CREDITO PESSOAL - ADOTA O TETO INDIVIDUAL DE 100 ORTN'S PARA AS OPERACOES COM CHEQUES ESPECIAIS."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1096"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 1.096
+
+> **Ementa:** OPERACOES DE CREDITO - FIXACAO DE LIMITES PARA EMPRESTIMOS A PESSOAS FISICAS - LIMITA EM 25% DO TOTAL DE EMPRESTIMOS AS APLICACOES EM CREDITO PESSOAL DOS BANCOS COMERCIAIS E CAIXAS ECONOMICAS - FIXA O PRAZO DE 120 DIAS PARA TODAS AS MODALIDADES DE CREDITO PESSOAL - ADOTA O TETO INDIVIDUAL DE 100 ORTN'S PARA AS OPERACOES COM CHEQUES ESPECIAIS.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 001096 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9. da Lei n. 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista o disposto no art. 4., inciso IV, da referida Lei, R E S O L V E U: I - Limitar em 25% (vinte e cinco por cento), no máximo, do total das operações de crédito dos bancos comerciais e caixas econômicas, excluídos os financiamentos rurais, as aplicações a pessoas físicas, sob qualquer modalidade, não consideradas aquelas caracterizadas como de crédito rural. II - Fixar em 120 (cento e vinte) dias o prazo máximo para as operações de crédito com pessoas físicas, sob qualquer modalidade, inclusive as do tipo "cheques especiais". III - Os bancos comerciais e caixas econômicas, cuja relação de que trata o item I se situar abaixo do percentual mencionado, não poderão exceder a proporção existente no balancete de 28.02.86. IV - Estabelecer como valor limite individual nas operações tipo "cheques especiais" o equivalente a 100 (cem) ORTNs. V - Somente serão admitidas renovações nas seguintes condições: a) no caso de "cheques especiais", até o valor e prazo limites estabelecidos nos itens II e IV acima; b) nas demais operações, em caráter excepcional, sempre sem acréscimo do principal. VI - O Banco Central poderá baixar as normas que se fizerem necessárias à execução da presente Resolução. VII - Esta Resolução entrará em vigor na data de sua publicação. Brasília-DF, 20 de fevereiro de 1986 Fernão Carlos Botelho Bracher Presidente

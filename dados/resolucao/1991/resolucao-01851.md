@@ -1,0 +1,20 @@
+---
+id: "resolucao-1851"
+tipo: "Resolução"
+numero: "1851"
+titulo: "Resolução Nº 1.851"
+data_publicacao: "1991-07-31"
+orgao: "Banco Central do Brasil"
+ementa: "ALTERA A ESPESSURA E O PESO DAS MOEDAS METÁLICAS."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1851"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 1.851
+
+> **Ementa:** ALTERA A ESPESSURA E O PESO DAS MOEDAS METÁLICAS.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 001851 ------------------- ALTERA A ESPESSURA E O PESO DAS MOEDAS METÁLICAS. O BANCO CENTRAL DO BRASIL, NA FORMA DO ART. 9º DA LEI Nº 4.595, DE 31.12.64, TORNA PÚBLICO QUE O CONSELHO MONETÁRIO NA- CIONAL, EM SESSÃO REALIZADA EM 31.07.91, TENDO EM VISTA AS DISPOSI- ÇÕES DO ART. 4º, INCISO IV, DA REFERIDA LEI, R E S O L V E U: ART. 1º. A ESPESSURA DAS MOEDAS METÁLICAS DE CR$ 1,00 (UM CRUZEIRO), CR$ 5,00 (CINCO CRUZEIROS), CR$ 10,00 (DEZ CRU- ZEIROS) E CR$ 50,00 (CINQÜENTA CRUZEIROS) PASSARÁ A SER DE 1,2 MM (UM MILÍMETRO E DOIS DÉCIMOS). ART. 2º. EM CONSEQÜÊNCIA, OS PESOS DESSAS MOEDAS SERÃO OS SEGUINTES: A - CR$ 1,00 - 3,09 G; B - CR$ 5,00 - 3,40 G; C - CR$ 10,00 - 3,74 G; D - CR$ 50,00 - 4,09 G. ART. 3º. ESTA RESOLUÇÃO ENTRA EM VIGOR NA DATA DE SUA PUBLICAÇÃO. BRASÍLIA (DF), 31 DE JULHO DE 1991 FRANCISCO ROBERTO ANDRÉ GROS PRESIDENTE

@@ -1,0 +1,18 @@
+---
+id: "ato-do-presidente-154"
+tipo: "Ato do Presidente"
+numero: "154"
+titulo: "ATO-PRESI N. 000154"
+data_publicacao: "1994-12-08"
+orgao: "Banco Central do Brasil"
+ementa: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, por Ato de 18.07.91, publicado no Diario Oficial da Uniao de 19.07.91, FACILITY ADMINISTRACAO E PAR- TICIPACOES LTDA., com sede no Rio de Janeiro (RJ);"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=154"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# ATO-PRESI N. 000154
+
+> **Ementa:** I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, por Ato de 18.07.91, publicado no Diario Oficial da Uniao de 19.07.91, FACILITY ADMINISTRACAO E PAR- TICIPACOES LTDA., com sede no Rio de Janeiro (RJ);
+
+ATO-PRESI N. 000154 ------------------- O Presidente do BANCO CENTRAL DO BRASIL, no uso de suas atribuicoes, com base no art. 19, alinea "b", da Lei n. 6.024, de 13.03.74, R E S O L V E: I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, por Ato de 18.07.91, publicado no Diario Oficial da Uniao de 19.07.91, FACILITY ADMINISTRACAO E PAR- TICIPACOES LTDA., com sede no Rio de Janeiro (RJ); II - dispensar o Sr. JOSE VIEIRA ASSUMPCAO das funcoes de liquidante. Brasilia (DF), 7 de dezembro de 1994 Pedro Sampaio Malan Presidente

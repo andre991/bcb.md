@@ -1,0 +1,18 @@
+---
+id: "comunicado-2588"
+tipo: "Comunicado"
+numero: "2588"
+titulo: "COMUNICADO N. 002588"
+data_publicacao: "1991-11-07"
+orgao: "Banco Central do Brasil"
+ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 09 A 13 DE NOVEMBRO DE 1991."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2588"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 002588
+
+> **Ementa:** DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 09 A 13 DE NOVEMBRO DE 1991.
+
+COMUNICADO N. 002588 -------------------- DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 09 A 13 DE NOVEMBRO DE 1991. TENDO EM VISTA O DISPOSTO NO ART. 12 DA LEI N. 8.177, DE 01.03.91, COMUNICAMOS OS INDICES DE ATUALIZACAO DOS DEPO- SITOS DE POUPANCA A SEREM APLICADOS NO PERIODO DE 09 A 13 DE NOVEMBRO DE 1991: -------------------------------------------------------------------- | PESSOAS FISICAS E | DATA DE ANIVERSARIO | ENTIDADES SEM FINS | PESSOAS JURIDICAS | LUCRATIVOS | -------------------------------------------------------------------- 09 | 1,238919 | 1,644528 10 | 1,229081 | 1,636226 11 | 1,219322 | 1,636226 12 | 1,225612 | 1,657831 13 | 1,241796 | 1,670993 -------------------------------------------------------------------- BRASILIA (DF), 07 DE NOVEMBRO DE 1991 GUSTAVO JORGE LABOISSIERE LOYOLA DIRETOR

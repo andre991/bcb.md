@@ -1,0 +1,20 @@
+---
+id: "resolucao-690"
+tipo: "Resolução"
+numero: "690"
+titulo: "Resolução Nº 690"
+data_publicacao: "1981-04-29"
+orgao: "Banco Central do Brasil"
+ementa: "RETIRADA DO IMPOSTO DE EXPORTACAO DOS COUROS DE OUTROS BOVINOS, MOLHADOS, CURTIDOS AO CROMO \"WET BLUE\" - REVOGACAO DA RESOLUCAO 685, DE 18/03/81."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=690"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 690
+
+> **Ementa:** RETIRADA DO IMPOSTO DE EXPORTACAO DOS COUROS DE OUTROS BOVINOS, MOLHADOS, CURTIDOS AO CROMO "WET BLUE" - REVOGACAO DA RESOLUCAO 685, DE 18/03/81.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000690 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei nº 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista o disposto no art. 4º, incisos V e XXXI, da mencionada Lei e no Decreto-lei nº 1.578, de 11.10.77, R E S O L V E U: I - Substituir, pela relação anexa, a divulgada pela Resolução nº 685, de 18.03.81. II - O disposto na presente Resolução aplica-se às exportações que se realizarem ao amparo de guias emitidas pela Carteira de Comércio Exterior do Banco do Brasil S.A. - CACEX a partir da vigência desta Resolução, observadas, no mais, as disposições da Resolução nº 617, de 08.05.80, e normas complementares. III - O Banco Central poderá baixar as normas complementares que se fizerem necessárias à execução do disposto na presente Resolução. IV - Esta Resolução entrará em vigor na data de sua publicação, revogada a Resolução nº 685, de 18.03.81. Brasília-DF, 29 de abril de 1981 Carlos Geraldo Langoni Presidente ANEXO À RESOLUÇÃO Nº 690, DE 29.04.81 NBM PRODUTOS ALÍQUOTAS (%) --- -------- ------------- 20.07.01.05 Suco de laranja concentrado .............. 10 20.07.01.06 Suco de laranja não concentrado .......... 10 23.02.01.01 Farelo de milho, exceto farelo de germe de milho e farelo de glúten de milho ........ 5 41.01.02.02 Peles em bruto de bezerro, com ou sem pêlo, salgadas ........................... 18 41.01.03.02 Peles em bruto de qualquer outro bovino, inclusive búfalo, com ou sem pêlo, salgadas ................................. 18

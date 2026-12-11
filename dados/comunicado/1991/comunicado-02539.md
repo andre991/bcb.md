@@ -1,0 +1,18 @@
+---
+id: "comunicado-2539"
+tipo: "Comunicado"
+numero: "2539"
+titulo: "COMUNICADO N. 002539"
+data_publicacao: "1991-10-01"
+orgao: "Banco Central do Brasil"
+ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 02 A 07 DE OUTUBRO DE 1991."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2539"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 002539
+
+> **Ementa:** DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 02 A 07 DE OUTUBRO DE 1991.
+
+COMUNICADO N. 002539 -------------------- DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 02 A 07 DE OUTUBRO DE 1991. TENDO EM VISTA O DISPOSTO NO ART. 12 DA LEI N. 8.177, DE 01.03.91, COMUNICAMOS OS INDICES DE ATUALIZACAO DOS DEPO- SITOS DE POUPANCA A SEREM APLICADOS NO PERIODO DE 02 A 07 DE OUTUBRO DE 1991: ------------------------------------------------------------------- | PESSOAS FISICAS E | DATA DE ANIVERSARIO | ENTIDADES SEM FINS | PESSOAS JURIDICAS | LUCRATIVOS | ------------------------------------------------------------------- 02 | 1,176450 | 1,443519 03 | 1,176577 | 1,448313 04 | 1,176704 | 1,453122 05 | 1,176831 | 1,457948 06 | 1,168303 | 1,451964 07 | 1,159838 | 1,451964 ------------------------------------------------------------------- BRASILIA (DF), 30 DE SETEMBRO DE 1991 GUSTAVO JORGE LABOISSIERE LOYOLA DIRETOR

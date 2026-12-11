@@ -1,0 +1,20 @@
+---
+id: "carta-circular-1125"
+tipo: "Carta Circular"
+numero: "1125"
+titulo: "Carta Circular Nº 1.125"
+data_publicacao: "1984-11-09"
+orgao: "Banco Central do Brasil"
+ementa: "COMUNICA QUE O BCB DECIDIU NAO MAIS AUTORIZAR, A PARTIR DE 7/6/1984, CONVERSOES, EM INVESTIMENTO, DE CREDITOS DE INSTITUICOES FINANCEIRAS INTERNACIONAIS, VINCULADOS AO PLANO BRASILEIRO OU CONCEDIDOS ANTERIORMENTE A SUA IMPLANTACAO, PRECEDIDAS DE CESSOES DE DIREITOS CREDITICIOS."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1125"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Carta Circular Nº 1.125
+
+> **Ementa:** COMUNICA QUE O BCB DECIDIU NAO MAIS AUTORIZAR, A PARTIR DE 7/6/1984, CONVERSOES, EM INVESTIMENTO, DE CREDITOS DE INSTITUICOES FINANCEIRAS INTERNACIONAIS, VINCULADOS AO PLANO BRASILEIRO OU CONCEDIDOS ANTERIORMENTE A SUA IMPLANTACAO, PRECEDIDAS DE CESSOES DE DIREITOS CREDITICIOS.
+
+> **Situação:** revogada
+
+_Texto não disponível na fonte._

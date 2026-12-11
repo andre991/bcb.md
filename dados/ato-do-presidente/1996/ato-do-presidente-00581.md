@@ -1,0 +1,18 @@
+---
+id: "ato-do-presidente-581"
+tipo: "Ato do Presidente"
+numero: "581"
+titulo: "ATO-PRESI N. 000581"
+data_publicacao: "1996-10-09"
+orgao: "Banco Central do Brasil"
+ementa: "dispensar, a partir desta data, o Sr. NERY GONZAGA ALTHOFF do Conselho Diretor das empresas BANCO NACIONAL S.A. (CGC n. 17.157.777/0001-67), com sede em Belo Horizonte (MG), BANCO NACIONAL DE INVESTIMENTOS S.A., (CGC n. 33.222.241/0001-34), NACIONAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA (CGC n. 33.695.750/0001-84) e SINAL S.A. SOCIEDADE CORRETORA DE VALORES (CGC n. 33.747.221/0001-87), com sede no Rio de Janeiro (RJ), todas em regime de administracao especial temporaria."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=581"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# ATO-PRESI N. 000581
+
+> **Ementa:** dispensar, a partir desta data, o Sr. NERY GONZAGA ALTHOFF do Conselho Diretor das empresas BANCO NACIONAL S.A. (CGC n. 17.157.777/0001-67), com sede em Belo Horizonte (MG), BANCO NACIONAL DE INVESTIMENTOS S.A., (CGC n. 33.222.241/0001-34), NACIONAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA (CGC n. 33.695.750/0001-84) e SINAL S.A. SOCIEDADE CORRETORA DE VALORES (CGC n. 33.747.221/0001-87), com sede no Rio de Janeiro (RJ), todas em regime de administracao especial temporaria.
+
+ATO-PRESI N. 000581 ------------------- O Presidente do BANCO CENTRAL DO BRASIL, no uso de suas atribuicoes, com base no art. 3. do Decreto-lei n. 2.321, de 25.02.87, R E S O L V E: dispensar, a partir desta data, o Sr. NERY GONZAGA ALTHOFF do Conselho Diretor das empresas BANCO NACIONAL S.A. (CGC n. 17.157.777/0001-67), com sede em Belo Horizonte (MG), BANCO NACIONAL DE INVESTIMENTOS S.A., (CGC n. 33.222.241/0001-34), NACIONAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA (CGC n. 33.695.750/0001-84) e SINAL S.A. SOCIEDADE CORRETORA DE VALORES (CGC n. 33.747.221/0001-87), com sede no Rio de Janeiro (RJ), todas em regime de administracao especial temporaria. Brasilia (DF), 09 de outubro de 1996. Gustavo Jorge Laboissiere Loyola Presidente

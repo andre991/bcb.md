@@ -1,0 +1,20 @@
+---
+id: "resolucao-1553"
+tipo: "Resolução"
+numero: "1553"
+titulo: "Resolução Nº 1.553"
+data_publicacao: "1988-12-22"
+orgao: "Banco Central do Brasil"
+ementa: "ALTERACAO DA FORMULA DE CONSTITUICAO DAS PROVISOES DE RISCOS NAO EXPIRADOS DAS SOCIEDADES SEGURADORAS - NECESSIDADE DE ADAPTACAO, EM DECORRENCIA, DOS CRITERIOS DE APLICACAO DESSAS PROVISOES FIXADOS PELA RESOLUCAO 1363, DE 30/07/87. PROPOE QUE O ACRESCIMO NO VOLUME DE RESERVAS TECNICAS DECORRENTES DA APLICACAO DA NOVA FORMULA DE PROVISOES DE RISCOS NAO EXPIRADOS PODERA SER COBERTO COM A TOTALIDADE DOS DIREITOS CREDITORIOS RESULTANTES DE FRACIONAMENTO DE PREMIOS DE SEGUROS. ALTERACAO DA RESOLUCAO 1363, DE 30/07/87."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1553"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 1.553
+
+> **Ementa:** ALTERACAO DA FORMULA DE CONSTITUICAO DAS PROVISOES DE RISCOS NAO EXPIRADOS DAS SOCIEDADES SEGURADORAS - NECESSIDADE DE ADAPTACAO, EM DECORRENCIA, DOS CRITERIOS DE APLICACAO DESSAS PROVISOES FIXADOS PELA RESOLUCAO 1363, DE 30/07/87. PROPOE QUE O ACRESCIMO NO VOLUME DE RESERVAS TECNICAS DECORRENTES DA APLICACAO DA NOVA FORMULA DE PROVISOES DE RISCOS NAO EXPIRADOS PODERA SER COBERTO COM A TOTALIDADE DOS DIREITOS CREDITORIOS RESULTANTES DE FRACIONAMENTO DE PREMIOS DE SEGUROS. ALTERACAO DA RESOLUCAO 1363, DE 30/07/87.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 001553 ------------------- O BANCO CENTRAL DO BRASIL, na forma do artigo 9. da Lei n. 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada em 21.12.88, tendo em vista o disposto no artigo 28 do Decreto-lei n. 73, de 21.11.66, R E S O L V E U: I - Acrescentar alínea "e" ao item II da Resolução n. 1.363, de 30.07.87, com a seguinte redação: "e) direitos creditórios resultantes de fracionamento de prêmios de seguros, em se tratando de sociedades seguradoras, limitada sua utilização à cobertura do acréscimo no volume das provisões de riscos não expirados decorrente da aplicação da fórmula de cálculo instituída pela Resolução n. 14, de 20.12.88, do Conselho Nacional de Seguros Privados - CNSP, na forma da regulamentação a ser expedida pela Superintendência de Seguros Privados - SUSEP.". II - Esta Resolução entrará em vigor na data de sua publicação, ficando revogado o subitem 6 da alínea "d" do item II da Resolução n. 1.363, de 30.07.87. Brasília-DF, 22 de dezembro de 1988 Elmo de Araujo Camões Presidente

@@ -1,0 +1,18 @@
+---
+id: "comunicado-5293"
+tipo: "Comunicado"
+numero: "5293"
+titulo: "COMUNICADO N. 005293"
+data_publicacao: "1996-09-13"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 12 de setembro de 1996."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5293"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 005293
+
+> **Ementa:** Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 12 de setembro de 1996.
+
+COMUNICADO N. 005293 -------------------- Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 12 de setembro de 1996. De acordo com o que determinam as Resolucoes nrs. 2.097, de 27.07.94, e 2.171, de 30.06.95, comunicamos que a taxa re- ferencial-TR e a taxa basica financeira-TBF relativas ao dia 12 de setembro de 1996 sao, respectivamente: 0,6260% (seis mil, duzentos e sessenta decimos de milesimo por cento) e 1,7832% (um inteiro e sete mil, oitocentos e trinta e dois decimos de milesimo por cento). Brasilia, 13 de setembro de 1996. Departamento de Estudos Especiais e Acompanhamento do Sistema Financeiro Ronaldo Fonseca de Paiva Chefe

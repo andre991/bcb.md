@@ -1,0 +1,20 @@
+---
+id: "resolucao-940"
+tipo: "Resolução"
+numero: "940"
+titulo: "Resolução Nº 940"
+data_publicacao: "1984-08-13"
+orgao: "Banco Central do Brasil"
+ementa: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS PARA O FINANCIAMENTO DO CUSTEIO AGRICOLA DE DIVERSOS PRODUTOS DA SAFRA 1984 1985."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=940"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 940
+
+> **Ementa:** CREDITO RURAL - ESTABELECE OS VALORES BASICOS PARA O FINANCIAMENTO DO CUSTEIO AGRICOLA DE DIVERSOS PRODUTOS DA SAFRA 1984 1985.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000940 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9. da Lei n. 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada em 01.08.84, tendo em vista o disposto nos arts. 4., incisos VI e XVII, da citada Lei, e 5. e 6. da Lei n. 4.829, de 05.11.65, R E S O L V E U: I - Os créditos de custeio agrícola de produtos com Valores Básicos de Custeio (VBC) obedecerão aos seguintes limites de adiantamento: --------------------------------------------------------------------- CATEGORIA DE PRODUTORES ------------------------------------ PRODUTOS miniprodutor e médio e grande pequeno produtor produtor % % --------------------------------------------------------------------- Algodão 60 40 Amendoim 80 60 Arroz de sequeiro 80 60 Arroz irrigado 80 60 Feijão 80 60 Mandioca 80 60 Milho 80 60 Soja 60 40 Sorgo 80 60 Demais Produtos 60 40 --------------------------------------------------------------------- II - Os limites de adiantamento nos créditos para produção de sementes serão os mesmos do item anterior. III - Os limites de adiantamento indicados nos itens I e II só serão aplicados aos produtos com VBC divulgados a partir do corrente mês, prevalecendo para os demais o disposto no documento n. 2 do MCR 5. IV - Aplicar-se-ão os limites de adiantamento reservados ao miniprodutor e pequeno produtor às cooperativas que tenham pelo menos 70% (setenta por cento) de seu quadro social ativo representado por produtores daquelas categorias. V - O Banco Central poderá adotar as medidas julgadas necessárias à execução desta Resolução. VI - Esta Resolução entrará em vigor na data de sua publicação. Brasília-DF, 13 de agosto de 1984 Affonso Celso Pastore Presidente

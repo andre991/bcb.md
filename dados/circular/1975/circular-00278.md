@@ -1,0 +1,20 @@
+---
+id: "circular-278"
+tipo: "Circular"
+numero: "278"
+titulo: "Circular Nº 278"
+data_publicacao: "1975-11-13"
+orgao: "Banco Central do Brasil"
+ementa: "IMPOSTO SOBRE OPERACOES FINANCEIRAS (IOF) - APRESENTA MINUTA DE CIRCULAR QUE ESCLARECE QUE ALIQUOTA FIXADA NA ALINEA E DO ITEM II DA RESOLUCAO 40/66, COM A REDACAO QUE LHE FOI DADA PELA RESOLUCAO 347/75, NO CASO DE REPASSE DE RECURSOS OBTIDOS EM MOEDA ESTRANGEIRA, NO EXTERIOR, SE APLICA, EXCLUSIVAMENTE, AS OPERACOES REALIZADAS NA FORMA DAS RESOLUCOES 63/67 E 64/67."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=278"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Circular Nº 278
+
+> **Ementa:** IMPOSTO SOBRE OPERACOES FINANCEIRAS (IOF) - APRESENTA MINUTA DE CIRCULAR QUE ESCLARECE QUE ALIQUOTA FIXADA NA ALINEA E DO ITEM II DA RESOLUCAO 40/66, COM A REDACAO QUE LHE FOI DADA PELA RESOLUCAO 347/75, NO CASO DE REPASSE DE RECURSOS OBTIDOS EM MOEDA ESTRANGEIRA, NO EXTERIOR, SE APLICA, EXCLUSIVAMENTE, AS OPERACOES REALIZADAS NA FORMA DAS RESOLUCOES 63/67 E 64/67.
+
+> **Situação:** revogada
+
+CIRCULAR N. 000278 ------------------ Comunicamos que a Diretoria do Banco Central do Brasil, em sessão realizada nesta data, decidiu esclarecer que, consoante deliberação do Conselho Monetário Nacional, a alíquota fixada na alínea "e" do item II da Resolução nº 40, de 28.10.66, com a redação que lhe foi dada pela Resolução nº 347, de 13.11.75, no caso de repasse de recursos obtidos em moeda estrangeira, no exterior, se aplica, exclusivamente, às operações realizadas na forma das Resoluções nºs 63 e 64, de 21 e 23.08.67, respectivamente. Brasília-DF, 13 de novembro de 1975 Ernesto Albrecht Fernão Carlos Botelho Bracher Diretor Diretor

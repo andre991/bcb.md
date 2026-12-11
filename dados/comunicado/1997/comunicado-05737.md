@@ -1,0 +1,18 @@
+---
+id: "comunicado-5737"
+tipo: "Comunicado"
+numero: "5737"
+titulo: "COMUNICADO N. 005737"
+data_publicacao: "1997-08-07"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 06 de agosto de 1997."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5737"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 005737
+
+> **Ementa:** Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 06 de agosto de 1997.
+
+COMUNICADO N. 005737 -------------------- Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 06 de agosto de 1997. De acordo com o que determinam as Resolucoes nrs. 2.097, de 27.07.94, e 2.171, de 30.06.95, comunicamos que a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 06 de agosto de 1997 sao, respectivamente: 0,7512% (sete mil, quinhentos e doze decimos de milesimo por cento) e 1,7083% (um inteiro e sete mil e oitenta e tres decimos de milesimo por cento). Brasilia, 07 de agosto de 1997. Departamento de Estudos Especiais e Acompanhamento do Sistema Financeiro Eduardo Felix de Sousa Chefe, em exercicio

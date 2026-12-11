@@ -1,0 +1,20 @@
+---
+id: "resolucao-444"
+tipo: "Resolução"
+numero: "444"
+titulo: "Resolução Nº 444"
+data_publicacao: "1977-09-14"
+orgao: "Banco Central do Brasil"
+ementa: "PIS - PROGRAMA DE INTEGRACAO SOCIAL E PASEP - PROGRAMA DE FORMACAO DO PATRIMONIO DO SERVIDOR PUBLICO - COMISSOES PARA COBERTURA DAS DESPESAS DE CUSTEIO DO BNDE - BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO, DA CEF - CAIXA ECONOMICA FEDERAL E DO BANCO DO BRASIL S/A, A PARTIR DE 01/07/77."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=444"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 444
+
+> **Ementa:** PIS - PROGRAMA DE INTEGRACAO SOCIAL E PASEP - PROGRAMA DE FORMACAO DO PATRIMONIO DO SERVIDOR PUBLICO - COMISSOES PARA COBERTURA DAS DESPESAS DE CUSTEIO DO BNDE - BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO, DA CEF - CAIXA ECONOMICA FEDERAL E DO BANCO DO BRASIL S/A, A PARTIR DE 01/07/77.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000444 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista o disposto no art. 2º da Lei Complementar nº 19, de 25 de junho de 1974, regulamentada pelo Decreto nº 74.333, de 30 de julho de 1974, R E S O L V E U: Manter nos níveis atuais, para o período de 1º de julho de 1977 a 30 de junho de 1978, as comissões e taxas de aplicação estabelecidas pelos itens III, IV, V, VI e VII da Resolução nº 298, de 30 de julho de 1974, modificados pela Resolução nº 343, de 1º de outubro de 1975. Brasília-DF, 14 de setembro de 1977 Paulo H. Pereira Lira Presidente

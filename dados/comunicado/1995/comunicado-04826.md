@@ -1,0 +1,18 @@
+---
+id: "comunicado-4826"
+tipo: "Comunicado"
+numero: "4826"
+titulo: "COMUNICADO N. 004826"
+data_publicacao: "1995-10-11"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 10 de outubro de 1995."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4826"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 004826
+
+> **Ementa:** Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 10 de outubro de 1995.
+
+COMUNICADO N. 004826 -------------------- Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 10 de outubro de 1995. De acordo com o que determinam as Resolucoes nrs. 2.097, de 27.07.94, e 2.171, de 30.06.95, comunicamos que a taxa re- ferencial-TR e a taxa basica financeira-TBF relativas ao dia 10 de outubro de 1995 sao, respectivamente: 1,6147% (um inteiro e seis mil, cento e quarenta e sete decimos de milesimo por cento) e 2,9357% (dois inteiros e nove mil, trezentos e cinquenta e sete decimos de milesimo por cento). Brasilia, 11 de outubro de 1995. Departamento de Estudos Especiais e Acompanhamento do Sistema Financeiro Jorge de Frias Barbosa Chefe, em exercicio

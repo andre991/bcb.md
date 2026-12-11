@@ -1,0 +1,20 @@
+---
+id: "carta-circular-158"
+tipo: "Carta Circular"
+numero: "158"
+titulo: "Carta Circular Nº 158"
+data_publicacao: "1975-12-18"
+orgao: "Banco Central do Brasil"
+ementa: "DISPOE SOBRE A EFETIVACAO DOS CREDITOS DE QUE TRATA A CIRCULAR BCB 282/1975 QUE DIVULGA INDICES DE NACIONALIZACAO PARA FINANCIAMENTO DE COLHEITADEIRAS AUTOMOTRIZES PRODUZIDAS POR INDUSTRIAS COM PROJETOS APROVADOS PELO CONSELHO DE DESENVOLVIMENTO INDUSTRIAL."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=158"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Carta Circular Nº 158
+
+> **Ementa:** DISPOE SOBRE A EFETIVACAO DOS CREDITOS DE QUE TRATA A CIRCULAR BCB 282/1975 QUE DIVULGA INDICES DE NACIONALIZACAO PARA FINANCIAMENTO DE COLHEITADEIRAS AUTOMOTRIZES PRODUZIDAS POR INDUSTRIAS COM PROJETOS APROVADOS PELO CONSELHO DE DESENVOLVIMENTO INDUSTRIAL.
+
+> **Situação:** revogada
+
+_Texto não disponível na fonte._

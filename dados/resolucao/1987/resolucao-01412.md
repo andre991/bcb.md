@@ -1,0 +1,20 @@
+---
+id: "resolucao-1412"
+tipo: "Resolução"
+numero: "1412"
+titulo: "Resolução Nº 1.412"
+data_publicacao: "1987-10-29"
+orgao: "Banco Central do Brasil"
+ementa: "CREDITO RURAL - ISENCAO DE CORRECAO MONETARIA - MEDIOS E GRANDES PRODUTORES DO ESPIRITO SANTO E MUNICIPIOS ATINGIDOS PELA ESTIAGEM - PROPOE> A) AMPLIAR O ALCANCE DA RESOLUCAO 1371, DE 05/08/87, PARA QUE OS BENEFICIOS DO ITEM VI, ALINEA \"A\" DA RESOLUCAO 1352, DE 01/07/87, SE ESTENDAM A TODOS OS PRODUTORES RURAIS DO ESTADO DO ESPIRITO SANTO, INDEPENDENTEMENTES DO SEU PORTE; B) AMPLIAR O ALCANCE DA RESOLUCAO 1377, DE 21/08/87, PARA QUE A RESTRICAO FEITA A PECUARIA NO ITEM VI, ALINEA A\" DA RESOLUCAO 1352, N`O SE APLIQUE AOS CREDITOS DEFINIDOS AOS MINIPRODUTORES E PEQUENOS PRODUTORES, CUJOS EMPREENDIMENTOS SE LOCALIZEM NA AREA DA ATUACAO DE SUDEME, NO VALE DO JEQUETINHONHA (MG) E NO ESPIRITO SANTO."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1412"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 1.412
+
+> **Ementa:** CREDITO RURAL - ISENCAO DE CORRECAO MONETARIA - MEDIOS E GRANDES PRODUTORES DO ESPIRITO SANTO E MUNICIPIOS ATINGIDOS PELA ESTIAGEM - PROPOE> A) AMPLIAR O ALCANCE DA RESOLUCAO 1371, DE 05/08/87, PARA QUE OS BENEFICIOS DO ITEM VI, ALINEA "A" DA RESOLUCAO 1352, DE 01/07/87, SE ESTENDAM A TODOS OS PRODUTORES RURAIS DO ESTADO DO ESPIRITO SANTO, INDEPENDENTEMENTES DO SEU PORTE; B) AMPLIAR O ALCANCE DA RESOLUCAO 1377, DE 21/08/87, PARA QUE A RESTRICAO FEITA A PECUARIA NO ITEM VI, ALINEA A" DA RESOLUCAO 1352, N`O SE APLIQUE AOS CREDITOS DEFINIDOS AOS MINIPRODUTORES E PEQUENOS PRODUTORES, CUJOS EMPREENDIMENTOS SE LOCALIZEM NA AREA DA ATUACAO DE SUDEME, NO VALE DO JEQUETINHONHA (MG) E NO ESPIRITO SANTO.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 001412 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9. da Lei n. 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista as disposições do art. 4., inciso VI, da citada Lei, e dos arts. 4. e 14 da Lei n. 4.829, de 05.11.65, R E S O L V E U: I - Ampliar o alcance da Resolução n. 1.371, de 05.08.87, para que os benefícios do item VI, alínea "a", da Resolução n. 1.352, de 01.07.87, se estendam a todos os produtores rurais do Estado do Espírito Santo, independentemente de seu porte. II - Ampliar o alcance da Resolução n. 1.377, de 21.08.87, para que a restrição feita à pecuária no item VI, alínea "a", da Resolução n. 1.352, de 01.07.87, não se aplique aos créditos deferidos aos miniprodutores e pequenos produtores, cujos empreendimentos se localizem na área de atuação da SUDENE, no Vale do Jequitinhonha (MG) e no Espírito Santo. III - Estabelecer que as normas desta Resolução não se aplicam às operações já liquidadas. IV - Autorizar o Banco Central a adotar as medidas julgadas necessárias à execução desta Resolução. V - Estabelecer que esta Resolução entrará em vigor na data de sua publicação. Brasília-DF, 29 de outubro de 1987 Fernando Milliet de Oliveira Presidente

@@ -1,0 +1,20 @@
+---
+id: "carta-circular-1543"
+tipo: "Carta Circular"
+numero: "1543"
+titulo: "Carta Circular Nº 1.543"
+data_publicacao: "1987-01-06"
+orgao: "Banco Central do Brasil"
+ementa: "COMUNICA QUE AS OPERACOES CONTRATADAS AO AMPARO DO PROGRAMA ESPECIAL DE CREDITO PARA A REFORMA AGRARIA (PROCERA) E DA LINHA DE CREDITO DE INVESTIMENTOS, ADMINISTRADOS PELO BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL (BNDES), DEVEM SER IFORMADAS AO SISTEMA RECOR, NA FORMA QUE INDICA."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1543"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Carta Circular Nº 1.543
+
+> **Ementa:** COMUNICA QUE AS OPERACOES CONTRATADAS AO AMPARO DO PROGRAMA ESPECIAL DE CREDITO PARA A REFORMA AGRARIA (PROCERA) E DA LINHA DE CREDITO DE INVESTIMENTOS, ADMINISTRADOS PELO BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL (BNDES), DEVEM SER IFORMADAS AO SISTEMA RECOR, NA FORMA QUE INDICA.
+
+> **Situação:** revogada
+
+_Texto não disponível na fonte._

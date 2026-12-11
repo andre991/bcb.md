@@ -1,0 +1,20 @@
+---
+id: "carta-circular-1686"
+tipo: "Carta Circular"
+numero: "1686"
+titulo: "Carta Circular Nº 1.686"
+data_publicacao: "1987-07-24"
+orgao: "Banco Central do Brasil"
+ementa: "DISPOE QUE OS AGENTES FINANCEIROS DO PROALCOOL, APOS A FORMALIZACAO DOS ADITIVOS AOS INSTRUMENTOS DE CREDITO, QUE DEVERAO SER FIRMADOS ATE 31/08/87, DEVEM REMETER AO BCB COPIA DOS NOVOS CRONOGRAMAS DE REEMBOLSO DOS FINANCIAMENTOS RURAIS E INDUSTRIAIS CONCEDIDOS A DESTILARIAS AUTONOMAS."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1686"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Carta Circular Nº 1.686
+
+> **Ementa:** DISPOE QUE OS AGENTES FINANCEIROS DO PROALCOOL, APOS A FORMALIZACAO DOS ADITIVOS AOS INSTRUMENTOS DE CREDITO, QUE DEVERAO SER FIRMADOS ATE 31/08/87, DEVEM REMETER AO BCB COPIA DOS NOVOS CRONOGRAMAS DE REEMBOLSO DOS FINANCIAMENTOS RURAIS E INDUSTRIAIS CONCEDIDOS A DESTILARIAS AUTONOMAS.
+
+> **Situação:** revogada
+
+_Texto não disponível na fonte._

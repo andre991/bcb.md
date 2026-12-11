@@ -1,0 +1,20 @@
+---
+id: "carta-circular-116"
+tipo: "Carta Circular"
+numero: "116"
+titulo: "Carta Circular Nº 116"
+data_publicacao: "1974-07-23"
+orgao: "Banco Central do Brasil"
+ementa: "DISPOE SOBRE PROVIDENCIAS A SEREM ADOTADAS COM VISTAS AO DISPOSTO NO DL 1338/1974, SOBRE A MOVIMENTACAO DE LETRAS DO TESOURO NACIONAL CUSTODIADAS NA GERENCIA DA DIVIDA PUBLICA."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=116"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Carta Circular Nº 116
+
+> **Ementa:** DISPOE SOBRE PROVIDENCIAS A SEREM ADOTADAS COM VISTAS AO DISPOSTO NO DL 1338/1974, SOBRE A MOVIMENTACAO DE LETRAS DO TESOURO NACIONAL CUSTODIADAS NA GERENCIA DA DIVIDA PUBLICA.
+
+> **Situação:** revogada
+
+_Texto não disponível na fonte._

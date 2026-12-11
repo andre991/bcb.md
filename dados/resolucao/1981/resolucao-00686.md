@@ -1,0 +1,20 @@
+---
+id: "resolucao-686"
+tipo: "Resolução"
+numero: "686"
+titulo: "Resolução Nº 686"
+data_publicacao: "1981-03-18"
+orgao: "Banco Central do Brasil"
+ementa: "LIBERACAO DOS DEPOSITOS EFETUADOS NO BANCO CENTRAL AO AMPARO DA CIRCULAR 230, DE 29/08/74 - ALTERACAO DE NORMAS - ELEVACAO DO PRAZO DO SEU LEVANTAMENTO PARA A REALIZACAO DE REPASSES A NOVOS MUTUARIOS (RESOLUCAO 63) - REVOGACAO DA RESOLUCAO 618, DE 23/05/80."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=686"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 686
+
+> **Ementa:** LIBERACAO DOS DEPOSITOS EFETUADOS NO BANCO CENTRAL AO AMPARO DA CIRCULAR 230, DE 29/08/74 - ALTERACAO DE NORMAS - ELEVACAO DO PRAZO DO SEU LEVANTAMENTO PARA A REALIZACAO DE REPASSES A NOVOS MUTUARIOS (RESOLUCAO 63) - REVOGACAO DA RESOLUCAO 618, DE 23/05/80.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000686 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei nº 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista as disposições do art. 4º, incisos V e XXXI, da mencionada Lei, R E S O L V E U: I - Alterar o item IV da Circular nº 230, de 29.08.74, modificado pela Resolução nº 618, de 23.05.80, que passa a vigorar com a seguinte redação: "IV - Por solicitação da instituição depositante, o Banco Central liberará o depósito acima referido para atender, exclusivamente, a: a) amortizações no exterior previstas no esquema de pagamento do empréstimo a que se vincula o depósito; b) repasses no País, desde que na data da liberação tenham decorrido: b.1 - não mais que 60 (sessenta) dias a contar da data da constituição do depósito e este tenha sido efetivado com recursos anteriormente repassados no País. Findo esse prazo, o levantamento ficará subordinado às condições da alínea "b.2"; b.2 - no mínimo 180 (cento e oitenta) dias a contar da data da constituição do depósito. Neste caso o levantamento deverá ser solicitado com antecedência não inferior a 15 (quinze) dias." II - As disposições do item IV da mencionada Circular nº 230, com a nova redação constante no item I desta Resolução, se aplicam, inclusive, aos depósitos da espécie já constituídos. III - O Banco Central poderá baixar as normas que se fizerem necessárias à execução do disposto nesta Resolução. IV - A presente Resolução entrará em vigor na data de sua publicação, revogada a Resolução nº 618, de 23.05.80. Brasília-DF, 18 de março de 1981 Carlos Geraldo Langoni Presidente

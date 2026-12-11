@@ -1,0 +1,20 @@
+---
+id: "resolucao-1490"
+tipo: "Resolução"
+numero: "1490"
+titulo: "Resolução Nº 1.490"
+data_publicacao: "1988-05-26"
+orgao: "Banco Central do Brasil"
+ementa: "PRECOS MINIMOS - REDUCAO DA TAXA DE JUROS DOS EGF DE FARINHA, FECULA E RASPAS DE MANDIOCA, DE 12% PARA 7% A.A. - PROPOE QUE OS ENCARGOS FINANCEIROS DOS EGFS SEJAM EQUIVALENTES A VARIACAO MENSAL DAS OTN - OBRIGACOES DO TESOURO NACIONAL MAIS 7% AA., TAL COMO ESTA FIXADO PARA OUTROS PRODUTOS \"IN NATURA\", COMO O MILHO, O FEIJAO E O SORGO, DENTRE OUTROS."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1490"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 1.490
+
+> **Ementa:** PRECOS MINIMOS - REDUCAO DA TAXA DE JUROS DOS EGF DE FARINHA, FECULA E RASPAS DE MANDIOCA, DE 12% PARA 7% A.A. - PROPOE QUE OS ENCARGOS FINANCEIROS DOS EGFS SEJAM EQUIVALENTES A VARIACAO MENSAL DAS OTN - OBRIGACOES DO TESOURO NACIONAL MAIS 7% AA., TAL COMO ESTA FIXADO PARA OUTROS PRODUTOS "IN NATURA", COMO O MILHO, O FEIJAO E O SORGO, DENTRE OUTROS.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 001490 ------------------- O BANCO CENTRAL DO BRASIL, na forma do artigo 9. da Lei n. 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada em 25.05.88, tendo em vista as disposições do artigo 4., inciso VI, da citada Lei, e dos artigos 4. e 14 da Lei n. 4.829, de 05.11.65, R E S O L V E U: I - Estabelecer que o Empréstimo do Governo Federal (EGF) destinado a farinha, fécula e raspas de mandioca, concedido a indústria, com recursos obrigatórios (MCR 18), fica sujeito a juros de 7% a.a. (sete por cento ao ano) e correção monetária igual à do valor das Obrigações do Tesouro Nacional (OTN). II - Delegar competência ao Banco Central para expedir as normas que se tornem necessárias à execução desta Resolução. III - Estabelecer que esta Resolução entrará em vigor na data de sua publicação. Brasília-DF, 26 de maio de 1988 Juarez Soares Presidente, em exercício
