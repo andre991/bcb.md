@@ -1,0 +1,18 @@
+---
+id: "comunicado-8718"
+tipo: "Comunicado"
+numero: "8718"
+titulo: "COMUNICADO N. 008718"
+data_publicacao: "2001-08-03"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a realizacao de operacao junto as instituicoes credenciadas a operar com o DEMAB."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8718"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 008718
+
+> **Ementa:** Divulga a realizacao de operacao junto as instituicoes credenciadas a operar com o DEMAB.
+
+COMUNICADO N. 008718 -------------------- Divulga a realizacao de operacao junto as instituicoes credenciadas a operar com o DEMAB. O Banco Central do Brasil, tendo em vista o disposto no artigo 10, inciso XII, da Lei n° 4.595, de 31.12.1964, torna publico que acolhera das 12:00 as 13:00 horas do dia 06.08.2001, propostas das instituicoes credenciadas a operar com o Departamento de Operacoes do Mercado Aberto (DEMAB), para realizacao da operacao de que trata o inciso II do paragrafo 1° do Comunicado n° 7.669, de 04.07.2000, considerando-se as seguintes informacoes complementares: I - titulo: Letra do Tesouro Nacional (LTN), com venci- mento em 02.04.2003; II - preco unitario de venda: a ser divulgado ate duas horas antes do horario previsto para o inicio do acolhimento das propostas; III - divulgacao do resultado: em 06.08.2001, a partir das 14:30 horas; IV - data da liquidacao financeira da venda: 08.08.2001; V - data da liquidacao financeira da revenda: 06.02.2002. 2. Na formulacao das propostas, limitadas a duas por ins- tituicao, devera ser utilizado o percentual, com quatro casas de- cimais, a ser aplicado sobre o fator diario da Taxa SELIC deduzido de uma unidade, de acordo com a formula apresentada no paragrafo 2° do Comunicado n° 7.669, de 2000. 3. Sera realizada, oportunamente, operacao analoga, com o mesmo titulo objeto da presente operacao e com data da liquidacao financei- ra da venda coincidente com a prevista no paragrafo 1°, inciso V, deste Comunicado. Rio de Janeiro, 03 de agosto de 2001. DEPARTAMENTO DE OPERACOES DO MERCADO ABERTO - DEMAB Sergio Goldenstein Chefe

@@ -1,0 +1,18 @@
+---
+id: "comunicado-8323"
+tipo: "Comunicado"
+numero: "8323"
+titulo: "COMUNICADO N. 008323"
+data_publicacao: "2001-03-30"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 29 de marco de 2001."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8323"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 008323
+
+> **Ementa:** Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 29 de marco de 2001.
+
+COMUNICADO N. 008323 -------------------- Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 29 de marco de 2001. De acordo com o que determina a Resolucao n. 2.809, de 21.12.00, comunicamos que a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 29 de marco de 2001 sao, respectivamente: 1,2079% (um inteiro e dois mil e setenta e nove decimos de milesimo por cento), 1,0103 (um inteiro e cento e tres decimos de milesimo) e 0,1761% (um mil, setecentos e sessenta e um decimos de milesimo por cento). Brasilia, 30 de marco de 2001. Departamento Economico Altamir Lopes Chefe

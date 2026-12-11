@@ -1,0 +1,18 @@
+---
+id: "comunicado-8533"
+tipo: "Comunicado"
+numero: "8533"
+titulo: "COMUNICADO N. 008533"
+data_publicacao: "2001-06-12"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no HSBC Bank Brasil S.A. _ Banco Multiplo"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8533"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 008533
+
+> **Ementa:** Divulga Declaracao de Proposito de pretendente a cargo de direcao no HSBC Bank Brasil S.A. _ Banco Multiplo
+
+COMUNICADO N. 008533 -------------------- Divulga Declaracao de Proposito de pretendente a cargo de direcao no HSBC Bank Brasil S.A. _ Banco Multiplo Divulgamos, abaixo, o inteiro teor da Declaracao de Proposito publicada no jornal Gazeta do Povo, Curitiba(PR) nos dias 30 de maio de 2001 e 07 de junho de 2001, em atendimento ao disposto na Resolucao 2645, de 22 de setembro de 1999 e Circular 2932, de 30 de setembro de 1999: "DECLARACAO DE PROPOSITO Antonio Miguel Losada - RNE n. V-320.242-S-DPF-PR - CPF n. 009.299.519-56 DECLARA sua intencao de exercer cargo de direcao no HSBC Bank Brasil S.A. _ Banco Multiplo e que preenche as condicoes estabelecidas no artigo 2. da Resolucao n. 2.645, de 22 de setembro de 1999, do Conselho Monetario Nacional. ESCLARECE que, nos termos da regulamentacao em vigor, eventuais objecoes a presente declaracao deverao ser comunicadas diretamente ao Banco Central do Brasil, no endereco abaixo, no prazo de quinze dias contados da data da publicacao desta, por meio de documento em que os autores estejam devidamente identificados, acompanhado da documentacao comprobatoria, observado que o declarante podera, na forma da legislacao em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL DEORF/GTCUR Rua Carlos Pioli n. 133 _ Bom Retiro Curitiba-PR CEP 82520-170" Brasilia, 12 de junho de 2001 Departamento de Organizacao do Sistema Financeiro Luiz Edson Feltrim Chefe

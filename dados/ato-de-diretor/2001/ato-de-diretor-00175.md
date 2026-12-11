@@ -1,0 +1,18 @@
+---
+id: "ato-de-diretor-175"
+tipo: "Ato de Diretor"
+numero: "175"
+titulo: "ATO-DE-DIRETOR N. 000175"
+data_publicacao: "2001-10-30"
+orgao: "Banco Central do Brasil"
+ementa: "nomear, para proceder a INQUÉRITO na empresa COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS EM EMPRESAS PRIVADAS DE TELECOMUNICAÇÕES - CREDITEL - Em liquidação extrajudicial - (CNPJ 27.059.344/0001-22), com sede em Vitória (ES), COMISSÃO composta por JOSÉ RAIMUNDO DOS SANTOS (matrícula 5.799.835-3), na função de Presidente, MARCELO MARGALHO MARTINS (matrícula 6.769.752-6), na função de Relator e VALTER GUEDES DOS SANTOS (matrícula 9.450.600-0), como Secretário, todos funcionários do Banco Central do Brasil."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=175"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# ATO-DE-DIRETOR N. 000175
+
+> **Ementa:** nomear, para proceder a INQUÉRITO na empresa COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS EM EMPRESAS PRIVADAS DE TELECOMUNICAÇÕES - CREDITEL - Em liquidação extrajudicial - (CNPJ 27.059.344/0001-22), com sede em Vitória (ES), COMISSÃO composta por JOSÉ RAIMUNDO DOS SANTOS (matrícula 5.799.835-3), na função de Presidente, MARCELO MARGALHO MARTINS (matrícula 6.769.752-6), na função de Relator e VALTER GUEDES DOS SANTOS (matrícula 9.450.600-0), como Secretário, todos funcionários do Banco Central do Brasil.
+
+ATO-DE-DIRETOR N. 000175 ------------------------ O Diretor de Finanças Públicas e Regimes Especiais do BANCO CENTRAL DO BRASIL, no uso das atribuições que lhe confere o inciso II da Portaria 271, de 21 de agosto de 1996, com base no art. 41 da Lei 6.024, de 13 de março de 1974, R E S O L V E: nomear, para proceder a INQUÉRITO na empresa COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS EM EMPRESAS PRIVADAS DE TELECOMUNICAÇÕES - CREDITEL - Em liquidação extrajudicial - (CNPJ 27.059.344/0001-22), com sede em Vitória (ES), COMISSÃO composta por JOSÉ RAIMUNDO DOS SANTOS (matrícula 5.799.835-3), na função de Presidente, MARCELO MARGALHO MARTINS (matrícula 6.769.752-6), na função de Relator e VALTER GUEDES DOS SANTOS (matrícula 9.450.600-0), como Secretário, todos funcionários do Banco Central do Brasil. Brasília, 29 de outubro de 2001. Carlos Eduardo de Freitas Diretor
