@@ -1,0 +1,18 @@
+---
+id: "comunicado-5168"
+tipo: "Comunicado"
+numero: "5168"
+titulo: "COMUNICADO N. 005168"
+data_publicacao: "1996-06-12"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 11 de junho de 1996."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5168"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 005168
+
+> **Ementa:** Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 11 de junho de 1996.
+
+COMUNICADO N. 005168 -------------------- Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 11 de junho de 1996. De acordo com o que determinam as Resolucoes nrs. 2.097, de 27.07.94, e 2.171, de 30.06.95, comunicamos que a taxa re- ferencial-TR e a taxa basica financeira-TBF relativas ao dia 11 de junho de 1996 sao, respectivamente: 0,6818% (seis mil, oitocentos e dezoito decimos de milesimo por cento) e 1,9907% (um inteiro e nove mil, novecentos e sete decimos de milesimo por cento). Brasilia, 12 de junho de 1996. Departamento de Estudos Especiais e Acompanhamento do Sistema Financeiro Ronaldo Fonseca de Paiva Chefe

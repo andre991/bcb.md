@@ -1,0 +1,18 @@
+---
+id: "comunicado-5278"
+tipo: "Comunicado"
+numero: "5278"
+titulo: "COMUNICADO N. 005278"
+data_publicacao: "1996-09-03"
+orgao: "Banco Central do Brasil"
+ementa: "Comunica prorrogacao do prazo para constituicao do deposito voluntario com recursos dos Fundos de Investimento Fi- nanceiro."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5278"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 005278
+
+> **Ementa:** Comunica prorrogacao do prazo para constituicao do deposito voluntario com recursos dos Fundos de Investimento Fi- nanceiro.
+
+COMUNICADO N. 005278 -------------------- Comunica prorrogacao do prazo para constituicao do deposito voluntario com recursos dos Fundos de Investimento Fi- nanceiro. Esclarecemos que, por falha no sistema que gerencia os depositos voluntarios com recursos dos Fundos de Investimento Finan- ceiro, o horario limite para constituicao dos referidos depositos, relativos ao dia 03.09.96, fica prorrogado para as 13 h. Brasilia, 03 de setembro de 1996 DEPARTAMENTO DE OPERACOES BANCARIAS Luis Gustavo da Matta Machado Chefe
