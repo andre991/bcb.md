@@ -1,0 +1,20 @@
+---
+id: "resolucao-772"
+tipo: "Resolução"
+numero: "772"
+titulo: "Resolução Nº 772"
+data_publicacao: "1982-11-03"
+orgao: "Banco Central do Brasil"
+ementa: "ALTERA A ALIQUOTA PARA APURACAO DO VALOR DOS RENDIMENTOS REAIS PRODUZIDOS POR TITULOS DE CREDITO EMITIDOS A PARTIR DE 03/11/82 - LETRAS DE CAMBIO COM ACEITE DE INSTITUICOES FINANCEIRAS E DEBENTURES EM GERAL - E DEPOSITOS A PRAZO FIXO COM OU SEM EMISSAO DE CERTIFICADO, COM CORRECAO MONETARIA PRE-FIXADA - REVOGACAO DA CIRCULAR 491, DE 02/01/80."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=772"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 772
+
+> **Ementa:** ALTERA A ALIQUOTA PARA APURACAO DO VALOR DOS RENDIMENTOS REAIS PRODUZIDOS POR TITULOS DE CREDITO EMITIDOS A PARTIR DE 03/11/82 - LETRAS DE CAMBIO COM ACEITE DE INSTITUICOES FINANCEIRAS E DEBENTURES EM GERAL - E DEPOSITOS A PRAZO FIXO COM OU SEM EMISSAO DE CERTIFICADO, COM CORRECAO MONETARIA PRE-FIXADA - REVOGACAO DA CIRCULAR 491, DE 02/01/80.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000772 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9. da Lei n. 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista o disposto no Parágrafo 2. do art. 7. do Decreto-lei n. 1.641, de 07.12.78, R E S O L V E U: I - Para efeito do disposto no art. 7. do Decreto-lei n. 1.641, de 07.12.78, o valor dos "rendimentos reais" produzidos por títulos de crédito emitidos a partir desta data - letras de câmbio com aceite de instituições financeiras e debêntures em geral - e depósitos a prazo fixo com ou sem emissão de certificado, com correção monetária prefixada, será apurado pela aplicação dos seguintes percentuais sobre o rendimento nominal total do título ou do depósito: TÍTULOS OU DEPÓSITOS PERCENTUAL PARA CÁLCULO DO -------------------- "RENDIMENTO REAL" de até 359 dias de prazo, a contar da data da emissão ...................... 8% de 360 a 539 dias de prazo, a contar da data da emissão ................... 6% de 540 a 719 dias de prazo, a contar da data da emissão ................... 4,5% de 720 dias ou mais de prazo, a contar da data da emissão ................... 3,5% II - O Banco Central poderá adotar as medidas julgadas necessárias à execução desta Resolução. III - Esta Resolução entrará em vigor na data de sua publicação, ficando, em conseqüência, revogada a Circular n. 491, de 02.01.80. Brasília-DF, 3 de novembro de 1982 Carlos Geraldo Langoni Presidente
