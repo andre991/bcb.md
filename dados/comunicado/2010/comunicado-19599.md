@@ -1,0 +1,18 @@
+---
+id: "comunicado-19599"
+tipo: "Comunicado"
+numero: "19599"
+titulo: "COMUNICADO N. 019599"
+data_publicacao: "2010-04-19"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Standard de Investimentos S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19599"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 019599
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Standard de Investimentos S.A.
+
+COMUNICADO N. 019599 -------------------- Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Standard de Investimentos S.A. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal DCI - Diário Comércio Indústria & Serviços, nos dias 13 e 14 de abril de 2010, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO Eduardo Centola, portador do documento de identidade RG nº. 9.979.162 6 e inscrito no CPF/MF sob o nº. 151.840.668-88 DECLARA sua intenção de exercer o cargo de Diretor Executivo no Banco Standard de Investimentos S.A. e que preenche as condições estabelecidas no artigo 2º da Resolução nº 3.041 de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL - Avenida Paulista 1804 - 5º andar - Bela Vista DEORF - Departamento de Organização do Sistema Financeiro São Paulo, 12 de abril de 2010. EDUARDO CENTOLA.- Brasília, 19 de abril de 2010. Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

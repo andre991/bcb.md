@@ -1,0 +1,15 @@
+---
+id: "comunicado-19986"
+tipo: "Comunicado"
+numero: "19986"
+titulo: "COMUNICADO N. 019986"
+data_publicacao: "2010-08-02"
+orgao: "Banco Central do Brasil"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19986"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 019986
+
+COMUNICADO N. 019986 -------------------- Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 30 de julho de 2010. De acordo com o que determina a Resolução n. 3.354, de 31.03.06, comunicamos que a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao período de 30.07.2010 a 30.08.2010 são, respectivamente: 0,8253% (oito mil, duzentos e cinqüenta e três décimos de milésimo por cento), 1,0076 (um inteiro e setenta e seis décimos de milésimo) e 0,0648% (seiscentos e quarenta e oito décimos de milésimo por cento). Brasília, 02 de agosto de 2010. Departamento Econômico Altamir Lopes Chefe

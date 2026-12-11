@@ -1,0 +1,18 @@
+---
+id: "comunicado-19591"
+tipo: "Comunicado"
+numero: "19591"
+titulo: "COMUNICADO N. 019591"
+data_publicacao: "2010-04-16"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Porto Seguro Administradora de Consórcios Ltda."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19591"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 019591
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de administração na Porto Seguro Administradora de Consórcios Ltda.
+
+COMUNICADO N. 019591 -------------------- Divulga Declaração de Propósito de pretendente a cargo de administração na Porto Seguro Administradora de Consórcios Ltda. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal O Estado de São Paulo, nos dias 12 e 13 de abril de 2010, em atendimento ao disposto na Circular 3.433, de 3 de fevereiro de 2009: "DECLARAÇÃO DE PROPÓSITO FÁBIO OHARA MORITA, portador da cédula de identidade RG nº 13.793.433 SSP/SP e inscrito no CPF/MF sob nº 128.680.328-42. DECLARA sua intenção de exercer cargo de administração na Sociedade Financeira do Grupo Porto Seguro: Porto Seguro Administradora de Consórcios Ltda. DECLARA, ainda, que preenche as condições estabelecidas no art. 22 da Circular 3.433, de 03 de fevereiro de 2009. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Avenida Paulista, nº 1804, Bela Vista CEP 01310-922 - São Paulo/SP.- Brasília, 16 de abril de 2010. Departamento de Organização do Sistema Financeiro Adalberto Gomes da Rocha Chefe, substituto

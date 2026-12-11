@@ -1,0 +1,18 @@
+---
+id: "comunicado-19736"
+tipo: "Comunicado"
+numero: "19736"
+titulo: "COMUNICADO N. 019736"
+data_publicacao: "2010-05-20"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga o lançamento de moedas de prata em comemoração à Copa do Mundo da FIFA - África do Sul - 2010."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19736"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 019736
+
+> **Ementa:** Divulga o lançamento de moedas de prata em comemoração à Copa do Mundo da FIFA - África do Sul - 2010.
+
+COMUNICADO N. 019736 -------------------- Divulga o lançamento de moedas de prata em comemoração à Copa do Mundo da FIFA - África do Sul - 2010. O Banco Central do Brasil, com base no disposto nos incisos I e II, do art. 10 da Lei 4.595, de 31 de dezembro de 1964, e no art. 1º da Lei 9.069, de 29 de junho de 1995, torna público que, em 21 de maio de 2010, lançará moedas comemorativas à Copa do Mundo da FIFA - África do Sul - 2010. 2. As peças serão produzidas pela Casa da Moeda do Brasil em prata 925, com tiragem autorizada de 25.000 (vinte e cinco mil) unidades, cunhadas em processo especial de acabamento (proof), valor facial de R$5,00 (cinco reais), diâmetro de 40 mm, bordo serrilhado e 27 g de peso. A tiragem inicial será de 12.000 (doze mil) unidades, sendo 2.000 (duas mil) a serem comercializadas no Brasil e 10.000 (dez mil) destinadas ao mercado externo. 3. As moedas serão comercializadas ao preço unitário de R$108,00 (cento e oito reais). 4. O anverso da moeda apresenta paisagem da savana africana com um jogador de futebol, em composição com o mapa do continente africano, com destaque para a África do Sul. Contornam a orla as le- gendas "Copa do Mundo da FIFA" e "África do Sul 2010". No reverso, destacam-se dois jogadores em movimento com a bola, tendo ao fundo versão estilizada da bandeira do Brasil. O valor de face (5 reais) e a legenda "Brasil" completam a composição. 5. O leiaute da moeda e informações adicionais podem ser obti- dos na internet, nos endereços eletrônicos do Banco Central do Brasil (www.bcb.gov.br - item Cédulas e moedas) e do Banco do Brasil (www. bb.com.br - item Moedas Comemorativas). 6. A comercialização das moedas será realizada a partir das 17 horas do dia 21 de maio de 2010 pelo sítio do Banco do Brasil na internet e por intermédio dos guichês do Banco Central do Brasil, nos endereços a seguir indicados: Cidade Endereço Telefone ------------------ ----------------------------- ------------- Belém (PA) Boulevard Castilhos França, 708 (91) 3181-2099 Belo Horizonte (MG) Av. Álvares Cabral, 1605 (31) 3253-7455 Brasília (DF) SBS, quadra 3, bloco B (61) 3414-1447 Curitiba (PR) Rua Cândido de Abreu, 344 (41) 3281-3210 Fortaleza (CE) Av. Heráclito Graça, 273 (85) 3308-5470 Porto Alegre (RS) Av. Alberto Bins, 348 (51) 3215-7382 Recife (PE) Rua da Aurora, 1259 (81) 2125-4229 Rio de Janeiro (RJ) Av. Rio Branco, 30 (21) 2189-6281 Salvador (BA) Av. da França, s/nº - anexo B do Banco do Brasil S.A. (71) 2109-4750 São Paulo (SP) Av. Paulista, 1804 (11) 3491-6476 Rio de Janeiro, 20 de maio de 2010. Departamento do Meio Circulante João Sidney de Figueiredo Filho Chefe

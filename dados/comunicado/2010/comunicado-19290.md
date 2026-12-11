@@ -1,0 +1,15 @@
+---
+id: "comunicado-19290"
+tipo: "Comunicado"
+numero: "19290"
+titulo: "COMUNICADO N. 019290"
+data_publicacao: "2010-01-22"
+orgao: "Banco Central do Brasil"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19290"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 019290
+
+COMUNICADO N. 019290 -------------------- Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 21 de janeiro de 2010. De acordo com o que determina a Resolução n. 3.354, de 31.03.06, comunicamos que a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao período de 21.01.2010 a 21.02.2010 são, respectivamente: 0,6456% (seis mil, quatrocentos e cinqüenta e seis décimos de milésimo por cento), 1,0065 (um inteiro e sessenta e cinco décimos de milésimo) e 0,0000% (zero por cento). Brasília, 22 de janeiro de 2010. Departamento Econômico Altamir Lopes Chefe
