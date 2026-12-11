@@ -1,0 +1,18 @@
+---
+id: "comunicado-20614"
+tipo: "Comunicado"
+numero: "20614"
+titulo: "COMUNICADO N. 020614"
+data_publicacao: "2011-02-16"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga nome aprovado de pessoa eleita para cargo de órgão estatutário de instituição financeira."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20614"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 020614
+
+> **Ementa:** Divulga nome aprovado de pessoa eleita para cargo de órgão estatutário de instituição financeira.
+
+COMUNICADO N. 020614 -------------------- Divulga nome aprovado de pessoa eleita para cargo de órgão estatutário de instituição financeira. Conforme previsto na Resolução n. 3.041, de 28.11.2002, divulgamos o nome aprovado de pessoa eleita para cargo de órgão estatutário de instituição financeira: Número do processo: 1101501569. Data do despacho: 15.2.2011. Instituição: Concórdia Banco S.A. Tipo e data do ato de eleição: AGE de 5.1.2011. Órgão estatutário: Diretoria. Nome do eleito: Abramo Douek. Brasília, 16 de fevereiro de 2011. Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

@@ -1,0 +1,15 @@
+---
+id: "comunicado-21827"
+tipo: "Comunicado"
+numero: "21827"
+titulo: "COMUNICADO N. 021827"
+data_publicacao: "2011-12-23"
+orgao: "Banco Central do Brasil"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21827"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 021827
+
+COMUNICADO N. 021827 -------------------- Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 22 de dezembro de 2011. De acordo com o que determina a Resolução n. 3.354, de 31.03.06, comunicamos que a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao período de 22.12.2011 a 22.01.2012 são, respectivamente: 0,8539% (oito mil, quinhentos e trinta e nove décimos de milésimo por cento), 1,0076 (um inteiro e setenta e seis décimos de milésimo) e 0,0932% (novecentos e trinta e dois décimos de milésimo por cento). Brasília, 23 de dezembro de 2011. Departamento Econômico Tulio Jose Lenti Maciel Chefe

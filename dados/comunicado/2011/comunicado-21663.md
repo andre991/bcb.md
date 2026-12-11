@@ -1,0 +1,18 @@
+---
+id: "comunicado-21663"
+tipo: "Comunicado"
+numero: "21663"
+titulo: "COMUNICADO N. 021663"
+data_publicacao: "2011-11-04"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Multicred Corretora de Valores e Câmbio S/A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21663"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 021663
+
+> **Ementa:** Divulga Declaração de Propósito de pretendentes a cargos de administração na Multicred Corretora de Valores e Câmbio S/A.
+
+COMUNICADO N. 021663 -------------------- Divulga Declaração de Propósito de pretendentes a cargos de administração na Multicred Corretora de Valores e Câmbio S/A. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal Correio Brasiliense, nos dias 31 de outubro e 4 de novembro de 2011, em atendimento ao disposto na Resolução nº 3.041, de 28 de novembro de 2002, e na Circular nº 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO Airton Streher Escobar, RG nº 5025728295 SSP-RS, CPF nº 010.388.340- 15 e Fernando Lacerda Noronha, RG nº 1691101 SSP-DF, CPF nº 098.971.600-78. DECLARAM suas intenções de exercer cargos de administração na Multicred Corretora de Valores e Câmbio S/A. ESCLARECEM que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observando que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. Banco Central do Brasil - Departamento de Organização do Sistema Financeiro - Deorf SBS Quadra 3, Bloco B, Edifício Sede, 19° Andar Brasília-DF- Brasília, 4 de novembro de 2011. Departamento de Organização do Sistema Financeiro Adalberto Gomes da Rocha Chefe

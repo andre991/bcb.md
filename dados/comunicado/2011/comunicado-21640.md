@@ -1,0 +1,18 @@
+---
+id: "comunicado-21640"
+tipo: "Comunicado"
+numero: "21640"
+titulo: "COMUNICADO N. 021640"
+data_publicacao: "2011-10-31"
+orgao: "Banco Central do Brasil"
+ementa: "Comunica o endereço eletrônico para consulta aos parâmetros utilizados no cálculo do sVaRtpadrão - PJUR[1], estabelecido pela Circular n º 3.498, de 28 de junho de 2010."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21640"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 021640
+
+> **Ementa:** Comunica o endereço eletrônico para consulta aos parâmetros utilizados no cálculo do sVaRtpadrão - PJUR[1], estabelecido pela Circular n º 3.498, de 28 de junho de 2010.
+
+COMUNICADO N. 021640 -------------------- Comunica o endereço eletrônico para consulta aos parâmetros utilizados no cálculo do sVaRtpadrão - PJUR[1], estabelecido pela Circular n º 3.498, de 28 de junho de 2010. Comunico que estão disponíveis no Sistema Gerenciador de Séries Temporais (SGS), na página do Banco Central do Brasil na internet, no endereço eletrônico https://www3.bcb.gov.br/sgspub, os parâmetros a seguir relacionados, utilizados no cálculo do sVaRtpadrão - PJUR[1], estabelecido pela Circular nº 3.498, de 28 de junho de 2010: Código Nome completo da série da série _ 19899 Volatilidade - padrão do curto prazo utilizada no cálculo do sVaRi,t - família I - PJUR[1] - Circular 3.498/10 19900 Volatilidade-padrão do médio prazo utilizada no cálculo do sVaRi,t - família II - PJUR[1] - Circular 3.498/10 19901 Volatilidade-padrão do longo prazo utilizada no cálculo do sVaRi,t - família III - PJUR[1] - Circular 3.498/10 19902 Parâmetro - base das correlações RHOi,j utilizadas no cálculo do sVaRtpadrão - PJUR[1] - Circular 3.498/10 19903 Fator de decaimento da correlação utilizado no cálculo do sVaRt-padrão - PJUR[1] - Circular 3.498/10 _ 2. As séries relacionadas no item 1 têm início no dia 6 de outubro de 2011. Brasília, 31 de outubro de 2011. Departamento de Monitoramento do Sistema Financeiro (Desig) Lucio Rodrigues Capelletto Chefe

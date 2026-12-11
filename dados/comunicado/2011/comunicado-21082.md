@@ -1,0 +1,15 @@
+---
+id: "comunicado-21082"
+tipo: "Comunicado"
+numero: "21082"
+titulo: "COMUNICADO N. 021082"
+data_publicacao: "2011-05-23"
+orgao: "Banco Central do Brasil"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21082"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 021082
+
+COMUNICADO N. 021082 -------------------- Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 20 de maio de 2011. De acordo com o que determina a Resolução n. 3.354, de 31.03.06, comunicamos que a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao período de 20.05.2011 a 20.06.2011 são, respectivamente: 0,9400% (nove mil, quatrocentos décimos de milésimo por cento), 1,0080 (um inteiro e oitenta décimos de milésimo) e 0,1389% (um mil, trezentos e oitenta e nove décimos de milésimo por cento). Brasília, 23 de maio de 2011. Departamento Econômico Tulio Jose Lenti Maciel Chefe

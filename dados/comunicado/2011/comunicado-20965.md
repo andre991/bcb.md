@@ -1,0 +1,18 @@
+---
+id: "comunicado-20965"
+tipo: "Comunicado"
+numero: "20965"
+titulo: "COMUNICADO N. 020965"
+data_publicacao: "2011-04-28"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Panamericano S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20965"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 020965
+
+> **Ementa:** Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Panamericano S.A.
+
+COMUNICADO N. 020965 -------------------- Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Panamericano S.A. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal Valor Econômico, nos dias 20,21,22,23,24 e 25 de abril de 2011, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO Jorge Fontes Hereda, RG nº 01518000-06 - SSP/BA e CPF nº 095.048.855- 00 e Willy Otto Jordan Neto, RG nº 09578730-5 - SSP/RJ e CPF nº 025.989.347-17 DECLARAM suas intenção de exercerem cargos de administração no Banco Panamericano S.A. e que preenchem as condições estabelecidas no art. 2º da Resolução 3.041, de 28 de novembro de 2002. ESCLARECEM que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL - Departamento de Organização do Sistema Financeiro - Deorf - Gerência Técnica em São Paulo - GTSP1 Avenida Paulista, 1.804 - 5º andar Cerqueira César - São Paulo - SP CEP 01310-922.- Brasília, 28 de abril de 2011. Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe
