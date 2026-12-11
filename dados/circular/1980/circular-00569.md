@@ -1,0 +1,20 @@
+---
+id: "circular-569"
+tipo: "Circular"
+numero: "569"
+titulo: "Circular Nº 569"
+data_publicacao: "1980-09-09"
+orgao: "Banco Central do Brasil"
+ementa: "Enumera municípios incluídos na relação dos beneficiados pela linha especial de crédito destinada ao aproveitamento de recursos hídricos."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=569"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Circular Nº 569
+
+> **Ementa:** Enumera municípios incluídos na relação dos beneficiados pela linha especial de crédito destinada ao aproveitamento de recursos hídricos.
+
+> **Situação:** revogada
+
+CIRCULAR N. 000569 ------------------ Às Instituições Financeiras do Sistema Nacional de Crédito Rural Comunicamos a inclusão dos municípios abaixo na relação dos beneficiados pela linha especial de crédito destinada ao aproveitamento de recursos hídricos do Nordeste Semi-Árido: MINAS GERAIS ------------ - Capitão Enéas - Mato Verde 2. Em conseqüência, anexamos a folha necessária à atualização do Documento nº 1 do MNI 4-25. Brasília-DF, 09 de setembro de 1980 José Kléber Leite de Castro Diretor _ MNI 4-25 DOCUMENTO Nº 1 _ CEARÁ (Cont.) ------------- São João do Jaguaribe Tabuleiro do Norte Senador Pompeu Tamboril Sobral Tauá Solonópole Umari MINAS GERAIS ------------ Águas Vermelhas Porteirinha Capitão Enéas (*) Riacho dos Machados Espinosa Rio Pardo de Minas Francisco Sá Rubelita Grão Mogol Salinas Janaúba São João do Paraíso Mato Verde (*) Taiobeiras Monte Azul PARAÍBA ------- Água Branca Monteiro Alagoa Nova Natuba Antenor Navarro Nova Floresta Arara Nova Olinda Araruna Nova Palmeira Areial Ôlho d'Água Aroeiras Olivedos Bananeiras Ouro Velho Barra de Santa Rosa Passagem Barra de São Miguel Patos Belém do Brejo do Cruz Paulista Bom Sucesso Pedra Branca Boqueirão Pedra Lavrada Brejo do Cruz Piancó Brejo dos Santos Picuí Cabaceiras Pilar Cacimba de Areia Pocinhos Cacimba de Dentro Pombal Camalaú Prata Campina Grande Princesa Isabel Catingueira Puxinanã Catolé do Rocha Queimadas Conceição Quixaba Condado Remígio Congo Riacho dos Cavalos Cubati Salgadinho Cuité Salgado de São Félix Curral Velho Santa Cruz Desterro Santa Luzia Desterro de Malta Santana dos Garrotes Dona Inês Santa Terezinha Emas São Bento Esperança São João do Cariri Fagundes São João do Tigre Frei Martinho São José de Espinharas Gurinhém São José do Bonfim Gurjão São José do Sabugi Imaculada São José dos Cordeiros Ingá São Mamede Itabaiana São Sebastião de Lagoa de Roça Itaporanga São Sebastião do Umbuzeiro Itatuba Seridó Jericó Serra Branca Juarez Távora Serra Redonda Juazeirinho Solânea Junco do Seridó Soledade Juru Sousa Lagoa Sumé Lagoa Seca Tacima Lastro Taperoá Livramento Tavares Mãe d'Água Teixeira Manaíra Triunfo Massaranduba Uiraúna Mogeiro Umbuzeiro Montadas Várzea PERNAMBUCO ---------- Afogados da Ingazeira Águas Belas Afrânio Alagoinha Agrestina

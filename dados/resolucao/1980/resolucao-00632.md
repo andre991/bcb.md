@@ -1,0 +1,20 @@
+---
+id: "resolucao-632"
+tipo: "Resolução"
+numero: "632"
+titulo: "Resolução Nº 632"
+data_publicacao: "1980-08-27"
+orgao: "Banco Central do Brasil"
+ementa: "CAPITAL MINIMO PARA INSTALACAO DE BANCOS ESTRANGEIROS NO PAIS - 420.000 VEZES O MVR. ESTE VOTO SUBSTITUIU O CMN 217/80. VER VOTO BCB 308/80."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=632"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 632
+
+> **Ementa:** CAPITAL MINIMO PARA INSTALACAO DE BANCOS ESTRANGEIROS NO PAIS - 420.000 VEZES O MVR. ESTE VOTO SUBSTITUIU O CMN 217/80. VER VOTO BCB 308/80.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000632 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei nº 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista o disposto no art. 4º, inciso XIII, da referida Lei, R E S O L V E U: I - Estabelecer nível mínimo de capital inicial para os bancos estrangeiros que vierem a se instalar no País, em valor equivalente a 420.000 (quatrocentos e vinte mil) vezes o maior valor de referência de que trata a Lei nº 6.205, de 29.04.75. II - A disposição do item anterior não se aplica aos pedidos já formalizados e aos decorrentes de acordos diplomáticos. III - O Banco Central poderá baixar as normas complementares que se fizerem necessárias à execução do disposto nesta Resolução. IV - Esta Resolução entrará em vigor na data de sua publicação. Brasília-DF, 27 de agosto de 1980 Carlos Geraldo Langoni Presidente

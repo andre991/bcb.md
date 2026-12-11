@@ -1,0 +1,20 @@
+---
+id: "resolucao-616"
+tipo: "Resolução"
+numero: "616"
+titulo: "Resolução Nº 616"
+data_publicacao: "1980-05-08"
+orgao: "Banco Central do Brasil"
+ementa: "INCLUSAO DO FUNDO DE RECUPERACAO ECONOMICA DO ESPIRITO SANTO (FUNRES), (CRIADO PELO DECRETO-LEI 880, DE 18/09/69 E OPERADO PELO BANCO DE DESENVOLVIMENTO DO ESPIRITO SANTO S/A (BANDES), SOB A SUPERVISAO DO GRUPO EXECUTIVO ECONOMICO DO ESTADO DO ESPIRITO SANTO (GERES) NA SISTEMATICA INSTITUIDA PELA RESOLUCAO 381, DE 24/06/76."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=616"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 616
+
+> **Ementa:** INCLUSAO DO FUNDO DE RECUPERACAO ECONOMICA DO ESPIRITO SANTO (FUNRES), (CRIADO PELO DECRETO-LEI 880, DE 18/09/69 E OPERADO PELO BANCO DE DESENVOLVIMENTO DO ESPIRITO SANTO S/A (BANDES), SOB A SUPERVISAO DO GRUPO EXECUTIVO ECONOMICO DO ESTADO DO ESPIRITO SANTO (GERES) NA SISTEMATICA INSTITUIDA PELA RESOLUCAO 381, DE 24/06/76.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000616 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei nº 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada em 07.05.80, tendo em vista o disposto nos artigos 3º e 4º da Lei nº 6.385, de 07.12.76, bem como no parágrafo único do art. 17 do Decreto-lei nº 1.376, de 12.12.74, R E S O L V E U: I - Estender ao Fundo de Recuperação Econômica do Estado do Espírito Santo (FUNRES) - criado pelo Decreto-lei nº 880, de 18.09.69, e operado pelo Banco de Desenvolvimento do Espírito Santo S.A. (BANDES), sob a supervisão do Grupo Executivo Econômico do Estado do Espírito Santo (GERES) - a sistemática instituída pela Resolução nº 381, de 24.06.76, no sentido de disciplinar a conversão em ações, bem como a negociação das quotas de emissão daquele Fundo. II - O Banco Central poderá baixar as normas complementares que se fizerem necessárias à execução do disposto na presente Resolução. III - Esta Resolução entrará em vigor na data de sua publicação. Brasília-DF, 08 de maio de 1980 Carlos Geraldo Langoni Presidente

@@ -1,0 +1,20 @@
+---
+id: "resolucao-650"
+tipo: "Resolução"
+numero: "650"
+titulo: "Resolução Nº 650"
+data_publicacao: "1980-10-22"
+orgao: "Banco Central do Brasil"
+ementa: "FUNDO DE PARTICIPACAO DO PIS/PASEP - REMUNERACAO DOS AGENTES - (CAIXA ECONOMICA FEDERAL, BANCO DO BRASIL S/A, BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO)."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=650"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 650
+
+> **Ementa:** FUNDO DE PARTICIPACAO DO PIS/PASEP - REMUNERACAO DOS AGENTES - (CAIXA ECONOMICA FEDERAL, BANCO DO BRASIL S/A, BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO).
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000650 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei nº 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista o disposto no art. 2º da Lei Complementar nº 19, de 25.06.74, regulamentada pelo Decreto- lei nº 74.333, de 30.07.74, R E S O L V E U: Manter nos níveis atuais, para o período de 1º.07.80 até 30.06.81, as comissões e taxas de aplicação relativas à execução dos Programas de Integração Social - PIS e de Formação do Patrimônio do Servidor Público - PASEP, estabelecidas pelos itens III, IV, V, VI e VII da Resolução nº 298, de 30.07.74, modificados pela Resolução nº 343, de 1º.10.75. Brasília-DF, 22 de outubro de 1980 Carlos Geraldo Langoni Presidente
