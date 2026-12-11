@@ -1,0 +1,20 @@
+---
+id: "carta-circular-1721"
+tipo: "Carta Circular"
+numero: "1721"
+titulo: "Carta Circular Nº 1.721"
+data_publicacao: "1987-09-17"
+orgao: "Banco Central do Brasil"
+ementa: "ESCLARECE A QUESTAO DE RECONTRATACAO DE OPERACAO DE CREDITO, RELATIVAMENTE A PRINCIPAL E ENCARGOS, DISPONDO QUE AS RECONTRATACOES DA ESPECIE, NOS QUAIS NAO SE REALIZE A EFETIVA ENTREGA DE RECURSOS, DO TOMADOR PARA O CONCESSOR DO CREDITO, NAO CARACTERIZAM O PAGAMENTO DE QUE TRATA O MNI 4/4/14/16."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1721"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Carta Circular Nº 1.721
+
+> **Ementa:** ESCLARECE A QUESTAO DE RECONTRATACAO DE OPERACAO DE CREDITO, RELATIVAMENTE A PRINCIPAL E ENCARGOS, DISPONDO QUE AS RECONTRATACOES DA ESPECIE, NOS QUAIS NAO SE REALIZE A EFETIVA ENTREGA DE RECURSOS, DO TOMADOR PARA O CONCESSOR DO CREDITO, NAO CARACTERIZAM O PAGAMENTO DE QUE TRATA O MNI 4/4/14/16.
+
+> **Situação:** revogada
+
+_Texto não disponível na fonte._

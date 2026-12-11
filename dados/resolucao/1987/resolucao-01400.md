@@ -1,0 +1,20 @@
+---
+id: "resolucao-1400"
+tipo: "Resolução"
+numero: "1400"
+titulo: "Resolução Nº 1.400"
+data_publicacao: "1987-09-22"
+orgao: "Banco Central do Brasil"
+ementa: "CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - APERFEICOAMENTO DO DISPOSTO NAS RESOLUCOES 1010, DE 02/05/85 E 1389, DE 27/09/87 - LIBERACAO DAS SEGUINTES OPERACOES: A) REALIZACAO DE OPERACOES DO FINSOCIAL E AS REFERENTES AO PROGRAMA DE ESTRADAS VICINAIS, OPERADO PELO BNDES - BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL; B) OPERACOES PREVISTAS NO PROGRAMA DE APOIO FINANCEIRO A ESTADOS E MUNICIPIOS INSTITUIDO ATRAVES DO VOTO CMN 340/87 E C) REALIZACAO DE NOVAS OPERACOES COM A UNIAO, ESTADOS E MUNICIPIOS, DESDE QUE LIMITADOS AOS RETORNOS DAS PARCELAS DE PRINCIPAL (ATUALIZADOS PELOS INDICES DE ATUALIZACAO DAS OTNS), RECEBIDAS DAS ADMINISTRACOES DIRETAS DA UNIAO, DOS ESTADOS E DOS MUNICIPIOS A PARTIR DE 01/08/87."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1400"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 1.400
+
+> **Ementa:** CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - APERFEICOAMENTO DO DISPOSTO NAS RESOLUCOES 1010, DE 02/05/85 E 1389, DE 27/09/87 - LIBERACAO DAS SEGUINTES OPERACOES: A) REALIZACAO DE OPERACOES DO FINSOCIAL E AS REFERENTES AO PROGRAMA DE ESTRADAS VICINAIS, OPERADO PELO BNDES - BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL; B) OPERACOES PREVISTAS NO PROGRAMA DE APOIO FINANCEIRO A ESTADOS E MUNICIPIOS INSTITUIDO ATRAVES DO VOTO CMN 340/87 E C) REALIZACAO DE NOVAS OPERACOES COM A UNIAO, ESTADOS E MUNICIPIOS, DESDE QUE LIMITADOS AOS RETORNOS DAS PARCELAS DE PRINCIPAL (ATUALIZADOS PELOS INDICES DE ATUALIZACAO DAS OTNS), RECEBIDAS DAS ADMINISTRACOES DIRETAS DA UNIAO, DOS ESTADOS E DOS MUNICIPIOS A PARTIR DE 01/08/87.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 001400 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9. da Lei n. 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista o disposto no art. 4., inciso XXII, da mencionada Lei, R E S O L V E U: I - Alterar o item XII da Resolução n. 1.389, de 27.08.87, que passa a vigorar com a seguinte redação: "XII - As operações realizadas diretamente, ou por intermédio de agentes financeiros, pela Caixa Econômica Federal, pelo Banco Nacional de Desenvolvimento Econômico e Social - BNDES e suas subsidiárias, com as empresas estatais federais, com os governos federal, estadual e municipal e suas entidades da administração direta e indireta, desde que observado o item III, alíneas "c", "d", "e", "f" e "g", da Resolução n. 1.010, de 02.05.85, com a nova redação que lhe foi dada pela Resolução n. 1.399, desta data, será dispensado tratamento excepcional, não se sujeitando, portanto, ao contingenciamento de que trata a presente Resolução. Parágrafo único. Não se sujeitarão ao contingenciamento de que trata a presente Resolução as operações realizadas pelo Banco do Brasil S.A. em conformidade com o item III-f da Resolução n. 1.010.". II - O Banco Central poderá adotar as medidas julgadas necessárias à execução desta Resolução. III - Esta Resolução entrará em vigor na data de sua publicação. Brasília-DF, 22 de setembro de 1987 Fernando Milliet de Oliveira Presidente

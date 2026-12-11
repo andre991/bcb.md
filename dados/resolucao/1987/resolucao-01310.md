@@ -1,0 +1,20 @@
+---
+id: "resolucao-1310"
+tipo: "Resolução"
+numero: "1310"
+titulo: "Resolução Nº 1.310"
+data_publicacao: "1987-04-24"
+orgao: "Banco Central do Brasil"
+ementa: "SISTEMA FINANCEIRO DA HABITACAO - IMOVEIS USADOS - IMOVEIS COM MAIS DE 180 DIAS DE HABITE-SE - VALOR MAXIMO DE FINANCIAMENTO - PRAZO MAXIMO DE FINANCIAMENTO - COMPROMETIMENTO DE RENDA. PROPOE QUE SEJAM BAIXADOS NORMATIVOS DISCIPLINANDO AS CONDICOES DE FINANCIAMENTO PARA A COMERCIALIZACAO DE IMOVEIS, ESTABELECIDAS PARA O SISTEMA FINANCEIRO DA HABITACAO (SFH)."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1310"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 1.310
+
+> **Ementa:** SISTEMA FINANCEIRO DA HABITACAO - IMOVEIS USADOS - IMOVEIS COM MAIS DE 180 DIAS DE HABITE-SE - VALOR MAXIMO DE FINANCIAMENTO - PRAZO MAXIMO DE FINANCIAMENTO - COMPROMETIMENTO DE RENDA. PROPOE QUE SEJAM BAIXADOS NORMATIVOS DISCIPLINANDO AS CONDICOES DE FINANCIAMENTO PARA A COMERCIALIZACAO DE IMOVEIS, ESTABELECIDAS PARA O SISTEMA FINANCEIRO DA HABITACAO (SFH).
+
+> **Situação:** revogada
+
+RESOLUCAO N. 001310 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9. da Lei n. 4.595, de 31.12.64, torna público que o Presidente do CONSELHO MONETÁRIO NACIONAL, por ato de 24.04.87, com base no art. 1., Parágrafo 2., do Decreto n. 83.323, de 11.04.79, com a redação que lhe foi dada pelo art. 1. do Decreto n. 85.776, de 26.02.81, "ad referendum" daquele Conselho, tendo em vista o disposto no art. 7. do Decreto-lei n. 2.291, de 21.11.86, R E S O L V E U: I - Estabelecer que a concessão de financiamento para comercialização de imóveis a mutuários finais, nas condições estabelecidas para o Sistema Financeiro da Habitação (SFH), pode abranger unidades habitacionais com as seguintes características: a) com até 180 (cento e oitenta) dias de "habite-se"; b) com mais de 180 (cento e oitenta) dias de "habite-se", que não tenham sido objeto de ocupação ou de negociação; c) imóveis usados. II - Os financiamentos para aquisição de imóveis usados ficam limitados a montante equivalente a 25% (vinte e cinco por cento) dos recursos que, obrigatoriamente, o agente financeiro deve destinar a aplicações do Sistema Financeiro da Habitação (SFH). III - Na alienação de imóveis financiados nas condições do Sistema Financeiro da Habitação (SFH), os agentes poderão enquadrar no referido Sistema o contrato celebrado com o novo mutuário, na forma que vier a ser disciplinada pelo Banco Central. IV - O Banco Central fica autorizado a adotar as medidas necessárias à execução do disposto nesta Resolução e a disciplinar as operações de financiamento do SFH, inclusive no que diz respeito aos seguintes aspectos: a) valor máximo por unidade habitacional; b) prazo máximo de financiamento; c) comprometimento máximo da renda familiar bruta; d) regime de amortização empregado. V - Esta Resolução entrará em vigor na data de sua publicação. Brasília-DF, 24 de abril de 1987 Francisco Roberto André Gros Presidente

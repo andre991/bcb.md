@@ -1,0 +1,20 @@
+---
+id: "circular-1252"
+tipo: "Circular"
+numero: "1252"
+titulo: "Circular Nº 1.252"
+data_publicacao: "1987-11-12"
+orgao: "Banco Central do Brasil"
+ementa: "PROGRAMA NACIONAL DE ASSISTENCIA A AGROINDUSTRIA (PRONAGRI) - FIXACAO DA TAXA DE JUROS PARA FINANCIAMENTOS REALIZADOS A PARTIR DE 01/09/87 - ESTABELECE, CONFORME PREVISTO NA NOVA REDACAO DO PARAGRAFO 7 DO ACORDO DE PROJETO, FICA EXPRESSAMENTE ESTABELECIDO QUE OS ENCARGOS DOS EMPRESTIMOS REALIZADOS NO PERIODODE 01/09 A 31/12/87 NAO EXCEDERAO A 14% AA DURANTE TODO O CURSO DA OPERACAO - PARA OS EMPRESTIMOS FORMALIZADOS A PARTIR DE 01/01/88, SERAO FIXADAS NOVAS TAXAS, INCLUSIVE PARA O TETO, LEVANDO EM CONTA OS AJUSTES A SEREM PROCESSADOS SEMESTRALMENTE NA TAXA DE JUROS."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1252"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Circular Nº 1.252
+
+> **Ementa:** PROGRAMA NACIONAL DE ASSISTENCIA A AGROINDUSTRIA (PRONAGRI) - FIXACAO DA TAXA DE JUROS PARA FINANCIAMENTOS REALIZADOS A PARTIR DE 01/09/87 - ESTABELECE, CONFORME PREVISTO NA NOVA REDACAO DO PARAGRAFO 7 DO ACORDO DE PROJETO, FICA EXPRESSAMENTE ESTABELECIDO QUE OS ENCARGOS DOS EMPRESTIMOS REALIZADOS NO PERIODODE 01/09 A 31/12/87 NAO EXCEDERAO A 14% AA DURANTE TODO O CURSO DA OPERACAO - PARA OS EMPRESTIMOS FORMALIZADOS A PARTIR DE 01/01/88, SERAO FIXADAS NOVAS TAXAS, INCLUSIVE PARA O TETO, LEVANDO EM CONTA OS AJUSTES A SEREM PROCESSADOS SEMESTRALMENTE NA TAXA DE JUROS.
+
+> **Situação:** revogada
+
+CIRCULAR N. 001252 ------------------ Às Instituições Financeiras e demais Entidades Autorizadas a Funcionar pelo Banco Central do Brasil Comunicamos que para os financiamentos do Programa Nacional de Assistência à Agroindústria (PRONAGRI), formalizados no período de 01.09 a 31.12.87, os juros a serem cobrados pelo Banco Central do Brasil no mesmo período serão calculados à taxa de 8,26% ao ano. 2. A remuneração do agente financeiro deverá ser agregada à taxa acima, observados os critérios indicados no item 3 do Documento n. 14 do MCA 16. 3. Outrossim, informamos que a nova sistemática de apuração da taxa de juros do PRONAGRI, em vigor a partir de 01.09.87, fundamenta-se no custo do empréstimo externo junto ao Banco Mundial, incorporando ainda as seguintes condições: a) a taxa de juros incidente nos empréstimos realizados no período de 01.09 a 31.12.87 será repactuada semestralmente a partir de 01.01.88 e não excederá, durante todo o curso das operações, ao teto de 14% ao ano, aí incluída a remuneração do agente financeiro; b) para os empréstimos formalizados a partir de 01.01.88, a taxa de juros será a mesma a ser determinada para as operações de que trata a alínea "a" supra, exceto quanto ao teto, que será fixado em função do comportamento da nova taxa de juros; c) a atualização monetária será igual ao índice de variação do valor das Obrigações do Tesouro Nacional (OTN). Brasília-DF, 12 de novembro de 1987 Hélio Ribeiro de Oliveira Diretor
