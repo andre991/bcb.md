@@ -1,0 +1,20 @@
+---
+id: "resolucao-989"
+tipo: "Resolução"
+numero: "989"
+titulo: "Resolução Nº 989"
+data_publicacao: "1984-12-13"
+orgao: "Banco Central do Brasil"
+ementa: "CREDITO RURAL E AGROINDUSTRIAL - REVISAO DOS ENCARGOS E SANCOES APLICAVEIS EM CASOS DE INADIMPLEMENTO DE OBRIGACOES DE CREDITO RURAL E AGROINDUSTRIAL, DE MUTUARIOS E AGENTES FINANCEIROS."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=989"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 989
+
+> **Ementa:** CREDITO RURAL E AGROINDUSTRIAL - REVISAO DOS ENCARGOS E SANCOES APLICAVEIS EM CASOS DE INADIMPLEMENTO DE OBRIGACOES DE CREDITO RURAL E AGROINDUSTRIAL, DE MUTUARIOS E AGENTES FINANCEIROS.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000989 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9. da Lei n. 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista as disposições dos arts. 4., incisos VI e XVII, da citada Lei, e 5. da Lei n. 4.829, de 05.11.65, R E S O L V E U: I - Em casos de inadimplemento de obrigações previstas no Manual do Crédito Rural, no Manual do Crédito Agroindustrial ou em normas especiais, os mutuários e os agentes financeiros ficarão sujeitos ao pagamento de juros de 24% (vinte e quatro por cento) ao ano e correção monetária equivalente à variação das Obrigações Reajustáveis do Tesouro Nacional (ORTN), sem prejuízo das demais sanções regulamentares. II - O Banco Central poderá adotar as medidas julgadas necessárias à execução desta Resolução. III - Esta Resolução entrará em vigor na data de sua publicação, ficando revogado o item VI da Resolução n. 783, de 16.12.82. Brasília-DF, 13 de dezembro de 1984 Affonso Celso Pastore Presidente

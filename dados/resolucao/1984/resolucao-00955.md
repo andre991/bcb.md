@@ -1,0 +1,20 @@
+---
+id: "resolucao-955"
+tipo: "Resolução"
+numero: "955"
+titulo: "Resolução Nº 955"
+data_publicacao: "1984-09-12"
+orgao: "Banco Central do Brasil"
+ementa: "DEPOSITOS EM MOEDA ESTRANGEIRA - SOB AS RESOLUCOES 432, DE 23/06/77, 595, DE 16/01/80 E CIRCULAR 230, DE 29/08/74 - ESQUEMA DE LIBERACOES - ALTERACAO DE NORMAS."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=955"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 955
+
+> **Ementa:** DEPOSITOS EM MOEDA ESTRANGEIRA - SOB AS RESOLUCOES 432, DE 23/06/77, 595, DE 16/01/80 E CIRCULAR 230, DE 29/08/74 - ESQUEMA DE LIBERACOES - ALTERACAO DE NORMAS.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000955 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9. da Lei n. 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista o disposto no art. 4., incisos V e XXXI, da mencionada Lei, R E S O L V E U: I - A liberação dos depósitos em moeda estrangeira já constituídos, ou que venham a ser efetivados, sob a Resolução n. 432, de 23.06.77, somente poderá ocorrer nas datas de vencimento das parcelas de principal, juros e comissões, previstas no respectivo Certificado de Registro, emitido pelo Banco Central, correspondente à operação que dá origem ao depósito. II - Excetuam-se do disposto no item anterior: a) os depósitos cuja liberação antecipada se vincule à simultânea conversão dos respectivos empréstimos em investimentos diretos de capital; b) os casos especiais de depósitos constituídos mediante aprovação do Banco Central em que lhe tenham sido previamente submetidas as condições de levantamento. III - A liberação dos depósitos já efetivados de acordo com o item II.b rege-se pelas condições estabelecidas, em cada caso, pelo Banco Central. IV - O Banco Central poderá adotar as medidas julgadas necessárias à execução desta Resolução. V - Esta Resolução entrará em vigor na data de sua publicação. Brasília-DF, 12 de setembro de 1984 Affonso Celso Pastore Presidente
