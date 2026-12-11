@@ -1,0 +1,20 @@
+---
+id: "carta-circular-363"
+tipo: "Carta Circular"
+numero: "363"
+titulo: "Carta Circular Nº 363"
+data_publicacao: "1979-11-01"
+orgao: "Banco Central do Brasil"
+ementa: "DISPENSA A REMESSA AO BCB, DOS DOCUMENTOS QUE ESPECIFICA, QUANDO DA INSTRUCAO DE PROCESSOS RELATIVOS A ELEICAO/REELEICAO OU NOMEACAO DE ADMINISTRADORES E DE COMPONENTES DE ORGAOS ESTATUTARIOS E A RENOVACAO DE INFORMES CADASTRAIS, DAS INSTITUICOES FINANCEIRAS QUE MENCIONA."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=363"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Carta Circular Nº 363
+
+> **Ementa:** DISPENSA A REMESSA AO BCB, DOS DOCUMENTOS QUE ESPECIFICA, QUANDO DA INSTRUCAO DE PROCESSOS RELATIVOS A ELEICAO/REELEICAO OU NOMEACAO DE ADMINISTRADORES E DE COMPONENTES DE ORGAOS ESTATUTARIOS E A RENOVACAO DE INFORMES CADASTRAIS, DAS INSTITUICOES FINANCEIRAS QUE MENCIONA.
+
+> **Situação:** revogada
+
+_Texto não disponível na fonte._
