@@ -1,0 +1,22 @@
+---
+id: "comunicado-30895"
+tipo: "Comunicado"
+numero: "30895"
+titulo: "Comunicado N° 30.895"
+data_publicacao: "2017-06-23"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 22 de junho de 2017."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30895"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 30.895
+
+> **Ementa:** Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 22 de junho de 2017.
+
+De acordo com o que determina a Resolução n. 3.354, de 31.3.2006, comunicamos que a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao período de 22.6.2017 a 22.7.2017 são, respectivamente: 0,7709% (sete mil, setecentos e nove décimos de milésimo por cento), 1,0068 (um inteiro e sessenta e oito décimos de milésimo) e 0,0903% (novecentos e três décimos de milésimo por cento).
+
+Tulio José Lenti Maciel
+
+Chefe do Departamento Econômico

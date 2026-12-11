@@ -1,0 +1,18 @@
+---
+id: "comunicado-30899"
+tipo: "Comunicado"
+numero: "30899"
+titulo: "Comunicado N° 30.899"
+data_publicacao: "2017-06-23"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Pan S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30899"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 30.899
+
+> **Ementa:** Divulga Declaração de Propósito de responsabilidade do Banco Pan S.A.
+
+Divulgamos, abaixo, inteiro teor da Declaração de Propósito publicada nos jornais Valor Econômico e Estado do Rio de Janeiro, nos dias 20 e 21 de junho de 2017. **"**DECLARAÇÃO DE PROPÓSITO FABIO SOARES DE MIRANDA CARVALHO, RG nº 112619242 IFP/RJ e CPF/MF 037.361.977-48, DECLARA, nos termos do art. 6º do Regulamento Anexo II à Resolução nº 4.122, de 2 de agosto de 2012, sua intenção de exercer cargos de administração no Banco Pan S.A. ESCLARECE que eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da divulgação, por aquela Autarquia, de comunicado público acerca desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro – Deorf Gerência Técnica no Rio de Janeiro – GTRJA Avenida Presidente Vargas, 730, 19º andar Centro Rio de Janeiro – RJ CEP: 20071-900**" _  _**Adalberto Gomes da Rocha Chefe do Departamento de Organização do Sistema Financeiro.

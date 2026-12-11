@@ -1,0 +1,79 @@
+---
+id: "circular-3840"
+tipo: "Circular"
+numero: "3840"
+titulo: "Circular N° 3.840"
+data_publicacao: "2017-07-18"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a amostra de que trata o art. 1º da Resolução nº 3.354, de 31 de março de 2006, para fins de cálculo da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR)."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3840"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Circular N° 3.840
+
+> **Ementa:** Divulga a amostra de que trata o art. 1º da Resolução nº 3.354, de 31 de março de 2006, para fins de cálculo da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR).
+
+> **Situação:** revogada
+
+A Diretoria Colegiada do Banco Central do Brasil, em sessão realizada em 18 de julho de 2017, com fundamento no art. 1º da Resolução nº 3.354, de 31 de março de 2006,
+
+R E S O L V E :
+
+Art. 1º A amostra de que trata o art. 1º da Resolução nº 3.354, de 31 de março de 2006, para fins de cálculo da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR), passa a ser constituída pelas seguintes instituições financeiras:
+
+| Ordem | CNPJ | Nome |
+|---|---|---|
+| 1 | 00.360.305 | CAIXA ECONOMICA FEDERAL |
+| 2 | 33.479.023 | BCO CITIBANK S.A. |
+|  | 33.042.953 | CITIBANK N.A. |
+| 3 | 00.000.000 | BCO DO BRASIL S.A. |
+|  | 24.933.830 | BB-BANCO DE INVESTIMENTO S.A. |
+| 4 | 60.746.948 | BCO BRADESCO S.A. |
+|  | 33.147.315 | BANCO BRADESCO BERJ S.A. |
+|  | 04.184.779 | BANCO BRADESCARD S.A. |
+|  | 07.207.996 | BCO BRADESCO FINANCIAMENTOS S.A. |
+|  | 33.870.163 | BANCO ALVORADA S.A. |
+|  | 33.485.541 | BCO BOAVISTA INTERATLANTICO S.A. |
+|  | 06.271.464 | BANCO BRADESCO BBI S.A. |
+|  | 59.438.325 | BCO BRADESCO CARTÕES S.A. |
+|  | 01.701.201 | KIRTON BANK S.A. - BANCO MÚLTIPLO |
+|  | 33.254.319 | BANCO LOSANGO S.A. - BANCO MÚLTIPLO |
+| 5 | 60.872.504 | ITAÚ UNIBANCO HOLDING S.A. |
+|  | 03.012.230 | HIPERCARD BANCO MÚLTIPLO S.A. |
+|  | 17.192.451 | BCO ITAUCARD S.A. |
+|  | 17.298.092 | BCO ITAU BBA S.A. |
+|  | 33.885.724 | BANCO ITAÚ CONSIGNADO S.A. |
+|  | 49.925.225 | BCO ITAU LEASING S.A. |
+|  | 60.394.079 | BCO ITAUBANK S.A. |
+|  | 60.701.190 | ITAÚ UNIBANCO S.A. |
+|  | 61.182.408 | BCO INVESTCRED UNIBANCO S. A. |
+|  | 61.190.658 | BANCO ITAÚ VEÍCULOS S.A. |
+| 6 | 90.400.888 | BCO SANTANDER (BRASIL) S.A. |
+|  | 10.866.788 | BCO BANDEPE S.A. |
+|  | 71.371.686 | BANCO OLÉ BONSUCESSO CONSIGNADO S.A. |
+|  | 62.307.848 | BANCO RCI BRASIL S.A. |
+|  | 03.502.961 | BANCO PSA FINANCE BRASIL S.A. |
+| 7 | 04.902.979 | BCO DA AMAZONIA S.A. |
+| 8 | 92.702.067 | BCO DO EST. DO RS S.A. |
+| 9 | 60.498.557 | BCO DE TOKYO - MITSUBISHI UFJ BRASIL S/A |
+| 10 | 58.160.789 | BCO SAFRA S.A. |
+|  | 03.017.677 | BCO J. SAFRA S.A. |
+| 11 | 13.009.717 | BANCO DO ESTADO DE SERGIPE S.A. |
+| 12 | 17.184.037 | BCO MERCANTIL DO BRASIL S.A. |
+|  | 34.169.557 | BCO MERCANTIL DE INVESTIMENTOS S.A. |
+| 13 | 07.237.373 | BCO DO NORDESTE DO BRASIL S.A. |
+| 14 | 60.518.222 | BCO SUMITOMO MITSUI BRASILEIRO S.A. |
+| 15 | 07.450.604 | BCO CCB BRASIL S.A. |
+| 16 | 04.913.711 | BCO DO EST. DO PARÁ S.A. |
+| 17 | 33.132.044 | BANCO CEDULA S.A. |
+| 18 | 00.000.208 | BRB - BCO DE BRASILIA S.A. |
+| 19 | 92.874.270 | BCO A.J. RENNER S.A. |
+| 20 | 00.416.968 | BANCO INTERMEDIUM S/A |
+
+Art. 2º O disposto nesta Circular vigerá de 1º de agosto de 2017 a 31 de janeiro de 2018.
+
+Art. 3º Fica revogada, a partir de 1º de agosto de 2017, a Circular nº 3.821, de 20 de janeiro de 2017.
+
+Carlos Viana de Carvalho Diretor de Política Econômica

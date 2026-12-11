@@ -1,0 +1,22 @@
+---
+id: "comunicado-30334"
+tipo: "Comunicado"
+numero: "30334"
+titulo: "Comunicado N° 30.334"
+data_publicacao: "2017-01-19"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de janeiro de 2017."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30334"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 30.334
+
+> **Ementa:** Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de janeiro de 2017.
+
+De acordo com o que determina a Resolução n. 3.354, de 31.3.2006, comunicamos que a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao período de 18.1.2017 a 18.2.2017 são, respectivamente: 1,0106% (um inteiro e cento e seis décimos de milésimo por cento), 1,0082 (um inteiro e oitenta e dois décimos de milésimo) e 0,1890% (um mil, oitocentos e noventa décimos de milésimo por cento).
+
+Fernando Alberto G Sampaio C Rocha
+
+Chefe do Departamento Econômico, em exercício

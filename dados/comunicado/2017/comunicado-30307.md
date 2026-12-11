@@ -1,0 +1,18 @@
+---
+id: "comunicado-30307"
+tipo: "Comunicado"
+numero: "30307"
+titulo: "Comunicado N° 30.307"
+data_publicacao: "2017-01-06"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de responsabilidade do Banestes S.A. Banco do Estado do Espírito Santo."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30307"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 30.307
+
+> **Ementa:** Divulga Declaração de Propósito de responsabilidade do Banestes S.A. Banco do Estado do Espírito Santo.
+
+Divulgamos, abaixo, inteiro teor da Declaração de Propósito publicada no jornal A Gazeta, nos dias 2 e 3 de Janeiro de 2017. **"**DECLARAÇÃO DE PROPÓSITO Michel Neves Sarkis, CPF n.º 950.392.367-00, DECLARA, nos termos do art. 6º do Regulamento Anexo II à Resolução nº 4.122, de 2 de agosto de 2012, sua intenção de exercer cargos de administração no Banestes S.A. – Banco do Estado do Espírito Santo. ESCLARECE que eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da divulgação, por aquela Autarquia, de comunicado público acerca desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro - Deorf Gerência-Técnica no Rio de Janeiro - GTRJA Av. Presidente Vargas, 730, 19º andar, Centro 20071-900 – RIO DE JANEIRO - RJ**" _  _**Adalberto Gomes da Rocha Chefe do Departamento de Organização do Sistema Financeiro.
