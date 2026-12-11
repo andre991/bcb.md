@@ -1,0 +1,18 @@
+---
+id: "comunicado-3138"
+tipo: "Comunicado"
+numero: "3138"
+titulo: "COMUNICADO N. 003138"
+data_publicacao: "1993-01-05"
+orgao: "Banco Central do Brasil"
+ementa: "FIXA A TRD PARA OS DIAS 06 E 07 DE JA- NEIRO DE 1993."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3138"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 003138
+
+> **Ementa:** FIXA A TRD PARA OS DIAS 06 E 07 DE JA- NEIRO DE 1993.
+
+COMUNICADO N. 003138 -------------------- FIXA A TRD PARA OS DIAS 06 E 07 DE JA- NEIRO DE 1993. COM BASE NO QUE DISPOE O ART. 1., PARAGRAFO 1., DA LEI N. 8.177, DE 01.03.91, COMUNICAMOS QUE A TAXA REFERENCIAL DIA- RIA - TRD PARA OS DIAS 06 E 07 DE JANEIRO DE 1993 E 1,162261% (UM VIRGULA UM SEIS DOIS DOIS SEIS UM POR CENTO) AO DIA. BRASILIA (DF), 05 DE JANEIRO DE 1993 GUSTAVO JORGE LABOISSIERE LOYOLA PRESIDENTE

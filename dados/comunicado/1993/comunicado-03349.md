@@ -1,0 +1,18 @@
+---
+id: "comunicado-3349"
+tipo: "Comunicado"
+numero: "3349"
+titulo: "COMUNICADO N. 003349"
+data_publicacao: "1993-06-03"
+orgao: "Banco Central do Brasil"
+ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATI- VA AO DIA 01 DE JUNHO DE 1993."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3349"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 003349
+
+> **Ementa:** DIVULGA A TAXA REFERENCIAL - TR RELATI- VA AO DIA 01 DE JUNHO DE 1993.
+
+COMUNICADO N. 003349 -------------------- DIVULGA A TAXA REFERENCIAL - TR RELATI- VA AO DIA 01 DE JUNHO DE 1993. COM BASE NO QUE DETERMINA O DISPOSTO NO ART. 1. DA LEI N. 8.660, DE 28.05.93, E DE ACORDO COM A RESOLUCAO N. 1.979, DE 30.04.93, COMUNICAMOS QUE A TAXA REFERENCIAL - TR RELATIVA AO DIA 01 DE JUNHO DE 1993 E 30,08% (TRINTA INTEIROS E OITO CENTESIMOS POR CENTO) AO MES. BRASILIA (DF), 03 DE JUNHO DE 1993 CLAUDIO NESS MAUCH FRANCISCO AMADEU PIRES FELIX DIRETOR DIRETOR
