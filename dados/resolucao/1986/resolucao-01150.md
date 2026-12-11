@@ -1,0 +1,20 @@
+---
+id: "resolucao-1150"
+tipo: "Resolução"
+numero: "1150"
+titulo: "Resolução Nº 1.150"
+data_publicacao: "1986-07-18"
+orgao: "Banco Central do Brasil"
+ementa: "PROGRAMA DE APOIO FINANCEIRO AOS TRABALHADORES AUTONOMOS (CABELELEIRO, CARPINTEIRO, CHAVEIRO, COSTUREIRA, ELETRICISTA, ENCANADOR, ENGRAXATE, ESTOFADOR, JARDINEIRO, MANICURE, MARCENEIRO, PEDREIRO, PINTOR, REPARADOR DE ELETRODOMESTICOS, SAPATEIRO E OUTROS) - CONVENIO CELEBRADO ENTRE A CAIXA ECONOMICA FEDERAL E O MINISTERIO DO TRABALHO, VISANDO BENEFICIAR PRESTADORES DE PEQUENOS SERVICOS, ENGAJADOS NO SETOR INFORMAL DA ECONOMIA - PROPOE EXCECAO AOS PRAZOS E AS TAXAS DE FINANCIAMENTO - PROPOE A DILATACAO DO PRAZO ATE 24 MESES COM TAXA DE 1,2% AM NOS FINANCIAMENTOS CONCEDIDOS A PESSOAS FISICAS PARA AQUISICAO DE EQUIPAMENTOS DE TRABALHO."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1150"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 1.150
+
+> **Ementa:** PROGRAMA DE APOIO FINANCEIRO AOS TRABALHADORES AUTONOMOS (CABELELEIRO, CARPINTEIRO, CHAVEIRO, COSTUREIRA, ELETRICISTA, ENCANADOR, ENGRAXATE, ESTOFADOR, JARDINEIRO, MANICURE, MARCENEIRO, PEDREIRO, PINTOR, REPARADOR DE ELETRODOMESTICOS, SAPATEIRO E OUTROS) - CONVENIO CELEBRADO ENTRE A CAIXA ECONOMICA FEDERAL E O MINISTERIO DO TRABALHO, VISANDO BENEFICIAR PRESTADORES DE PEQUENOS SERVICOS, ENGAJADOS NO SETOR INFORMAL DA ECONOMIA - PROPOE EXCECAO AOS PRAZOS E AS TAXAS DE FINANCIAMENTO - PROPOE A DILATACAO DO PRAZO ATE 24 MESES COM TAXA DE 1,2% AM NOS FINANCIAMENTOS CONCEDIDOS A PESSOAS FISICAS PARA AQUISICAO DE EQUIPAMENTOS DE TRABALHO.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 001150 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9. da Lei n. 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada em 26.06.86, tendo em vista o disposto no art. 4., inciso VI, da referida Lei, R E S O L V E U: I - Fixar em 24 (vinte e quatro) meses o prazo máximo para os financiamentos concedidos pela Caixa Econômica Federal a pessoas físicas, para aquisição de equipamentos de trabalho, de acordo com o Programa de Apoio Financeiro aos Trabalhadores Autônomos, coordenado pelo Ministério do Trabalho. II - Esta Resolução entrará em vigor na data de sua publicação, produzindo seus efeitos a partir de 26.06.86. Brasília-DF, 18 de julho de 1986 Fernão Carlos Botelho Bracher Presidente

@@ -1,0 +1,20 @@
+---
+id: "resolucao-1113"
+tipo: "Resolução"
+numero: "1113"
+titulo: "Resolução Nº 1.113"
+data_publicacao: "1986-03-19"
+orgao: "Banco Central do Brasil"
+ementa: "BANCOS DE INVESTIMENTO - SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO (SCFI) - OPERACOES ATIVAS - REDUCAO PARA 60 DIAS DO PRAZO MINIMO DOS BANCOS DE INVESTIMENTO E PARA AS OPERACOES DE FINANCIAMENTO DE CAPITAL DE GIRO POR PARTE DAS SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO, RESPEITADO O LIMITE DE QUE TRATA A ALINEA \"B\" DO ITEM I DA RESOLUCAO 1092, DE 20/02/86."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1113"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 1.113
+
+> **Ementa:** BANCOS DE INVESTIMENTO - SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO (SCFI) - OPERACOES ATIVAS - REDUCAO PARA 60 DIAS DO PRAZO MINIMO DOS BANCOS DE INVESTIMENTO E PARA AS OPERACOES DE FINANCIAMENTO DE CAPITAL DE GIRO POR PARTE DAS SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO, RESPEITADO O LIMITE DE QUE TRATA A ALINEA "B" DO ITEM I DA RESOLUCAO 1092, DE 20/02/86.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 001113 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9. da Lei n. 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista o disposto no art. 4., inciso VI, da referida Lei, e nos arts. 2., inciso V, 14, inciso II e 29 da Lei n. 4.728, de 14.07.65, R E S O L V E U: I - Reduzir para 60 (sessenta) dias o prazo mínimo das operações ativas dos bancos de investimento. II - Estabelecer em 60 (sessenta) dias o prazo mínimo de que trata a alínea "b" do item I da Resolução n. 1.092, de 20.02.86, relativo às operações de financiamento de capital de giro por parte das sociedades de crédito, financiamento e investimento. III - O Banco Central poderá alterar os prazos estabelecidos nos itens I e II, bem como adotar as medidas julgadas necessárias à execução desta Resolução. IV - Esta Resolução entrará em vigor na data de sua publicação, ficando revogada a Resolução n. 912, de 05.04.84. Brasília-DF, 19 de março de 1986 Fernão Carlos Botelho Bracher Presidente

@@ -1,0 +1,20 @@
+---
+id: "resolucao-1225"
+tipo: "Resolução"
+numero: "1225"
+titulo: "Resolução Nº 1.225"
+data_publicacao: "1986-12-01"
+orgao: "Banco Central do Brasil"
+ementa: "DEPOSITOS A PRAZO E LETRAS DE CAMBIO - FACULTA AOS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E BANCOS DE DESENVOLVIMENTO O RECEBIMENTO DE DEPOSITOS A PRAZO FIXO, COM OU SEM EMISSAO DE CERTIFICADO, COM PRAZO MINIMO DE 90 DIAS, CUJA REMUNERACAO SERA VINCULADA AO RENDIMENTO NOMINAL DAS LETRAS DO BANCO CENTRAL DO BRASIL (LBC) NO PERIODO, ACRESCIDO DE JUROS A TAXA LIVREMENTE PACTUADAS. AS LETRAS DE CAMBIO DE ACEITE DE SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO PODERAO, TAMBEM, SER EMITIDAS NAS MESMAS CONDICOES."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1225"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 1.225
+
+> **Ementa:** DEPOSITOS A PRAZO E LETRAS DE CAMBIO - FACULTA AOS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E BANCOS DE DESENVOLVIMENTO O RECEBIMENTO DE DEPOSITOS A PRAZO FIXO, COM OU SEM EMISSAO DE CERTIFICADO, COM PRAZO MINIMO DE 90 DIAS, CUJA REMUNERACAO SERA VINCULADA AO RENDIMENTO NOMINAL DAS LETRAS DO BANCO CENTRAL DO BRASIL (LBC) NO PERIODO, ACRESCIDO DE JUROS A TAXA LIVREMENTE PACTUADAS. AS LETRAS DE CAMBIO DE ACEITE DE SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO PODERAO, TAMBEM, SER EMITIDAS NAS MESMAS CONDICOES.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 001225 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9. da Lei n. 4.595, de 31.12.64, torna público que o Presidente do CONSELHO MONETÁRIO NACIONAL, por ato de 01.12.86, com base no art. 1., Parágrafo 2., do Decreto n. 83.323, de 11.04.79, com a redação que lhe foi dada pelo art. 1. do Decreto n. 85.776, de 26.02.81, "ad referendum" daquele Conselho, e tendo em vista o disposto no art. 4., inciso XXXII, da referida Lei, com a redação dada pelo art. 3. do Decreto-lei n. 2.290, de 21.11.86, e no art. 2., Parágrafo 1., do citado Decreto-lei, R E S O L V E U: I - Facultar aos bancos comerciais, bancos de investimento e bancos de desenvolvimento o recebimento de depósitos a prazo fixo, com ou sem emissão de certificado, com prazo mínimo de 90 (noventa) dias, remunerados com o rendimento nominal das Letras do Banco Central do Brasil (LBC) no período, acrescido de juros a taxas livremente pactuadas. II - As letras de câmbio de aceite de sociedades de crédito, financiamento e investimento poderão, também, ser emitidas nas condições fixadas no item anterior. III - O Banco Central poderá adotar as medidas julgadas necessárias à execução desta Resolução, inclusive alterar o prazo mínimo fixado no item I. IV - Esta Resolução entrará em vigor na data de sua publicação. Brasília-DF, 1. de dezembro de 1986 Fernão Carlos Botelho Bracher Presidente

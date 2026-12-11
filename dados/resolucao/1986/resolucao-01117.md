@@ -1,0 +1,20 @@
+---
+id: "resolucao-1117"
+tipo: "Resolução"
+numero: "1117"
+titulo: "Resolução Nº 1.117"
+data_publicacao: "1986-03-19"
+orgao: "Banco Central do Brasil"
+ementa: "RECOLHIMENTO COMPULSORIO - ENCAIXE OBRIGATORIO - SUSPENSAO TEMPORARIA DE OBRIGATORIEDADE DE APLICACAO EM AREA INCENTIVADA - BANCOS COMERCIAIS E CAIXAS ECONOMICAS QUE NAO EFETUAREM APLICACOES EM NIVEIS MINIMOS, POR UNIDADE DA FEDERACAO CONSIDERADA COM AREA INCENTIVADA, PODERAO FAZER JUS AS TAXAS DIFERENCIADAS DE RECOLHIMENTOS COMPULSORIOS E ENCAIXE OBRIGATORIO PREVISTAS PARA MENCIONADAS AREAS E INCIDENTES SOBRE OS DEPOSITOS A VISTA E SOB AVISO, DESDE QUE ADQUIRAM TITULOS PUBLICOS FEDERAIS NO VALOR NECESSARIO A COMPLEMENTACAO DO PERCENTUAL EXIGIDO."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1117"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 1.117
+
+> **Ementa:** RECOLHIMENTO COMPULSORIO - ENCAIXE OBRIGATORIO - SUSPENSAO TEMPORARIA DE OBRIGATORIEDADE DE APLICACAO EM AREA INCENTIVADA - BANCOS COMERCIAIS E CAIXAS ECONOMICAS QUE NAO EFETUAREM APLICACOES EM NIVEIS MINIMOS, POR UNIDADE DA FEDERACAO CONSIDERADA COM AREA INCENTIVADA, PODERAO FAZER JUS AS TAXAS DIFERENCIADAS DE RECOLHIMENTOS COMPULSORIOS E ENCAIXE OBRIGATORIO PREVISTAS PARA MENCIONADAS AREAS E INCIDENTES SOBRE OS DEPOSITOS A VISTA E SOB AVISO, DESDE QUE ADQUIRAM TITULOS PUBLICOS FEDERAIS NO VALOR NECESSARIO A COMPLEMENTACAO DO PERCENTUAL EXIGIDO.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 001117 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9. da Lei n. 4.595, de 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista as disposições do art. 4., inciso XIV, alínea "a", da referida Lei, com a redação que lhe foi dada pelo Decreto-lei n. 1.959, de 14.09.82, R E S O L V E U: I - Os bancos comerciais e as caixas econômicas que não efetuarem aplicações em níveis mínimos, por Unidade da Federação considerada como área incentivada, poderão fazer jus às taxas diferenciadas de recolhimentos compulsórios e de encaixe obrigatório previstas para mencionadas áreas e incidentes sobre os depósitos à vista e sob aviso dos bancos comerciais e sobre os depósitos à vista movimentáveis por cheque das caixas econômicas, desde que adquiram títulos públicos federais no valor necessário à complementação do percentual exigido. II - O Banco Central fixará os novos níveis mínimos das aplicações de que se trata e sua composição, tendo em vista a nova estrutura de ativos financeiros que vier a se definir em decorrência das medidas de natureza econômica recentemente editadas. III - O Banco Central poderá adotar as medidas julgadas necessárias à execução desta Resolução. IV - Esta Resolução entrará em vigor na data de sua publicação. Brasília-DF, 19 de março de 1986 Fernão Carlos Botelho Bracher Presidente
