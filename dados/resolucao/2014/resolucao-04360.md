@@ -1,0 +1,36 @@
+---
+id: "resolucao-4360"
+tipo: "Resolução"
+numero: "4360"
+titulo: "Resolução Nº 4.360"
+data_publicacao: "2014-08-28"
+orgao: "Banco Central do Brasil"
+ementa: "Altera as Resoluções ns. 4.250 e 4.251, ambas de 16 de julho de 2013, que autorizam a renegociação das operações de crédito rural de custeio e investimento contratadas, entre 2007 e 2011, por agricultores familiares e produtores rurais que tiveram prejuízos em decorrência da estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene)."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4360"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 4.360
+
+> **Ementa:** Altera as Resoluções ns. 4.250 e 4.251, ambas de 16 de julho de 2013, que autorizam a renegociação das operações de crédito rural de custeio e investimento contratadas, entre 2007 e 2011, por agricultores familiares e produtores rurais que tiveram prejuízos em decorrência da estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene).
+
+> **Situação:** revogada
+
+O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público que o Conselho Monetário Nacional, em sessão realizada em 28 de agosto de 2014, com base no disposto nos arts. 4º, inciso VI, da Lei nº 4.595, de 1964, 4º e 14 da Lei nº 4.829, de 5 de novembro de 1965, e 5º da Lei nº 10.186, de 12 de fevereiro de 2001,
+
+R E S O L V E U :
+
+Art. 1° A Resolução nº 4.250, de 16 de julho de 2013, passa a vigorar com nova redação para o inciso IV do § 3° do art. 1° e acrescida do art. 1º-A:
+
+“IV - a instituição financeira deve formalizá-la até 30 de dezembro de 2014.” (NR)
+
+“Art. 1º-A Para efeito da renegociação de que trata esta Resolução, também deve ser observado o disposto no parágrafo único do art. 10 da Lei nº 12.844, de 19 de julho de 2013.” (NR)
+
+Art. 2º A Resolução nº 4.251, de 16 de julho de 2013, passa a vigorar com nova redação para o inciso IV do § 3° do art. 1º e acrescida do art. 1º-A:
+
+“IV - a instituição financeira deve formalizá-la até 30 de dezembro de 2014.” (NR)
+
+“Art. 1º-A Para efeito da renegociação de que trata esta Resolução, também deve ser observado o disposto no parágrafo único do art. 10 da Lei nº 12.844, de 19 de julho de 2013.” (NR)
+
+Art. 3º Esta Resolução entra em vigor na data de sua publicação. Alexandre Antonio Tombini Presidente do Banco Central do Brasil

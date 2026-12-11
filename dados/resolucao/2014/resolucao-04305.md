@@ -1,0 +1,42 @@
+---
+id: "resolucao-4305"
+tipo: "Resolução"
+numero: "4305"
+titulo: "Resolução Nº 4.305"
+data_publicacao: "2014-01-30"
+orgao: "Banco Central do Brasil"
+ementa: "Altera a Resolução nº 4.050, de 26 de janeiro de 2012, que dispõe sobre o cumprimento do direcionamento de depósitos à vista captados pelas instituições financeiras de que trata a Resolução nº 4.000, de 25 de agosto de 2011, com operações de crédito para aquisição de bens e serviços de tecnologia assistiva destinados a pessoas com deficiência."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4305"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 4.305
+
+> **Ementa:** Altera a Resolução nº 4.050, de 26 de janeiro de 2012, que dispõe sobre o cumprimento do direcionamento de depósitos à vista captados pelas instituições financeiras de que trata a Resolução nº 4.000, de 25 de agosto de 2011, com operações de crédito para aquisição de bens e serviços de tecnologia assistiva destinados a pessoas com deficiência.
+
+> **Situação:** revogada
+
+O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público que o Conselho Monetário Nacional, em sessão realizada em 30 de janeiro de 2014, tendo em vista o parágrafo único do art. 1º da Lei nº 10.735, de 11 de setembro de 2003, e com base no art. 2º da Lei nº 10.735, de 2003, e no § 9º do art. 2º da Lei nº 12.613, de 18 de abril de 2012,
+
+R E S O L V E U :
+
+Art. 1º A Resolução nº 4.050, de 26 de janeiro de 2012, passa a vigorar acrescido do seguinte art. 2º-A:
+
+“Art. 2º-A Além do disposto nos arts. 1º e 2º, as operações destinadas a financiar serviços de adaptação de imóvel residencial para adequação de acessibilidade condicionam-se à apresentação pelos mutuários de projeto arquitetônico que comprove:
+
+I - respeitar a legislação específica e atender as regras,<ins cite="mailto:secre.rachel" datetime="2014-01-27T14:50"> os critérios e <ins cite="mailto:secre.rachel" datetime="2014-01-27T14:50">os parâmetros previstos nas normas técnicas de acessibilidade da Associação Brasileira de Normas Técnicas (ABNT);
+
+II - referir-se a acessibilidade no ambiente residencial, de imóvel devidamente registrado no Cartório de Registro de Imóveis da Comarca, assinado por profissional devidamente registrado no Conselho de Arquitetura e Urbanismo (CAU), que garanta acesso, funcionalidade e mobilidade a todas as pessoas, independente de sua condição física, intelectual e sensorial; e
+
+III - possuir Registro de Responsabilidade Técnica (RRT) expedido pela CAU que mensure a quantidade de materiais e mão de obra necessária para a execução de projeto arquitetônico de adequação de acessibilidade residencial e que comprove a autoria e a responsabilidade relativa à atividade técnica realizada.
+
+§ 1º Somente será financiada a aquisição de materiais e de mão de obra que estejam vinculados a um projeto arquitetônico.
+
+§ 2º Quando autorizado pelo proprietário, poderá ser realizada vistoria no imóvel adaptado para fins de comprovação da aplicação regular do crédito.
+
+§ 3º O agente financeiro poderá estabelecer teto de valor de referência para bens e serviços financiáveis quando verificar distorções injustificadas entre os valores médios de financiamento para um mesmo bem ou serviço.” (NR)
+
+Art. 2º Esta Resolução entra em vigor na data de sua publicação.
+
+Alexandre Antonio Tombini Presidente do Banco Central do Brasil
