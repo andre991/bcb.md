@@ -1,0 +1,20 @@
+---
+id: "resolucao-302"
+tipo: "Resolução"
+numero: "302"
+titulo: "Resolução Nº 302"
+data_publicacao: "1974-10-10"
+orgao: "Banco Central do Brasil"
+ementa: "FIXACAO DA QUOTA DE CONTRIBUICAO SOBRE OS PRECOS MINIMOS DE EXPORTACAO PARA O QUARTZO EM LASCAS - PROPOE QUE OS RECURSOS GERADOS PELA QUOTA DE CONTRIBUICAO SEJAM RECOLHIDOS AO BANCO CENTRAL DO BRASIL A DISPOSICAO DO FUNDO NACIONAL DE AMPARO A TECNOLOGIA - FUNAT - PARA APLICACAO NO DESENVOLVIMENTO INDUSTRIAL E TECNOLOGICO DO QUARTZO BRASILEIRO - REVOGACAO DO COMUNICADO 486 DA CACEX. VER VOTO CMN 042/74-A."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=302"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 302
+
+> **Ementa:** FIXACAO DA QUOTA DE CONTRIBUICAO SOBRE OS PRECOS MINIMOS DE EXPORTACAO PARA O QUARTZO EM LASCAS - PROPOE QUE OS RECURSOS GERADOS PELA QUOTA DE CONTRIBUICAO SEJAM RECOLHIDOS AO BANCO CENTRAL DO BRASIL A DISPOSICAO DO FUNDO NACIONAL DE AMPARO A TECNOLOGIA - FUNAT - PARA APLICACAO NO DESENVOLVIMENTO INDUSTRIAL E TECNOLOGICO DO QUARTZO BRASILEIRO - REVOGACAO DO COMUNICADO 486 DA CACEX. VER VOTO CMN 042/74-A.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000302 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público que o Conselho Monetário Nacional, em sessão realizada em 09 de outubro de 1974, tendo em vista o disposto no art. 4º, incisos V e XXXI, da referida Lei, R E S O L V E U: I - Estabelecer uma quota de contribuição de 10% (dez por cento) "ad valorem" incidente sobre os preços FOB de exportação de quartzo em lascas. II - Os recursos gerados pela quota de contribuição de que se trata serão recolhidos ao Banco Central do Brasil, na forma e nas condições por este fixadas, e colocados à disposição do Fundo Nacional de Amparo à Tecnologia - FUNAT, para aplicação no desenvolvimento industrial e tecnológico do quartzo. III - A presente Resolução se aplica aos embarques que vierem a processar-se ao amparo de operações de câmbio celebradas a partir de 11 de outubro de 1974. Brasília-DF, 10 de outubro de 1974 Paulo H. Pereira Lira Presidente
