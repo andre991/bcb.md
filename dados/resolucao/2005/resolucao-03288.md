@@ -1,0 +1,20 @@
+---
+id: "resolucao-3288"
+tipo: "Resolução"
+numero: "3288"
+titulo: "Resolução Nº 3.288"
+data_publicacao: "2005-06-01"
+orgao: "Banco Central do Brasil"
+ementa: "Dispõe sobre a concessão de prazo adicional, até 31 de outubro de 2005, para as operações contratadas ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana, vencidas ou vincendas até aquela data."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3288"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 3.288
+
+> **Ementa:** Dispõe sobre a concessão de prazo adicional, até 31 de outubro de 2005, para as operações contratadas ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana, vencidas ou vincendas até aquela data.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 003288 ------------------- Dispõe sobre a concessão de prazo adicional, até 31 de outubro de 2005, para as operações contratadas ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana, vencidas ou vincendas até aquela data. O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei 4.595, de 31 de dezembro de 1964, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada em 25 de maio de 2005, tendo em vista as disposições dos arts. 4º, inciso VI, da referida lei, 4º e 14 da Lei 4.829, de 5 de novembro de 1965, e 5º da Lei 10.186, de 12 de fevereiro de 2001, R E S O L V E U: Art. 1º Autorizar as instituições financeiras a conceder prazo adicional, até 31 de outubro de 2005, para as operações contratadas ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana, com prestações vencidas ou vincendas até aquela data, sem prejuízo da observância do disposto na Resolução 2.682, de 21 de dezembro de 1999, relativamente à classificação das operações e à constituição de provisão. Art. 2º Esta resolução entra em vigor na data de sua publicação. Brasília, 1º de junho de 2005. Henrique de Campos Meirelles Presidente

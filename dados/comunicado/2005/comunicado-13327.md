@@ -1,0 +1,18 @@
+---
+id: "comunicado-13327"
+tipo: "Comunicado"
+numero: "13327"
+titulo: "COMUNICADO N. 013327"
+data_publicacao: "2005-05-11"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Manchester S/A Corretora de Câmbio e Títulos"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13327"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 013327
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente ao cargo de direção na Manchester S/A Corretora de Câmbio e Títulos
+
+COMUNICADO N. 013327 -------------------- Divulga Declaração de Propósito de pretendente ao cargo de direção na Manchester S/A Corretora de Câmbio e Títulos Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no Jornal A Notícia, nos dias 7 e 8 de maio de 2005, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO ADOLIR ALBINO ROSSI, brasileiro, casado, Contador, RG 2/R-960.464 (SSI/SC), CPF 424.040.539-49,DECLARA sua intenção de exercer cargo de administração na MANCHESTER S/A CORRETORA DE CÃMBIO E TÍTULOS e que preenche as condições estabelecidas no art. 2º da Resolução 3.041, de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. Joinville (SC), 04 de maio de 2005. BANCO CENTRAL DO BRASIL DEORF - Gerência Técnica em Porto Alegre (RS) Rua 7 de Setembro nº 586 - sala 1201 PORTO ALEGRE (RS) - CEP 90010-190 Fone (51) 32157242" Brasília, 11 de maio de 2005 Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe
