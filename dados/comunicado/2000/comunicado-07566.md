@@ -1,0 +1,18 @@
+---
+id: "comunicado-7566"
+tipo: "Comunicado"
+numero: "7566"
+titulo: "COMUNICADO N. 007566"
+data_publicacao: "2000-05-25"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a meta para a Taxa SELIC, a partir de 25 de maio de 2000."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7566"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 007566
+
+> **Ementa:** Divulga a meta para a Taxa SELIC, a partir de 25 de maio de 2000.
+
+COMUNICADO N. 007566 -------------------- Divulga a meta para a Taxa SELIC, a partir de 25 de maio de 2000. Em reuniao realizada nesta data, o Comite de Politica Monetaria (COPOM), tendo em vista analise da conjuntura economica, abrangendo nivel de atividade, avaliacao prospectiva das tendencias da inflacao, evolucao dos agregados monetarios, financas publicas, balanco de pagamentos, estado de liquidez monetaria e as operacoes do Banco Central, avaliou as diretrizes da politica monetaria em consonancia com os dados observados. Dessa forma, conforme estabelece o Regulamento anexo a Circular n. 2.980, de 26 de abril de 2000, o COPOM definiu que, a partir de 25 de maio de 2000, a meta para a Taxa SELIC sera de dezoito inteiros e cinquenta centesimos por cento ao ano. Conforme estabelece o Comunicado n. 7.228, de 19 de janeiro de 2000, o Comite de Politica Monetaria (COPOM) reunir-se-a, ordinariamente, nos dias 19 e 20 de junho de 2000. Brasilia, 24 de maio de 2000. Luiz Fernando Figueiredo Diretor

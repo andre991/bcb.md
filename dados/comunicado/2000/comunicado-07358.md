@@ -1,0 +1,18 @@
+---
+id: "comunicado-7358"
+tipo: "Comunicado"
+numero: "7358"
+titulo: "COMUNICADO N. 007358"
+data_publicacao: "2000-03-16"
+orgao: "Banco Central do Brasil"
+ementa: "RDE _ Registro Declaratorio Eletronico _ Modulo ROF _ Registro de Operacoes Financeiras - Informa os procedimentos para regularizacao das operacoes de refinanciamento registradas provisoriamente."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7358"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 007358
+
+> **Ementa:** RDE _ Registro Declaratorio Eletronico _ Modulo ROF _ Registro de Operacoes Financeiras - Informa os procedimentos para regularizacao das operacoes de refinanciamento registradas provisoriamente.
+
+COMUNICADO N. 007358 -------------------- RDE _ Registro Declaratorio Eletronico _ Modulo ROF _ Registro de Operacoes Financeiras - Informa os procedimentos para regularizacao das operacoes de refinanciamento registradas provisoriamente. Tendo em vista o disposto na Carta-Circular n. 2.901, de 16 de marco de 2000, esclarecemos que, para a regularizacao das operacoes de refinanciamento registradas provisoriamente no Sistema RDE, Modulo ROF, pendentes de inclusao do esquema de pagamento de principal e de juros, os interessados devem adotar os seguintes procedimentos: I - Operacoes sem alteracao do devedor: a) quanto ao registro original (modalidade 31xx ou 35xx): 1) registrar evento(s) 8100 (baixa _ refinanciamento); 2) registrar evento(s) 4128 (refinanciamento _ manifestacao do credor); b) quanto ao registro do refinanciamento (destino): 1) registrar modalidade 3116 ou 3516; 2) excluir periodo de juros relativos a operacao original (taxa igual a zero); 3) registrar evento(s) 6229 (refinanciamento) e vincular ao(s) ROF(s) original(is); 4) registrar esquema(s) de pagamento de principal e de juros; II - Operacoes com alteracao do devedor: a) quanto ao registro original (modalidade 31xx ou 35xx): 1) registrar evento(s) 8102 (baixa _ cessao de obrigacao); 2) registrar evento(s) 4125 (cessao _ manifestacao do credor); b) quanto ao registro da assuncao (destino): 1) registrar modalidade 3117 ou 3517; 2) excluir periodo de juros relativos a operacao original (taxa igual a zero); 3) registrar evento(s) 6141 (assuncao de obrigacao) e vincular ao(s) ROF(s) original(is); 4) registrar esquema(s) de pagamento de principal e de juros. 2. Eventuais duvidas com relacao aos procedimentos descritos acima devem ser esclarecidas por meio de consulta as gerencias tecnicas do FIRCE em Sao Paulo, Rio de Janeiro, Belo Horizonte, Curitiba, Porto Alegre, Recife, ou ao FIRCE/CONAC, em Brasilia. Brasilia, 16 de marco de 2000 Departamento de Capitais Estrangeiros Fernando Antonio Gomes Chefe

@@ -1,0 +1,18 @@
+---
+id: "comunicado-7623"
+tipo: "Comunicado"
+numero: "7623"
+titulo: "COMUNICADO N. 007623"
+data_publicacao: "2000-06-14"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 13 de junho de 2000."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7623"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 007623
+
+> **Ementa:** Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 13 de junho de 2000.
+
+COMUNICADO N. 007623 -------------------- Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 13 de junho de 2000. De acordo com o que determinam as Resolucoes n. 2.437, de 30.10.97, e 2.604, de 23.04.99, comunicamos que a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 13 de junho de 2000 sao, respectivamente: 1,3305% (um inteiro e tres mil, trezentos e cinco decimos de milesimo por cento), 1,0114 (um inteiro e cento e quatorze decimos de milesimo) e 0,1884% (um mil, oitocentos e oitenta e quatro decimos de milesimo por cento). Brasilia, 14 de junho de 2000. Departamento Economico Altamir Lopes Chefe
