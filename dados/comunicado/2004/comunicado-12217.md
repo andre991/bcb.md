@@ -1,0 +1,18 @@
+---
+id: "comunicado-12217"
+tipo: "Comunicado"
+numero: "12217"
+titulo: "COMUNICADO N. 012217"
+data_publicacao: "2004-06-02"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga o número de instituições a serem credenciadas como 'dealers' de câmbio do Banco Central do Brasil"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12217"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 012217
+
+> **Ementa:** Divulga o número de instituições a serem credenciadas como 'dealers' de câmbio do Banco Central do Brasil
+
+COMUNICADO N. 012217 -------------------- Divulga o número de instituições a serem credenciadas como 'dealers' de câmbio do Banco Central do Brasil O Banco Central do Brasil, com base no disposto no parágra- fo 7 da Carta-Circular n. 3.096, de 30 de maio de 2003, comunica que será de 17 (dezessete) o número de instituições a serem credenciadas como 'dealers' de câmbio, para o período de dezembro de 2004 a maio de 2005. Brasília(DF), 02 de junho de 2004 Departamento de Operações das Reservas Internacionais Daso Maranhão Coimbra Chefe de Unidade

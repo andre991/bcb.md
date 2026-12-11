@@ -1,0 +1,18 @@
+---
+id: "comunicado-11982"
+tipo: "Comunicado"
+numero: "11982"
+titulo: "COMUNICADO N. 011982"
+data_publicacao: "2004-03-19"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de março de 2004."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11982"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 011982
+
+> **Ementa:** Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de março de 2004.
+
+COMUNICADO N. 011982 -------------------- Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de março de 2004. De acordo com o que determina a Resolução n. 2.809, de 21.12.00, comunicamos que a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao período de 18.03.2004 a 18.04.2004 são, respectivamente: 1,2142% (um inteiro e dois mil, cento e quarenta e dois décimos de milésimo por cento), 1,0108 (um inteiro e cento e oito décimos de milésimo) e 0,1328% (um mil, trezentos e vinte e oito décimos de milésimo por cento). Brasília, 19 de março de 2004. Departamento Econômico Altamir Lopes Chefe

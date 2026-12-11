@@ -1,0 +1,18 @@
+---
+id: "comunicado-12198"
+tipo: "Comunicado"
+numero: "12198"
+titulo: "COMUNICADO N. 012198"
+data_publicacao: "2004-05-27"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no HSBC Bank Brasil S.A. - Banco Múltiplo"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12198"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 012198
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de direção no HSBC Bank Brasil S.A. - Banco Múltiplo
+
+COMUNICADO N. 012198 -------------------- Divulga Declaração de Propósito de pretendente a cargo de direção no HSBC Bank Brasil S.A. - Banco Múltiplo Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal Gazeta do Povo, nos dias 24 e 25 de maio de 2004, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO TREVOR ROLAND GANDER - PASSAPORTE Nº 500297757 - CPF Nº 010.566.199- 61 DECLARA sua intenção de exercer cargo de administração no HSBC Bank Brasil S.A. - Banco Múltiplo e que preenche as condições estabelecidas no art. 2. da Resolução 3.041, de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhados da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL DEORF/GTCUR Rua Carlos Pioli nº 133 - Bom Retiro Curitiba-Pr CEP 82520-170" Brasília, 27 de maio de 2004. Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

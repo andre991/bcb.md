@@ -1,0 +1,18 @@
+---
+id: "comunicado-12236"
+tipo: "Comunicado"
+numero: "12236"
+titulo: "COMUNICADO N. 012236"
+data_publicacao: "2004-06-09"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, em consonância com o disposto no § 2º do artigo 26 do Regulamento Anexo à Resolução 3.106, de 25 de junho de 2003."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12236"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 012236
+
+> **Ementa:** Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, em consonância com o disposto no § 2º do artigo 26 do Regulamento Anexo à Resolução 3.106, de 25 de junho de 2003.
+
+COMUNICADO N. 012236 -------------------- Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, em consonância com o disposto no § 2º do artigo 26 do Regulamento Anexo à Resolução 3.106, de 25 de junho de 2003. O Banco Central do Brasil, com base no disposto no § 2º do artigo 26 do Regulamento Anexo à Resolução 3.106, de 25 de junho de 2003, divulga sua intenção de cancelar a autorização para funcionamento da COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS CONTABILISTAS DE JUIZ DE FORA LTDA., CNPJ 02.005.035/0001-49, com sede em Juiz de Fora (MG), pelas razões constantes dos autos do processo 0401243689. Eventuais objeções à adoção da medida deverão ser apresentadas no endereço abaixo, no prazo de trinta dias, contados da data da publicação deste, por meio formal em que os autores estejam identificados e acompanhado da documentação comprobatória. Departamento de Organização do Sistema Financeiro - Deorf Gerência Técnica em Belo Horizonte - GTBHO Av. Álvares Cabral, 1.605 - Santo Agostinho 30170-001 - Belo Horizonte - MG Fone: (31) 3253-7000 Brasília, 9 de junho de 2004 DEPARTAMENTO DE ORGANIZAÇÃO DO SISTEMA FINANCEIRO Luiz Edson Feltrim Chefe

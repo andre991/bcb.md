@@ -1,0 +1,18 @@
+---
+id: "comunicado-11746"
+tipo: "Comunicado"
+numero: "11746"
+titulo: "COMUNICADO N. 011746"
+data_publicacao: "2004-01-08"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Unibanco - União de Bancos Brasileiros S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11746"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 011746
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de direção no Unibanco - União de Bancos Brasileiros S.A.
+
+COMUNICADO N. 011746 -------------------- Divulga Declaração de Propósito de pretendente a cargo de direção no Unibanco - União de Bancos Brasileiros S.A. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal Valor Econômico, nos dias 6 e 7 de janeiro de 2004, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO José Castro Araújo Rudege, portador da Carteira de Identidade RG nº 14.209.727-SSP-SP e CPF nº 033.846.588-09. Declara sua intenção de exercer cargo de administração no Unibanco - União de Bancos Brasileiros S.A para o qual foi eleito e que preenche as condições estabelecidas no artigo 2º da Resolução n.º 3.041, de 28 de novembro de 2002. Esclarece que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL DEPARTAMENTO DE ORGANIZAÇÃO DO SISTEMA FINANCEIRO (DEORF) Gerência Técnica em São Paulo Av. Paulista n.º 1.804, 5º andar- CEP 01310922 SÃO PAULO -SP" Brasília, 8 de janeiro de 2004. Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

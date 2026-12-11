@@ -1,0 +1,20 @@
+---
+id: "resolucao-3189"
+tipo: "Resolução"
+numero: "3189"
+titulo: "Resolução Nº 3.189"
+data_publicacao: "2004-04-29"
+orgao: "Banco Central do Brasil"
+ementa: "Dispõe sobre alterações no regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3189"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 3.189
+
+> **Ementa:** Dispõe sobre alterações no regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf).
+
+> **Situação:** revogada
+
+RESOLUCAO N. 003189 ------------------- Dispõe sobre alterações no regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf). O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei 4.595, de 31 de dezembro de 1964, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada em 29 de abril de 2004, tendo em vista as disposições dos arts. 4º, inciso VI, da referida lei, 4º e 14 da Lei 4.829, de 5 de novembro de 1965, e 3º, § 2º, da Lei 10.186, de 12 de fevereiro de 2001, R E S O L V E U: Art. 1º Autorizar, para as operações que forem contratadas até 30 de junho de 2004 ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), a suspensão dos efeitos do disposto no MCR 10-1-20-"b". Art. 2º Esta resolução entra em vigor na data de sua publicação. Brasília, 29 de abril de 2004. Henrique de Campos Meirelles Presidente
