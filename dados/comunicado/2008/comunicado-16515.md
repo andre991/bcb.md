@@ -1,0 +1,18 @@
+---
+id: "comunicado-16515"
+tipo: "Comunicado"
+numero: "16515"
+titulo: "COMUNICADO N. 016515"
+data_publicacao: "2008-02-14"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Foco Distribuidora de Títulos e Valores Mobiliários Ltda."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16515"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 016515
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de administração na Foco Distribuidora de Títulos e Valores Mobiliários Ltda.
+
+COMUNICADO N. 016515 -------------------- Divulga Declaração de Propósito de pretendente a cargo de administração na Foco Distribuidora de Títulos e Valores Mobiliários Ltda. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal Diário Mercantil, nos dias 7 e 8 de fevereiro de 2008, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: -DECLARAÇÃO DE PROPÓSITO OCTAVIO PIRES VAZ FILHO, brasileiro, casado, administrador, portador da cédula de identidade nº 91510743 e inscrito no CPF sob o nº 034.108.597-99. DECLARA sua intenção de exercer cargos de administração na FOCO DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. e que preenchem as condições estabelecidas no art. 2º da Resolução 3.041, de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro - Deorf. Gerência Técnica do Rio de Janeiro. Av. Presidente Vargas nº 730, Centro, 19º andar. Rio de Janeiro - RJ, CEP: 20071-001. Rio de Janeiro, 06 de fevereiro de 2008.- Brasília, 14 de fevereiro de 2008 Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

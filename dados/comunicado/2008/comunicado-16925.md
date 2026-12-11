@@ -1,0 +1,18 @@
+---
+id: "comunicado-16925"
+tipo: "Comunicado"
+numero: "16925"
+titulo: "COMUNICADO N. 016925"
+data_publicacao: "2008-05-21"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 20 de maio de 2008."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16925"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 016925
+
+> **Ementa:** Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 20 de maio de 2008.
+
+COMUNICADO N. 016925 -------------------- Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 20 de maio de 2008. De acordo com o que determina a Resolução n. 3.354, de 31.03.06, comunicamos que a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao período de 20.05.2008 a 20.06.2008 são, respectivamente: 0,9761% (nove mil, setecentos e sessenta e um décimos de milésimo por cento), 1,0081 (um inteiro e oitenta e um décimos de milésimo) e 0,1648% (um mil, seiscentos e quarenta e oito décimos de milésimo por cento). Brasília, 21 de maio de 2008. Departamento Econômico Altamir Lopes Chefe

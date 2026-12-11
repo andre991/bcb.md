@@ -1,0 +1,18 @@
+---
+id: "comunicado-17139"
+tipo: "Comunicado"
+numero: "17139"
+titulo: "COMUNICADO N. 017139"
+data_publicacao: "2008-07-21"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na ICAP do Brasil Distribuidora de Títulos e Valores Mobiliários Ltda."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17139"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 017139
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de administração na ICAP do Brasil Distribuidora de Títulos e Valores Mobiliários Ltda.
+
+COMUNICADO N. 017139 -------------------- Divulga Declaração de Propósito de pretendente a cargo de administração na ICAP do Brasil Distribuidora de Títulos e Valores Mobiliários Ltda. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada nos jornais Gazeta Mercantil, nos dias 7 e 8 de julho de 2008, e Valor Econômico, nos dias 8 e 9 de julho de 2008, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO Sabrina Queiroga Mussa Cury, brasileira, casada, economista, portadora da cédula de identidade RG nº 10673732-3 IFP-RJ e inscrita no CPF/MF sob o nº 073.193.617-52, Declara sua intenção de exercer cargo de administração na Icap do Brasil Distribuidora de Títulos e Valores Mobiliários Ltda. para o qual foi nomeada e que preenche as condições estabelecidas no art. 2º da Resolução 3.041, de 28 de novembro de 2002. Esclarece que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL - Deorf - Departamento de Organização do Sistema Financeiro Gerência Técnica no Rio de Janeiro - Av. Presidente Vargas, 730 - 19º andar 20071-900 - Rio de Janeiro (RJ)- Brasília, 21 de julho de 2008. Departamento de Organização do Sistema Financeiro Adalberto Gomes da Rocha Chefe, substituto

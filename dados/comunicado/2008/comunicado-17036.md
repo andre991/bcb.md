@@ -1,0 +1,18 @@
+---
+id: "comunicado-17036"
+tipo: "Comunicado"
+numero: "17036"
+titulo: "COMUNICADO N. 017036"
+data_publicacao: "2008-06-23"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Mercedes-Benz do Brasil S/A e na Mercedes-Benz Leasing do Brasil Arrendamento Mercantil S/A"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17036"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 017036
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Mercedes-Benz do Brasil S/A e na Mercedes-Benz Leasing do Brasil Arrendamento Mercantil S/A
+
+COMUNICADO N. 017036 -------------------- Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Mercedes-Benz do Brasil S/A e na Mercedes-Benz Leasing do Brasil Arrendamento Mercantil S/A Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal Gazeta Mercantil, nos dias 20 e 21 de maio de 2008, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO MILTON SEIKI INOUE, brasileiro, casado, bancário, nascido em 31 de Outubro de 1958 em São Paulo - Estado de São Paulo - Brasil, filho de Hidetoshi Inoue e de Shigeko Inoue, portador do RG no. 11.125.399-8 expedido em 11/11/2005 pela SSP/SP e do CPF no. 990.897.428-91; DECLARA sua intenção de exercer cargo de administração no Banco Mercedes-Benz do Brasil S/A, com sede a Av. do Café 277, Bloco A, 6º. andar, São Paulo - Capital, inscrito no MF/CNPJ nº 60.814.191/0001-57 e na Mercedes-Benz Leasing do Brasil Arrendamento Mercantil S/A, com sede a Alameda Rio Negro, 585 - 2º andar - conj. 25 a 28, Alphaville - Barueri - São Paulo, inscrito no MF/CNPJ no 00.162.760/0001-03 e DECLARA que preenche as condições estabelecidas no art. 2º da Resolução 3.041, de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL DEORF - Departamento de Organização do Sistema Financeiro Gerencia Técnica em São Paulo Av. Paulista, 1804 Caixa Postal 1964 01310-922 São Paulo - Capital- Brasília, 23 de junho de 2008 Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

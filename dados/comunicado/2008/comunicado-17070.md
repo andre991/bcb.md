@@ -1,0 +1,18 @@
+---
+id: "comunicado-17070"
+tipo: "Comunicado"
+numero: "17070"
+titulo: "COMUNICADO N. 017070"
+data_publicacao: "2008-07-01"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Paraná Banco S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17070"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 017070
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de administração no Paraná Banco S.A.
+
+COMUNICADO N. 017070 -------------------- Divulga Declaração de Propósito de pretendente a cargo de administração no Paraná Banco S.A. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no Jornal da Tarde - SP e O Estado do Paraná - PR, nos dias 7 e 8 de maio de 2008, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO JUAN PABLO ZUCCHINI, portador do passaporte argentino n.º 22278292N e CPF/MF 229.269.398-41. DECLARA sua intenção de exercer cargo de administração no PARANÁ BANCO S.A. CNPJ/MF 14.388.334/0001-99 e que preenche as condições estabelecidas no art. 2º da Resolução 3.041, de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. Banco Central do Brasil DEORF - Departamento de Organização do Sistema Financeiro Gerência Técnica em Curitiba Avenida Cândido de Abreu, n.º 344 - Centro Cívico 80.530-914 - CURITIBA (PR) FAX: (41) 3281-3100 Telefones: (41) 3281-3000- Brasília, 1 de julho de 2008 Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

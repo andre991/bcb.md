@@ -1,0 +1,18 @@
+---
+id: "comunicado-16899"
+tipo: "Comunicado"
+numero: "16899"
+titulo: "COMUNICADO N. 016899"
+data_publicacao: "2008-05-15"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Atrium S/A Distribuidora de Títulos e Valores Mobiliários"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16899"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 016899
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de administração na Atrium S/A Distribuidora de Títulos e Valores Mobiliários
+
+COMUNICADO N. 016899 -------------------- Divulga Declaração de Propósito de pretendente a cargo de administração na Atrium S/A Distribuidora de Títulos e Valores Mobiliários Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal -Diário Comércio e Indústria DCI-, nos dias 13 e 14 de maio de 2008, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO SERGIO MIYAMOTO C.I. RG. n.º 3.744.329/SSP-SP CPF. 153.210.298-49, DECLARA sua intenção de exercer cargo de administração na ATRIUM S/A DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS, e que preenche as condições estabelecidas no Artigo 2.º da resolução n.º 3.041, de 28 de Novembro de 2.002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao BANCO CENTRAL DO BRASIL, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro - DEORF Avenida Paulista n.º 1804 São Paulo - SP CEP. 01310-200 São Paulo, 05 de Maio de 2.008. SERGIO MIYAMOTO C.I. RG. n.º 3.744.329/SSP-SP CPF. 153.210.298-49- Brasília, 15 de maio de 2008 Departamento de Organização do Sistema Financeiro Adalberto Gomes da Rocha Chefe, substituto

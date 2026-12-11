@@ -1,0 +1,18 @@
+---
+id: "comunicado-17722"
+tipo: "Comunicado"
+numero: "17722"
+titulo: "COMUNICADO N. 017722"
+data_publicacao: "2008-11-24"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 21 de novembro de 2008."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17722"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 017722
+
+> **Ementa:** Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 21 de novembro de 2008.
+
+COMUNICADO N. 017722 -------------------- Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 21 de novembro de 2008. De acordo com o que determina a Resolução n. 3.354, de 31.03.06, comunicamos que a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao período de 21.11.2008 a 21.12.2008 são, respectivamente: 1,0303% (um inteiro e trezentos e três décimos de milésimo por cento), 1,0087 (um inteiro e oitenta e sete décimos de milésimo) e 0,1589% (um mil, quinhentos e oitenta e nove décimos de milésimo por cento). Brasília, 24 de novembro de 2008. Departamento Econômico Altamir Lopes Chefe

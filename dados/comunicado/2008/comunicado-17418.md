@@ -1,0 +1,18 @@
+---
+id: "comunicado-17418"
+tipo: "Comunicado"
+numero: "17418"
+titulo: "COMUNICADO N. 017418"
+data_publicacao: "2008-09-22"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no HSBC (Brasil) Administradora de Consórcio Ltda."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17418"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 017418
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de administração no HSBC (Brasil) Administradora de Consórcio Ltda.
+
+COMUNICADO N. 017418 -------------------- Divulga Declaração de Propósito de pretendente a cargo de administração no HSBC (Brasil) Administradora de Consórcio Ltda. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no Jornal Gazeta do Povo, nos dias 25 e 26 de agosto de 2008, em atendimento ao disposto na Circular 3.342, de 23 de fevereiro de 2007: "DECLARAÇÃO DE PROPÓSITO FERNANDO ALVES MOREIRA - CPF nº 087.605.028-35: DECLARA sua intenção de exercer cargo de administração no HSBC (Brasil) Administradora de Consórcio Ltda. e que preenche as condições estabelecidas no art. 15 do Regulamento anexo à Circular 3.260, de 28 de outubro de 2004. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL - DEORF/GTCUR - Avenida Cândido de Abreu nº 344 - Bairro Centro Cívico - Curitiba-PR - CEP 80530-000.- Brasília, 22 de setembro de 2008 Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

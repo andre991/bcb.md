@@ -1,0 +1,18 @@
+---
+id: "comunicado-16660"
+tipo: "Comunicado"
+numero: "16660"
+titulo: "COMUNICADO N. 016660"
+data_publicacao: "2008-03-18"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Volvo (Brasil) S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16660"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 016660
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Volvo (Brasil) S.A.
+
+COMUNICADO N. 016660 -------------------- Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Volvo (Brasil) S.A. Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no Jornal Valor Econômico, nos dias 12 e 13 de março de 2008, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.172, de 30 de dezembro de 2002: "DECLARAÇÃO DE PROPÓSITO O Sr. DANIEL ZACHAROW MILLEO, brasileiro, casado, regularmente inscrito no R.G. nº 5.167.176-7/PR e no CPF/MF nº 003.739.539-41, DECLARA sua intenção de exercer cargo de administração no BANCO VOLVO (BRASIL) S.A. e que preenche as condições estabelecidas no art. 2º da Resolução 3.041, de 28 de novembro de 2002. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL DEPARTAMENTO DE ORGANIZAÇÃO DO SISTEMA FINANCEIRO CURITIBA - PR- Brasília, 18 de março de 2008 Departamento de Organização do Sistema Financeiro Adalberto Gomes da Rocha Chefe, substituto

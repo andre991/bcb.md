@@ -1,0 +1,20 @@
+---
+id: "carta-circular-3293"
+tipo: "Carta Circular"
+numero: "3293"
+titulo: "Carta Circular Nº 3.293"
+data_publicacao: "2008-01-31"
+orgao: "Banco Central do Brasil"
+ementa: "Sistema de Registro de Operações de Crédito com o Setor Público - Cadip. Divulga instruções para o registro de contratações de operações de crédito vinculadas ao Programa de Geração e Transmissão de Energia Elétrica."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3293"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Carta Circular Nº 3.293
+
+> **Ementa:** Sistema de Registro de Operações de Crédito com o Setor Público - Cadip. Divulga instruções para o registro de contratações de operações de crédito vinculadas ao Programa de Geração e Transmissão de Energia Elétrica.
+
+> **Situação:** revogada
+
+CARTA-CIRCULAR N. 003293 ------------------------ Sistema de Registro de Operações de Crédito com o Setor Público - Cadip. Divulga instruções para o registro de contratações de operações de crédito vinculadas ao Programa de Geração e Transmissão de Energia Elétrica. As contratações de operações de crédito vinculadas ao Programa de Geração e Transmissão de Energia Elétrica, de que trata o inciso X, §1º do art. 9º, da Resolução 2.827, de 30 de março de 2001, incluído pela Resolução 3.487, de 3 de agosto de 2007, e alterado pela Resolução 3.511, de 30 de novembro de 2007, devem ser registradas no Sistema de Registro de Operações de Crédito com o Setor Público - Cadip, por meio da transação PDIP500, do Sisbacen, opção 1, ação 1, na Modalidade 18 "Resolução 3.511/07 Contratações Programa Geração de Energia". 2. A consulta aos valores contratados na Modalidade 18 está disponível na transação PDIP550, opção 14, Relatórios/Outras Consultas, mediante a utilização do relatório "Resolução 3.511/07 Contratações Programa Geração de Energia". 3. Eventuais dúvidas podem ser dirimidas pelo Departamento de Monitoramento do Sistema Financeiro e de Gestão da Informação - Desig, por intermédio da Divisão de Informações sobre Crédito e Aplicações Financeiras - Difin, nos telefones (61) 3414-2830, 3414- 2831 e 3414-2812. 4. Fica revogada a Carta-Circular 3.284, de 18 de setembro de 2007. Brasília, 31 de janeiro de 2008. Departamento de Monitoramento do Sistema Financeiro e de Gestão da Informação Cornélio Farias Pimental Chefe

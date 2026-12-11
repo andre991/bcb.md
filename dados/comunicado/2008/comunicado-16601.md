@@ -1,0 +1,18 @@
+---
+id: "comunicado-16601"
+tipo: "Comunicado"
+numero: "16601"
+titulo: "COMUNICADO N. 016601"
+data_publicacao: "2008-03-06"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Sul-Litorânea do Espírito Santo - Sicoob Sul- Litorâneo"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16601"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 016601
+
+> **Ementa:** Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Sul-Litorânea do Espírito Santo - Sicoob Sul- Litorâneo
+
+COMUNICADO N. 016601 -------------------- Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Sul-Litorânea do Espírito Santo - Sicoob Sul- Litorâneo Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no Jornal A Tribuna, nos dias 5 e 6 de março de 2008, em atendimento ao disposto na Resolução 3.041, de 28 de novembro de 2002 e na Circular 3.201, de 20 de agosto de 2003: "DECLARAÇÃO DE PROPÓSITO Fábio Antônio Novaes - RG 593.998 - CPF Nº 858.259.307-44; Osimar Almeida Júnior - RG 695.251 - CPF Nº 967.852.687-53. DECLARAM sua intenção de exercer cargos de administração na Cooperativa de Crédito Sul-Litorânea do Espírito Santo - Sicoob Sul- Litorâneo e que preenchem as condições estabelecidas no art. 2º da Resolução 3.041, de 28 de novembro de 2002. ESCLARECEM que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. Banco Central do Brasil DEORF/GTRJA Avenida Presidente Vargas, 730, 19º andar, Centro CEP 20.071-001 - Rio de Janeiro/RJ Alfredo Chaves-ES, 05 de março de 2008.- Brasília, 6 de março de 2008 Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe

@@ -1,0 +1,18 @@
+---
+id: "comunicado-17556"
+tipo: "Comunicado"
+numero: "17556"
+titulo: "COMUNICADO N. 017556"
+data_publicacao: "2008-10-21"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, com fulcro no artigo 35 da Resolução 3.442, de 28 de fevereiro 2007, e aplicação subsidiária do disposto no parágrafo único do artigo 36 do mesmo dispositivo."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17556"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# COMUNICADO N. 017556
+
+> **Ementa:** Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, com fulcro no artigo 35 da Resolução 3.442, de 28 de fevereiro 2007, e aplicação subsidiária do disposto no parágrafo único do artigo 36 do mesmo dispositivo.
+
+COMUNICADO N. 017556 -------------------- Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, com fulcro no artigo 35 da Resolução 3.442, de 28 de fevereiro 2007, e aplicação subsidiária do disposto no parágrafo único do artigo 36 do mesmo dispositivo. O Banco Central do Brasil, com base no disposto no artigo 35 da Resolução 3.442, de 28 de fevereiro de 2007, e tendo em vista o parágrafo único do artigo 36 do mesmo dispositivo, divulga sua intenção de cancelar a autorização para funcionamento da Cooperativa de Crédito Rural de Córrego Fundo Ltda. - em Liquidação Ordinária -, CNPJ 02.426.738, com sede em Córrego Fundo (MG), pelas razões constantes nos autos do processo 0801414525. Eventuais objeções à adoção da medida deverão ser apresentadas no endereço abaixo, no prazo de trinta dias, contados da data da publicação deste, por meio formal em que os autores estejam devidamente identificados e acompanhadas da documentação comprobatória. Departamento de Organização do Sistema Financeiro - Deorf Gerência Técnica em Belo Horizonte - Deorf/GTBHO Av. Álvares Cabral, 1.605 - 2º andar - Bairro Santo Agostinho 30170-001 - Belo Horizonte (BH) (31) 3253.7446 Brasília, 21 de outubro de 2008. Departamento de Organização do Sistema Financeiro Luiz Edson Feltrim Chefe
