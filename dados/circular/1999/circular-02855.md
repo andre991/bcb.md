@@ -1,0 +1,20 @@
+---
+id: "circular-2855"
+tipo: "Circular"
+numero: "2855"
+titulo: "Circular Nº 2.855"
+data_publicacao: "1999-01-13"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial - TR e da Taxa Básica Financeira - TBF."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2855"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Circular Nº 2.855
+
+> **Ementa:** Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial - TR e da Taxa Básica Financeira - TBF.
+
+> **Situação:** revogada
+
+CIRCULAR N. 002855 ------------------ Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial - TR e da Taxa Básica Financeira - TBF. A Diretoria Colegiada do Banco Central do Brasil, em sessão realizada em 13.01.1999, com fundamento no art. 1º, da Resolução nº 2.437, de 30.10.97, D E C I D I U: Art. 1º São as seguintes as instituições financeiras que passam a constituir a nova amostra, para fins de cálculo da Taxa Referencial - TR e da Taxa Básica Financeira - TBF: ORDEM CGC NOME 1 00.000.000 BCO DO BRASIL S.A. BB-BANCO DE INVESTIMENTO S.A. 2 00.360.305 CAIXA ECONÔMICA FEDERAL 3 60.746.948 BCO BRADESCO S.A. BCO DE CRÉDITO REAL DE MG S.A. BCO CRÉDITO NACIONAL S.A. BCR BCO DE CRED. REAL S.A. BCO ITABANCO S.A. 4 61.411.633 BCO EST SÃO PAULO S.A. - BANES 5 61.472.676 BCO SANTANDER BRASIL S.A. BCO SANTANDER DE NEGÓCIOS S.A. BCO SANTANDER NOROESTE S.A. 6 33.042.953 CITIBANK N.A. BCO CITIBANK S.A. 7 43.073.394 NOSSA CAIXA-NOSSO BCO S.A. 8 33.700.394 UNIBANCO-UNIÃO BCOS BRAS S.A. UNIBANCO ASSET MANAG BI S.A. BCO DIBENS S.A. 9 92.702.067 BCO DO EST. DO RS S.A. 10 01.701.201 BCO HSBC BAMERINDUS S.A. 11 76.492.172 BCO DO EST. DO PR S.A. 12 61.065.421 BCO MERCANTIL-FINASA S.A. SP BCO FINASA DE INV S.A. 13 58.160.789 BCO SAFRA S.A. 14 60.942.638 BCO SUDAMERIS BRASIL S.A. BCO FINANCEIRO E IND INV S.A. BCO AMÉRICA DO SUL S.A. 15 33.870.163 BANCO BILBAO VIZCAYA BRASIL S/ EXCEL BI SA 16 60.701.190 BCO ITAÚ S.A. BANCO BEMGE S.A. ITAÚ BI S.A. BCO BANERJ S.A. BCO FRANCÊS E BRASILEIRO S.A. ITAÚ BANKERS TRUST BI SA IBT 17 31.516.198 BCO BBA-CREDITANSTALT S.A. 18 17.156.514 BCO REAL S.A. 19 90.400.888 BCO MERIDIONAL DO BRASIL S.A. BCO BOZANO, SIMONSEN S.A. 20 61.071.387 BCO BANDEIRANTES S.A. BCO FINANCIAL PORTUGUÊS BCO BANDEIRANTES DE INVS S.A. 21 07.450.604 BCO INDUSTRIAL E COMERCIAL S.A 22 33.066.408 BCO ABN AMRO S.A. BCO DO EST. DE PE S.A. 23 33.485.541 BCO BOAVISTA INTERATLÂNTICO 24 07.237.373 BCO DO NORDESTE DO BRASIL S.A. 25 83.876.003 BCO DO EST. DE SC S.A. 26 17.184.037 BCO MERCANTIL DO BRASIL S.A. BCO MERCANTIL DE INVS S.A. 27 59.588.111 BCO VOTORANTIM S.A. 28 61.377.677 BCO CIDADE S.A. 29 00.000.208 BRB - BCO DE BRASÍLIA S.A. 30 33.124.959 BCO RURAL S.A. BR BCO MERCANTIL S.A. BCO RURAL DE INVESTIMENTO S.A. Art. 2º Esta Circular entra em vigor em 1º.02.99, quando ficará revogada a Circular nº 2.827, de 08.07.98. Brasília, 13 de janeiro de 1999 Francisco Lafaiete de Pádua Lopes Presidente, em exercício

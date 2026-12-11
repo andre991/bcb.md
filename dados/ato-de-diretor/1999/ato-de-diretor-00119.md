@@ -1,0 +1,18 @@
+---
+id: "ato-de-diretor-119"
+tipo: "Ato de Diretor"
+numero: "119"
+titulo: "ATO-DE-DIRETOR N. 000119"
+data_publicacao: "1999-04-13"
+orgao: "Banco Central do Brasil"
+ementa: "nomear, para proceder a INQUERITO nas empresas BANCO CREFISUL S.A. (CGC n. 52.940.350/0001-31), BANQUEIROZ DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.350.855/0001-08), DISTRIBUIDORA UNITED DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 00.394.116/0001-52), com sede em Sao Paulo (SP), CREFISUL LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 00.410.345/0001-13), com sede em Sao Bernardo do Campo (SP), e CONSORCIO \"M\" LTDA. (CGC n. 42.513.101/0001-06), com sede em Barueri (SP), todas em liquidacao extrajudicial, COMISSAO composta por CARLOS AUGUSTO DOS SANTOS FAIAS (matricula n. 1.777.444-6), na funcao de Presidente, VANDERLEI ZANGROSSI (matricula n. 9.456.316-0), ARTHUR COX VILLELA (matricula n. 1.362.840-2), LUIZ AMBROSIO MACHADO MARINHO (matricula n. 6.385.580-1), SIMONE RUMI AKIAMA (matricula n. 9.177.950-2), e EDISON BENEDITO ALEXANDRE (matricula n. 2.644.714-2), todos funcionarios do Banco Central do Brasil. Brasilia (DF), 13 de abril de 1999"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=119"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# ATO-DE-DIRETOR N. 000119
+
+> **Ementa:** nomear, para proceder a INQUERITO nas empresas BANCO CREFISUL S.A. (CGC n. 52.940.350/0001-31), BANQUEIROZ DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.350.855/0001-08), DISTRIBUIDORA UNITED DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 00.394.116/0001-52), com sede em Sao Paulo (SP), CREFISUL LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 00.410.345/0001-13), com sede em Sao Bernardo do Campo (SP), e CONSORCIO "M" LTDA. (CGC n. 42.513.101/0001-06), com sede em Barueri (SP), todas em liquidacao extrajudicial, COMISSAO composta por CARLOS AUGUSTO DOS SANTOS FAIAS (matricula n. 1.777.444-6), na funcao de Presidente, VANDERLEI ZANGROSSI (matricula n. 9.456.316-0), ARTHUR COX VILLELA (matricula n. 1.362.840-2), LUIZ AMBROSIO MACHADO MARINHO (matricula n. 6.385.580-1), SIMONE RUMI AKIAMA (matricula n. 9.177.950-2), e EDISON BENEDITO ALEXANDRE (matricula n. 2.644.714-2), todos funcionarios do Banco Central do Brasil. Brasilia (DF), 13 de abril de 1999
+
+ATO-DE-DIRETOR N. 000119 ------------------------ O Diretor responsavel pelos Assuntos de Fiscalizacao do BANCO CENTRAL DO BRASIL, no uso das atribuicoes que lhe confere o inciso II da Portaria n. 271, de 21 de agosto de 1996, com base no art. 41 da Lei n. 6.024, de 13 de marco de 1974, R E S O L V E: nomear, para proceder a INQUERITO nas empresas BANCO CREFISUL S.A. (CGC n. 52.940.350/0001-31), BANQUEIROZ DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.350.855/0001-08), DISTRIBUIDORA UNITED DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 00.394.116/0001-52), com sede em Sao Paulo (SP), CREFISUL LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 00.410.345/0001-13), com sede em Sao Bernardo do Campo (SP), e CONSORCIO "M" LTDA. (CGC n. 42.513.101/0001-06), com sede em Barueri (SP), todas em liquidacao extrajudicial, COMISSAO composta por CARLOS AUGUSTO DOS SANTOS FAIAS (matricula n. 1.777.444-6), na funcao de Presidente, VANDERLEI ZANGROSSI (matricula n. 9.456.316-0), ARTHUR COX VILLELA (matricula n. 1.362.840-2), LUIZ AMBROSIO MACHADO MARINHO (matricula n. 6.385.580-1), SIMONE RUMI AKIAMA (matricula n. 9.177.950-2), e EDISON BENEDITO ALEXANDRE (matricula n. 2.644.714-2), todos funcionarios do Banco Central do Brasil. Brasilia (DF), 13 de abril de 1999 Luiz Carlos Alvarez Diretor Ato de DIRETOR No

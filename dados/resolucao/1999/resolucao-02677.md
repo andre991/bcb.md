@@ -1,0 +1,20 @@
+---
+id: "resolucao-2677"
+tipo: "Resolução"
+numero: "2677"
+titulo: "Resolução Nº 2.677"
+data_publicacao: "1999-12-21"
+orgao: "Banco Central do Brasil"
+ementa: "Dispõe sobre o direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2677"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 2.677
+
+> **Ementa:** Dispõe sobre o direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE).
+
+> **Situação:** revogada
+
+RESOLUCAO N. 002677 ------------------- Dispõe sobre o direcionamento dos recursos captados em depósitos de poupança pelas entidades integran- tes do Sistema Brasileiro de Poupança e Empréstimo (SBPE). O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada em 21 de dezembro de 1999, com base no disposto no art. 7º do Decreto-lei nº 2.291, de 21.11.86, R E S O L V E U: Art. 1º Prorrogar, para 31 de março de 2000, o prazo de que trata o art. 2º, parágrafo 2º, da Resolução nº 2.623, de 29 de julho de 1999. Art. 2º Esta Resolução entra em vigor na data de sua publi- cação. Brasília, 21 de dezembro de 1999 Arminio Fraga Neto Presidente

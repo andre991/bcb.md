@@ -1,0 +1,18 @@
+---
+id: "ato-do-presidente-863"
+tipo: "Ato do Presidente"
+numero: "863"
+titulo: "ATO-PRESI N. 000863"
+data_publicacao: "1999-06-09"
+orgao: "Banco Central do Brasil"
+ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, pelo Ato PRESI N. 648, de 18.03.97, publicado no Diario Oficial da Uniao de 19.03.97, a SPLIT CORRETORA DE MERCADORIAS LTDA. (CGC n. 67.483.727/0001-48), com sede em Sao Paulo (SP);"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=863"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# ATO-PRESI N. 000863
+
+> **Ementa:** I - declarar cessada a liquidacao extrajudicial a que foi submetida, pelo Ato PRESI N. 648, de 18.03.97, publicado no Diario Oficial da Uniao de 19.03.97, a SPLIT CORRETORA DE MERCADORIAS LTDA. (CGC n. 67.483.727/0001-48), com sede em Sao Paulo (SP);
+
+ATO-PRESI N. 000863 ------------------- O Presidente do BANCO CENTRAL DO BRASIL, no uso de suas atribuicoes, com base no artigo 19, alinea "a", da Lei n. 6.024, de 13.03.74, tendo em vista a aprovacao, por esta Autarquia, de proposta apresentada pelo controlador e pelos ex-administradores da instituicao, na forma do processo n. 9800860073, objetivando a cessacao do regime especial, com a retomada da atividade economica da empresa sob outra denominacao e novo objeto social, R E S O L V E: I - declarar cessada a liquidacao extrajudicial a que foi submetida, pelo Ato PRESI N. 648, de 18.03.97, publicado no Diario Oficial da Uniao de 19.03.97, a SPLIT CORRETORA DE MERCADORIAS LTDA. (CGC n. 67.483.727/0001-48), com sede em Sao Paulo (SP); II - dispensar JOSE ALBERTO VEIGA DE ALENCAR das funcoes de liquidante. Brasilia (DF), 9 de junho de 1999 Arminio Fraga Neto Presidente
